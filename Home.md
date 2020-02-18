@@ -22,8 +22,8 @@
 * 恢复领地到世界创建时的状态.
 * 用于让管理员备份/恢复领地的Schematics. (对于事件来说很有用)
 * 用于改进保护措施的追踪系统.  
-* WorldGuard 支持.
-* Vault 支持.
+* 支持 WorldGuard.
+* 支持 Vault.
 
 [ACF]: https://github.com/aikar/commands
 [Discord]: https://discord.gg/jy4FQDz
