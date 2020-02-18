@@ -1,16 +1,16 @@
 # GriefDefender Wiki
 *For Bukkit/Sponge servers.*
 
-* [Discord](https://discord.gg/jy4FQDz) - for support, questions, or general GriefDefender related talk.
+* [Discord Server](https://discord.gg/jy4FQDz) - for support, questions, or general GriefDefender related talk.
 
-A universal solution for protecting your servers against grief.
+A universal solution for protecting your servers against grief.  
 It works out of the box and fully integrates with [LuckPerms](https://ci.lucko.me/job/LuckPerms/).
 
-> **Note: Since GriefDefender relies heavily on permission contexts, it has a hard dependency on LuckPerms. See https://github.com/lucko/LuckPerms/wiki/Migration on how to migrate to LP from another permissions plugin.
+> **Note: Since GriefDefender relies heavily on permission contexts, it has a hard dependency on [LuckPerms]. See <https://github.com/lucko/LuckPerms/wiki/Migration> on how to migrate to LP from another permissions plugin.
 
 ## Features
 * Advanced permission options (meta).
-* Command system built on Aikar's ACF library.
+* Command system built on Aikar's [ACF] library.
 * Economy mode to buy/sell claims with currency.
 * Extendable API.
 * Flag system powered by permission contexts to handle any protection combination you wish.
@@ -21,7 +21,7 @@ It works out of the box and fully integrates with [LuckPerms](https://ci.lucko.m
 * Redstone protection.
 * Restore claims back to world gen state.
 * Schematics for admins to backup/restore claims. (Useful for events)
-* Tracking system for improved protection.
+* Tracking system for improved protection.  
 * WorldGuard support.
 * Vault support.
 
