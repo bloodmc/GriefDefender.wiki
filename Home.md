@@ -1,29 +1,29 @@
 # GriefDefender Wiki
-*适用于Bukkit/Sponge服务端.*
+*For Bukkit/Sponge servers.*
 
-* [Discord 服务](https://discord.gg/jy4FQDz) - 用于提供支持，解答疑问，以及进行与GriefDefender相关的讨论.
+* [Discord](https://discord.gg/jy4FQDz) - for support, questions, or general GriefDefender related talk.
 
-一个保护你的服务器免遭悲剧的通用解决方案  
-开箱即用并且完全与[LuckPerms](https://ci.lucko.me/job/LuckPerms/)兼容.
+A universal solution for protecting your servers against grief.
+It works out of the box and fully integrates with [LuckPerms](https://ci.lucko.me/job/LuckPerms/).
 
-> **注意: 由于GriefDefender高度依赖于权限管理，因此使用[LuckPerms]作为前置依赖是必须的.请阅读<https://github.com/lucko/LuckPerms/wiki/Migration>以了解如何从其他权限管理插件迁移到LP.
+> **Note: Since GriefDefender relies heavily on permission contexts, it has a hard dependency on LuckPerms. See https://github.com/lucko/LuckPerms/wiki/Migration on how to migrate to LP from another permissions plugin.
 
-## 特点
-* 高级权限选项 (meta).
-* 基于Aikar的 [ACF] 库所构建的指令系统.
-* 可使用货币购买/出售领地的经济系统.
-* 可扩展的 API.
-* 基于权限节点驱动的Flag系统可以提供任何你所希望的保护组合.
-* GriefPrevention Bukkit 迁移器.
-* 能够重写单个世界、维度或者全局设置的 HOCON 配置系统.
-* 允许父领地强制保护子领地的继承系统.
-* 用于管理领地以及flags的可交互界面.
-* 红石保护.
-* 恢复领地到世界创建时的状态.
-* 用于让管理员备份/恢复领地的Schematics. (对于事件来说很有用)
-* 用于改进保护措施的追踪系统.  
-* WorldGuard 支持.
-* Vault 支持.
+## Features
+* Advanced permission options (meta).
+* Command system built on Aikar's ACF library.
+* Economy mode to buy/sell claims with currency.
+* Extendable API.
+* Flag system powered by permission contexts to handle any protection combination you wish.
+* GriefPrevention Bukkit migrator.
+* HOCON configuration system with ability to override settings per world, dimension, or globally.
+* Inherit system that allows parent claims to enforce protection to children.
+* Interactive chat UI for managing claims and flags.
+* Redstone protection.
+* Restore claims back to world gen state.
+* Schematics for admins to backup/restore claims. (Useful for events)
+* Tracking system for improved protection.
+* WorldGuard support.
+* Vault support.
 
 [ACF]: https://github.com/aikar/commands
 [Discord]: https://discord.gg/jy4FQDz
