@@ -3,7 +3,7 @@ Obviously these permissions are rather rough and if you want a more fine control
 
 ### IMPORTANT
 - If you alter any admin permissions while in-game, make sure you run /gdreload as GD caches various permissions for performance gains.
-- Wildcard permission ```*``` is supported but will not grant you complete access in GD. If you want full access, use `/ignoreclaims` command.
+- Wildcard permission ```*``` is currently not supported. Use ```griefdefender.user.*``` and ```griefdefender.admin.*``` for admins instead.
 
 # User Permissions
 
