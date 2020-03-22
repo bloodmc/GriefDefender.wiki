@@ -73,7 +73,9 @@ Obviously these permissions are rather rough and if you want a more fine control
 | Permission Node | Description |
 | --------- | ----------- |
 | griefdefender.user.claim.flag | Allows player to edit advanced user-claim-flags in their own claim |
-| griefdefender.user.claim.command.flag.base | Allows to use the claimflag command and GUI |
+| griefdefender.user.claim.command.flag.base | Allows to use the claimflag command |
+| griefdefender.user.claim.command.flag.arg | Allows to use the claimflag command with command line arguments |
+| griefdefender.user.claim.command.flag.gui | Allows to use the claimflag command GUI |
 | griefdefender.user.claim.command.flag.debug | Allows to toggle claim flag debug mode |
 | griefdefender.user.claim.command.flag.player | Allows to use the claimflag for players command |
 | griefdefender.user.claim.command.flag.group | Allows to use the claimflag for groups command |
