@@ -67,7 +67,6 @@ Obviously these permissions are rather rough and if you want a more fine control
 | griefdefender.user.command.info.base | Allows to get information about self |
 | griefdefender.user.command.info.others | Allows to get information about another player |
 | griefdefender.user.command.version | Allows to get information about GD, server and LP versions |
-| griefdefender.admin.claim.use-reserved-names | a
 
 ## Flags
 | Permission Node | Description |
