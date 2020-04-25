@@ -35,16 +35,16 @@ Ex1. Set create basic claim limit of 50 for a group called `vip` on server mc01
 Option                                           | Default Value | Description | 
 -------------------------------------------------|---------------|--------------|
 ```griefdefender.abandon-delay```  | 0 | The number of days to delay before allowing a player to abandon a newly created claim.
-```griefdefender.abandon-return-ratio```       |   1.0         | The portion of basic claim blocks returned to a player when a basic claim is abandoned.
+```griefdefender.abandon-return-ratio```       |   1.0         | The portion of claim blocks returned to a player when a claim is abandoned.
 ```griefdefender.accrued-blocks```       |   0        | The total number of claim blocks accrued by a player.  Note: This does not account for bonus blocks, and has no use/effect being set on a group.
 ```griefdefender.blocks-accrued-per-hour```    |   120         | Blocks earned per hour. By default, each 'active' player should receive 6 blocks every 5 min.  Note: The player must have moved at least 3 blocks since last delivery. If using 'wilderness-cuboids', this value is 30720 by default with 1536 blocks every 5 min to players. Minimum setting is 12 due to 5 minute check interval, setting it lower will result in no blocks accruing.
 ```griefdefender.bonus-blocks```       |   0        | The total number of bonus claim blocks given to a player, and has no use/effect being set on a group.
 ```griefdefender.chest-expiration```     |   7           | Number of days of inactivity before an automatic chest claim will be deleted.
 ```griefdefender.create-mode```    | area | The default claiming mode set for players on login. (area = 2D, volume = 3D)
-```griefdefender.create-limit```         |   -1           | Maximum number of basic claims per player. (-1 = unlimited)
+```griefdefender.create-limit```         |   -1           | Maximum number of claims per player. (-1 = unlimited)
 ```griefdefender.economy-block-cost``` | 0.0 | The economy amount to charge per block of a claim.  Note: If set to 0 or less, the buy block feature will be disabled.
 ```griefdefender.economy-block-sell-return``` | 0.0 | The return ratio for selling claim blocks. Note: If set to 0 or less, the sell block feature will be disabled.
-```griefdefender.expiration```    |   14          | Number of days of inactivity before a basic claim will be deleted.
+```griefdefender.expiration```    |   14          | Number of days of inactivity before a claim will be deleted.
 ```griefdefender.initial-blocks```       |   120         | The number of bonus starter claim blocks a player has initially. <br />Note: This number is not counted as part of accrued blocks. <br />Note: If using 'wilderness-cuboids', this value is 25600 by default.
 ```griefdefender.max-accrued-blocks```   |   80000       | The limit on accrued blocks (over time). doesn't limit purchased or admin-gifted blocks. Note: If using 'wilderness-cuboids', this value is 20480000 by default.
 ```griefdefender.min-level```<br>```griefdefender.max-level```    |   0/255          | The minimum/maximum level that a claim can be created in.
@@ -70,8 +70,8 @@ Option                                           | Default Value | Description |
 ```griefdefender.radius-inspect``` | 100 | The radius in blocks used to search for nearby claims while inspecting.
 ```griefdefender.spawn-limit``` | 0 | The limit of entity spawns a claim can have.
 ```griefdefender.tax-expiration``` | 7		| Number of days after not paying taxes before an automatic chest claim will be frozen.
-```griefdefender.tax-expiration-days-keep``` | 7 		| Number of days to keep a basic claim after frozen and before being deleted 
-```griefdefender.tax-rate``` | 1.0 | Tax is calculated by the number of claimblocks in the basic claim. ```Number of claimblocks * tax-rate```
+```griefdefender.tax-expiration-days-keep``` | 7 		| Number of days to keep a claim after frozen and before being deleted 
+```griefdefender.tax-rate``` | 1.0 | Tax is calculated by the number of claimblocks in the claim. ```Number of claimblocks * tax-rate```
 
 ## Contexts
 
