@@ -78,4 +78,4 @@ Option                                           | Default Value | Description |
 Context                                          |     Value     | Description | 
 -------------------------------------------------|---------------|--------------|
 ```gd_claim_default```    |   ```admin```<br>```basic```<br>```subdivision```<br>```town```<br>```wilderness```  | Applies context as a default to all claims of type specified. <br />Note: Use `global` as value to apply to all types.
-```gd_claim_override```   |   ```admin```<br>```basic```<br>```subdivision```<br>```town```<br>```wilderness```  | Applies context as an override to all claims of type specified. <br />Note: Use `global` as value to apply to all types.
+```gd_claim_override```   |   ```admin```<br>```basic```<br>```claim```<br>```subdivision```<br>```town```<br>```wilderness```  | Applies context as an override to all claims of type specified. <br />Note: Use `global` as value to apply to all types.
