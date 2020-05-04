@@ -14,44 +14,36 @@ Obviously these permissions are rather rough and if you want a more fine control
 | griefdefender.user.claim.command.abandon.town | Allows to abandon town claims |
 | griefdefender.user.claim.command.abandon-all | Allows to abandon all claims |
 | griefdefender.user.claim.command.abandon-top-level  | Allows to abandon a claim and all its subdivisions |
+| griefdefender.user.claim.command.ban-item | Allows to ban items in claims |
+| griefdefender.user.claim.command.basic-mode  | Allows to use basic claim shovel mode |
+| griefdefender.user.claim.command.bank |  |
+| griefdefender.user.claim.command.buy | Allows to buy a claim (Requires economy plugin) |
+| griefdefender.user.claim.command.buy-blocks | Allows to buy claim blocks (Requires economy plugin) |
+| griefdefender.user.claim.command.claim.tax |  |
 | griefdefender.user.claim.command.contract | Allows to contract(shrink) a claim in a direction |
 | griefdefender.user.claim.command.cuboid | Allows to toggle cuboid claims mode |
 | griefdefender.user.claim.command.expand | Allows to expand a claim in a direction |
-| griefdefender.user.claim.command.list | Allows to list player claims |
-| griefdefender.user.claim.command.basic-mode  | Allows to use basic claim shovel mode |
+| griefdefender.user.claim.command.farewell | Allows to set a claim farewell |
 | griefdefender.user.claim.command.give.book | Allows players to get a manual about claiming (Not currently implemented) |
 | griefdefender.user.claim.command.give.pet  | Allows a player to give away a pet they tamed |
-| griefdefender.user.claim.command.bank |  |
-| griefdefender.user.claim.command.buy | Allows to buy a claim (Requires economy plugin) |
+| griefdefender.user.claim.command.greeting | Allows to set a claim greeting |
 | griefdefender.user.claim.command.info.others | Allows to get information about others claims |
 | griefdefender.user.claim.command.info.base | Allows to get information about claims |
 | griefdefender.user.claim.command.info.teleport.others | Allows a user to use the teleport feature in claiminfo on other claims |
 | griefdefender.user.claim.command.info.teleport.base | Allows a user to use the teleport feature in claiminfo |
-| griefdefender.user.claim.command.sell | Allows to sell a claim (Requires economy plugin) |
-| griefdefender.user.claim.command.spawn | Allows to use claim spawn |
-| griefdefender.user.claim.command.set-spawn | Allows to set claim spawn |
-| griefdefender.user.claim.command.claim.tax |  |
-| griefdefender.user.claim.command.worldedit-claim |  |
+| griefdefender.user.claim.command.inherit | Allows to toggle inheritance from parent claim |
+| griefdefender.user.claim.command.list | Allows to list player claims |
+| griefdefender.user.claim.command.list-flags | Allows to list claim flags |
 | griefdefender.user.claim.command.name | Allows to set a claimname |
-| griefdefender.user.claim.command.farewell | Allows to set a claim farewell |
-| griefdefender.user.claim.command.greeting | Allows to set a claim greeting |
+| griefdefender.user.claim.command.sell | Allows to sell a claim (Requires economy plugin) |
+| griefdefender.user.claim.command.sell-blocks | Allows to sell claim blocks (Requires economy plugin) |
+| griefdefender.user.claim.command.set-spawn | Allows to set claim spawn |
+| griefdefender.user.claim.command.spawn | Allows to use claim spawn |
 | griefdefender.user.claim.command.subdivide-mode | Allows to use subdivide shovel mode |
-| griefdefender.user.town.command.bank |  |
-| griefdefender.user.town.command.info.base | Allows to get information about town claims |
-| griefdefender.user.town.command.info.others | Allows to get information about others town claims |
-| griefdefender.user.town.command.info.teleport.others | Allows a user to use the teleport feature in town claiminfo on other claims |
-| griefdefender.user.town.command.info.teleport.base | Allows a user to use the teleport feature in town claiminfo |
-| griefdefender.user.town.command.name | Allows to set a town claimname |
-| griefdefender.user.town.command.tag |  |
-| griefdefender.user.town.command.tax |  |
 | griefdefender.user.claim.command.town-mode | Allows to use town shovel mode |
 | griefdefender.user.claim.command.transfer  | Allows to transfer own claims |
-| griefdefender.user.claim.command.buy-blocks | Allows to buy claim blocks (Requires economy plugin) |
-| griefdefender.user.claim.command.sell-blocks | Allows to sell claim blocks (Requires economy plugin) |
-| griefdefender.user.claim.command.list-flags | Allows to list claim flags |
-| griefdefender.user.claim.command.ban-item | Allows to ban items in claims |
 | griefdefender.user.claim.command.unban-item | Allows to unban items in claims |
-| griefdefender.user.claim.command.inherit | Allows to toggle inheritance from parent claim |
+| griefdefender.user.claim.command.worldedit-claim |  |
 | griefdefender.user.claim.create.base  | Allows to create a basic claim |
 | griefdefender.user.claim.create.basic | Allows to create/resize basic claims |
 | griefdefender.user.claim.create.subdivision | Allows to create/resize subdivision claims |
@@ -67,11 +59,18 @@ Obviously these permissions are rather rough and if you want a more fine control
 | griefdefender.user.command.info.base | Allows to get information about self |
 | griefdefender.user.command.info.others | Allows to get information about another player |
 | griefdefender.user.command.version | Allows to get information about GD, server and LP versions |
+| griefdefender.user.town.command.bank |  |
+| griefdefender.user.town.command.info.base | Allows to get information about town claims |
+| griefdefender.user.town.command.info.others | Allows to get information about others town claims |
+| griefdefender.user.town.command.info.teleport.others | Allows a user to use the teleport feature in town claiminfo on other claims |
+| griefdefender.user.town.command.info.teleport.base | Allows a user to use the teleport feature in town claiminfo |
+| griefdefender.user.town.command.name | Allows to set a town claimname |
+| griefdefender.user.town.command.tag |  |
+| griefdefender.user.town.command.tax |  |
 
 ## Flags
 | Permission Node | Description |
 | --------- | ----------- |
-| griefdefender.user.claim.flag | Allows player to edit advanced user-claim-flags in their own claim |
 | griefdefender.user.claim.command.flag.base | Allows to use the claimflag command |
 | griefdefender.user.claim.command.flag.arg | Allows to use the claimflag command with command line arguments |
 | griefdefender.user.claim.command.flag.gui | Allows to use the claimflag command GUI |
@@ -79,6 +78,7 @@ Obviously these permissions are rather rough and if you want a more fine control
 | griefdefender.user.claim.command.flag.player | Allows to use the claimflag for players command |
 | griefdefender.user.claim.command.flag.group | Allows to use the claimflag for groups command |
 | griefdefender.user.claim.command.flag.reset | Allows to use the claimreset command |
+| griefdefender.user.claim.flag | Permission used to check if user has access to specific flag. Ex.  griefdefender.user.claim.flag.block-break |
 | griefdefender.user.custom.flag | Allows to use preset claim flags in GUI |
 
 _*If you want your users to edit their claim flags, please make sure you've read the Global Config's section on [user claim flags](https://github.com/bloodmc/GriefDefender/wiki/Global-Config#user-claim-flags)._
@@ -86,10 +86,10 @@ _*If you want your users to edit their claim flags, please make sure you've read
 ## Options
 | Permission Node | Description |
 | --------- | ----------- |
-| griefdefender.user.claim.option | Allows to set options in claims |
 | griefdefender.user.claim.command.option.base | Allows to use the claimoption command |
 | griefdefender.user.claim.command.option.group | Allows to set group options in claims |
 | griefdefender.user.claim.command.option.player | Allows to set player options in claims |
+| griefdefender.user.claim.option | Allows to set options in claims |
 | griefdefender.user.option.perk.owner-fly.basic | Allows to fly in own basic claim |
 | griefdefender.user.option.perk.owner-fly.town | Allows to fly in own town claim |
 
@@ -118,49 +118,48 @@ _*If you want your users to edit their claim flags, please make sure you've read
 | griefdefender.admin.advanced-flags | Allows usage of advanced mode in flag GUI |
 | griefdefender.admin.bypass.ban | Allows bypass of bans |
 | griefdefender.admin.bypass.border-check | Allows bypass of claim border checks |
+| griefdefender.admin.bypass.option | Allows bypass of options |
 | griefdefender.admin.bypass.override.resize | Allows bypass of claim resize restrictions |
 | griefdefender.admin.bypass.override.limit | Allows bypass of claim creation limit restrictions |
-| griefdefender.admin.bypass.option | Allows bypass of options |
 | griefdefender.admin.claim.command.adjust-claim-blocks | Allows to edit amount of bonus claim blocks |
 | griefdefender.admin.claim.command.admin-mode | Allows to use admin claim shovel mode |
 | griefdefender.admin.claim.command.clear |  |
-| griefdefender.admin.claim.command.permission-group | Allows to use the claim command for group permissions |
-| griefdefender.admin.claim.command.permission-player | Allows to use the claim command for player permissions |
 | griefdefender.admin.claim.command.schematic |  |
 | griefdefender.admin.claim.command.debug |  |
 | griefdefender.admin.claim.command.delete.base | Allows to use the deleteclaim command |
 | griefdefender.admin.claim.command.delete.basic | Allows to delete basic claims |
 | griefdefender.admin.claim.command.delete.admin | Allows to delete admin claims |
 | griefdefender.admin.claim.command.delete-claims | Allows to delete all of another player's claims |
-| griefdefender.admin.command.delete-admin-claims | Allows to delete all admin claims |
-| griefdefender.admin.command.set-accrued-claim-blocks | Allows to edit amount of accrued claim blocks |
-| griefdefender.admin.claim.command.reserve-name | Allows to reserve claim names |
-| griefdefender.admin.command.restore-claim.base |  |
-| griefdefender.admin.command.restore-nature.base |  |
-| griefdefender.admin.command.restore-nature.aggressive |  |
-| griefdefender.admin.command.restore-nature.fill |  |
-| griefdefender.admin.command.reload | Allows to reload GP |
-| griefdefender.admin.claim.set-admin-flags | Allows to edit flags in an admin claim |
-| griefdefender.admin.claim.list.admin | Allows to list admin claims |
-| griefdefender.admin.claim.flag | Allows to edit any flag |
-| griefdefender.admin.flag-defaults | Allows to edit flag defaults |
-| griefdefender.admin.flag-overrides | Allows to edit flag overrides |
-| griefdefender.admin.claim.wilderness | Allows to edit wilderness claims |
-| griefdefender.admin.claim.option.global |  |
 | griefdefender.admin.claim.command.ignore.base | Allows to use the ignore claims command |
 | griefdefender.admin.claim.command.ignore.basic | Allows to ignore basic claim flags |
 | griefdefender.admin.claim.command.ignore.admin | Allows to ignore admin claim flags |
 | griefdefender.admin.claim.command.ignore.town | Allows to ignore town claim flags |
 | griefdefender.admin.claim.command.ignore.wilderness | Allows to ignore wilderness claim flags |
+| griefdefender.admin.claim.command.permission-group | Allows to use the claim command for group permissions |
+| griefdefender.admin.claim.command.permission-player | Allows to use the claim command for player permissions |
+| griefdefender.admin.claim.command.reserve-name | Allows to reserve claim names |
 | griefdefender.admin.claim.cuboid |  |
+| griefdefender.admin.claim.list.admin | Allows to list admin claims |
+| griefdefender.admin.claim.option.global |  |
 | griefdefender.admin.claim.resize | Allows to resize claims |
 | griefdefender.admin.claim.resize.admin | Allows to resize admin claims |
 | griefdefender.admin.claim.resize.admin.subdivision | Allows to resize admin claim subdivisions |
 | griefdefender.admin.claim.resize.basic | Allows to resize basic claims |
 | griefdefender.admin.claim.resize.basic.subdivision | Allows to resize basic claim subdivisions |
 | griefdefender.admin.claim.resize.town | Allows to resize town claims |
+| griefdefender.admin.claim.set-admin-flags | Allows to edit flags in an admin claim |
 | griefdefender.admin.claim.use-reserved-names | Allows to use reserved claim names |
+| griefdefender.admin.claim.wilderness | Allows to edit wilderness claims |
+| griefdefender.admin.command.delete-admin-claims | Allows to delete all admin claims |
+| griefdefender.admin.command.reload | Allows to reload GP |
+| griefdefender.admin.command.restore-claim.base |  |
+| griefdefender.admin.command.restore-nature.base |  |
+| griefdefender.admin.command.restore-nature.aggressive |  |
+| griefdefender.admin.command.restore-nature.fill |  |
+| griefdefender.admin.command.set-accrued-claim-blocks | Allows to edit amount of accrued claim blocks |
 | griefdefender.admin.custom.flag | Allows to use advanced claim flags in GUI |
+| griefdefender.admin.flag-defaults | Allows to edit flag defaults |
+| griefdefender.admin.flag-overrides | Allows to edit flag overrides |
 
 ## Options
 | Permission Node | Description |
