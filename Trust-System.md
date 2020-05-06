@@ -5,7 +5,7 @@ There four different types of trust: Accessors, Builders, Containers, and Manage
 | --------- | ----------- |
 | `<player>`| The player to trust. |
 | `<group>` | The group to trust. Note: If you want to trust everyone, use `public`. |
-| `<type>`  | The type of trust [none, accessor, builder, container, manager]. Note: If you want to remove trust, use `none`. <br>*None*: `Revokes a player/group's access to your claim`<br>*Accessor*: `Grants a player/group entry to your claim(s) and use of your bed`<br>*Container*: `Grants a player/group access to your claim's containers, crops, animals, bed, buttons, and levers`<br>*Builder*: `Grants a player/group edit access to your claim(s)`<br>*Manager*: `Grants a player/group access to all of the above including claim settings`  |
+| `<type>`  | The type of trust [none, accessor, builder, container, manager]. Note: If you want to remove trust, use `none`. <br>*None*: `Revokes a player/group's access to your claim`<br>*Accessor*: `Grants a player/group access to interact with all blocks except inventory`<br>*Container*: `Grants a player/group access to interact with all blocks including inventory`<br>*Builder*: `Grants a player/group edit access to everything above including ability to place and break blocks`<br>*Manager*: `Grants a player/group access to all of the above including ability to modify claim`  |
 
 ### Trust Player
 **Command**: `/gd trust player <player> <type>`  
