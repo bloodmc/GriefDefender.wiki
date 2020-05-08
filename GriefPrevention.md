@@ -1,6 +1,7 @@
 :warning: Before using GriefPrevention migrator, backup your data (including LuckPerms).  
 It is recommended to test migration on a test server before applying to production to ensure everything works as expected.  
 :warning: All player data that contains accrued claim blocks and bonus claim blocks will be stored as meta in LuckPerms when migrator is finished.  
+:warning: Converting a GP SQL Database back to file storage can be done with the python script found [here](https://gist.github.com/ar00n/f1ac69dd52554e56f012c8d631bed5d7), alter the database connection details in the script.
 Accrued claim blocks will use meta key `griefdefender.accrued-blocks`  
 Bonus claim blocks will use meta key `griefdefender.bonus-blocks`  
 See https://github.com/lucko/LuckPerms/wiki/Prefixes,-Suffixes-&-Meta#meta for more info
