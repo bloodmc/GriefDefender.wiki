@@ -71,15 +71,18 @@ Obviously these permissions are rather rough and if you want a more fine control
 ## Flags
 | Permission Node | Description |
 | --------- | ----------- |
+| griefdefender.admin.claim.command.flag.arg | Allows to use the claimflag command with command line arguments |
 | griefdefender.user.claim.command.flag.base | Allows to use the claimflag command |
-| griefdefender.user.claim.command.flag.arg | Allows to use the claimflag command with command line arguments |
 | griefdefender.user.claim.command.flag.gui | Allows to use the claimflag command GUI |
 | griefdefender.user.claim.command.flag.debug | Allows to toggle claim flag debug mode |
 | griefdefender.user.claim.command.flag.player | Allows to use the claimflag for players command |
 | griefdefender.user.claim.command.flag.group | Allows to use the claimflag for groups command |
 | griefdefender.user.claim.command.flag.reset | Allows to use the claimreset command |
 | griefdefender.user.claim.flag | Permission used to check if user has access to specific flag. Ex.  griefdefender.user.claim.flag.block-break |
-| griefdefender.user.custom.flag | Allows to use preset claim flags in GUI |
+
+## Flag Definitions
+| griefdefender.admin.custom.flag | Allows to use all flags under ADMIN tab in PRESET GUI |
+| griefdefender.user.custom.flag | Allows to use all flags under USER tab in PRESET GUI |
 
 _*If you want your users to edit their claim flags, please make sure you've read the Global Config's section on [user claim flags](https://github.com/bloodmc/GriefDefender/wiki/Global-Config#user-claim-flags)._
 
