@@ -30,6 +30,12 @@ Ex1. Set create basic claim limit of 50 for a group called `vip`
 Ex1. Set create basic claim limit of 50 for a group called `vip` on server mc01  
 `/lp group vip meta set griefdefender.create-limit 50 gd_claim_default=basic server=mc01`
 
+Reset all users accrued claimblocks  
+`/lp bulkupdate users delete "permission ~~ meta.griefdefender\\.accrued-blocks.%"`
+
+Reset all users bonus claimblocks  
+`/lp bulkupdate users delete "permission ~~ meta.griefdefender\\.bonus-blocks.%"`
+
 ## Options Overview
 
 Option                                           | Default Value | Description | 
