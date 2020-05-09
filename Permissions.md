@@ -80,11 +80,13 @@ Obviously these permissions are rather rough and if you want a more fine control
 | griefdefender.user.claim.command.flag.reset | Allows to use the claimreset command |
 | griefdefender.user.claim.flag | Permission used to check if user has access to specific flag. Ex.  griefdefender.user.claim.flag.block-break |
 
+_*If you want your users to edit their claim flags, please make sure you've read the Global Config's section on [user claim flags](https://github.com/bloodmc/GriefDefender/wiki/Global-Config#user-claim-flags)._
+
 ## Flag Definitions
+| Permission Node | Description |
+| --------- | ----------- |
 | griefdefender.admin.custom.flag | Allows to use all flags under ADMIN tab in PRESET GUI |
 | griefdefender.user.custom.flag | Allows to use all flags under USER tab in PRESET GUI |
-
-_*If you want your users to edit their claim flags, please make sure you've read the Global Config's section on [user claim flags](https://github.com/bloodmc/GriefDefender/wiki/Global-Config#user-claim-flags)._
 
 ## Options
 | Permission Node | Description |
