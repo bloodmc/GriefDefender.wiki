@@ -4,6 +4,7 @@
 * [**Claim Types**](https://github.com/bloodmc/GriefDefender/wiki/Claim-Types)
 * [**Commands**](https://github.com/bloodmc/GriefDefender/wiki/Commands)
 * [**Permissions**](https://github.com/bloodmc/GriefDefender/wiki/Permissions)
+* [**PvP**](https://github.com/bloodmc/GriefDefender/wiki/PvP)
 
 ### Advanced Usage
 * [**Advanced Options**](https://github.com/bloodmc/GriefDefender/wiki/Advanced-Options)
