@@ -16,6 +16,11 @@ To disable PvP on server, open `server.properties` and set `pvp` to false.
 
 4. Remove the `pvp` flag definition from users in `flags.conf` located in GD config folder.
 
+
+### Disable PvP for a specific player
+
+1. Run command `/cfp <player> entity-damage player false context[source=player, override=global]` 
+
 ### Disable PvP for a specific group of users
 
 1. Run command `/cfg <group> entity-damage player false context[source=player, override=global]` 
