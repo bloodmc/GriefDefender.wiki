@@ -31,3 +31,40 @@ There are also commands to change the claim name, greeting, and farewell.
 ## Allowing other players to access your claim
 
 You can give other players access to your basic claim using the [trust commands](https://github.com/bloodmc/GriefDefender/wiki/Commands#trust), e.g. to give your friend "Applehead" building permissions to your claim just run `/trust Applehead`.
+
+## How to disable claiming in a specific world
+
+To disable claiming for a specific group of users in a world called `valhalla`, enter the following command  
+`/lp group <group> permission set griefdefender.user.* false world=valhalla`
+
+## How to disable GD in a specific world
+
+To disable GD functionality in an overworld world named `valhalla`, go to GD config folder then to `worlds`
+
+You will see the following folders
+```
+nether
+normal
+the_end
+```
+
+Since the world `valhalla` is of type `overworld` , go into `normal` folder. You will see a folder named `valhalla`.
+Inside this folder will be a config folder named `world.conf`. Edit the config file to be the following
+
+```
+# 1.2.7
+# # If you need help with the configuration or have any issues related to GriefDefender,
+# # create a ticket on https://github.com/bloodmc/GriefDefender/issues.
+# # Note: If you have not purchased GriefDefender, please consider doing so to get 
+# # exclusive access to Discord for prompt support.
+# 
+
+GriefDefender {
+    claim {
+        # Whether claiming is enabled or not. (0 = Disabled, 1 = Enabled)
+        claims-enabled=0
+    }
+}
+```
+
+
