@@ -12,7 +12,7 @@ To disable PvP on server, open `server.properties` and set `pvp` to false.
 
 2. Go to claim where you want PvP turned on.
 
-3. While standing in claim, run command `/cf entity-damage player context[source=player, override=claim]`  
+3. While standing in claim, run command `/cf entity-damage player true context[source=player, override=claim]`  
 
 4. Remove the `pvp` flag definition from users in `flags.conf` located in GD config folder.
 
