@@ -1,8 +1,8 @@
 ![Rent System](https://media.discordapp.net/attachments/709505646457913426/709992848963141632/2019-12-18_22.png)
 
-This new System will allow you to set your claim up for rent and earn some money on the way. 
+This new system will allow you to set your claim up for rent and earn some money on the way. 
 
-**DISCLAIMER:** As for today (May 15th, 2020) this system is still in constant development, so bugs may still appear. If that's your case, reach us on Discord for follow-up.
+### **DISCLAIMER:** As for today (May 15th, 2020) this system is still in constant development, so bugs may still appear. If that's your case, reach us on Discord for follow-up.
 
 # How to enable it
 
