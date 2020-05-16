@@ -58,6 +58,16 @@ rent
 ```
 This example means that you will charge **10 per hour** and your claim will be available for rent up to **60 days.**
 
+### Example 3
+```
+GD
+rent
+100/d
+```
+This example means that you will charge **100 per day** and your claim will be avaible for rent with unlimited time.
+
+**Sidenote:** The rent time availability of your claim will start ticking as soon as you set up the sign, which means that if you start a rental with a max of **30 days** and a person starts renting it on the 5th day, that user will only have the claim available for **25 days**.
+
 After you place the sign, you will receive a message in chat that you need to read carefully, and then, click on CONFIRM.
 
 If you did everything ok, your sign will be updated to something like this: (Layout may be different due to recent updates)
