@@ -128,6 +128,7 @@ _*If you want your users to edit their claim flags, please make sure you've read
 | griefdefender.admin.bypass.override.limit | Allows bypass of claim creation limit restrictions |
 | griefdefender.admin.claim.command.adjust-claim-blocks | Allows to edit amount of bonus claim blocks |
 | griefdefender.admin.claim.command.admin-mode | Allows to use admin claim shovel mode |
+| griefdefender.admin.claim.command.ban |  |
 | griefdefender.admin.claim.command.clear |  |
 | griefdefender.admin.claim.command.schematic |  |
 | griefdefender.admin.claim.command.debug |  |
