@@ -6,7 +6,7 @@ This new System will allow you to set your claim up for rent and earn some money
 
 # How to enable it
 
-Open your global.conf file and under economy section, you will fine the following lines:
+Open your global.conf file and under economy section, you will find the following lines:
 
 ```
         # The specific hour in day to apply rent to all claims. Note: This uses military time and accepts values between 0-23. (Default: 12 means that every 12 hours from real time, the player will be charged the rent cost)
@@ -70,7 +70,7 @@ As a customer, in order to rent the claim, you can use:
 
 ```
 Right Click the sign: You will rent it. 
-Left Click the sign: Your rent will be canceled:
+Left Click the sign: Your rent will be canceled.
 ```
 **IMPORTANT:** if rent-schematics-restore is true, right after Canceling the rent, the blocks/entities/items will be lost and restored to its original state, so be careful.
 
