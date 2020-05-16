@@ -15,6 +15,7 @@
 * [**Flag Presets**](https://github.com/bloodmc/GriefDefender/wiki/Flag-Presets)
 * [**Global Config**](https://github.com/bloodmc/GriefDefender/wiki/Global-Config)
 * [**Trust System**](https://github.com/bloodmc/GriefDefender/wiki/Trust-System)
+* [**Rent System**](https://github.com/bloodmc/GriefDefender/wiki/Claim-Rent-System)
 
 ### Plugin hooks
 * [**Dynmap**](https://github.com/bloodmc/GriefDefender/wiki/Dynmap)
