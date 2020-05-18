@@ -84,6 +84,40 @@ Left Click the sign: Your rent will be canceled.
 ```
 **IMPORTANT:** if rent-schematics-restore is true, right after Canceling the rent, the blocks/entities/items will be lost and restored to its original state, so be careful.
 
+# Command Use
+The main command for handling rent is `/claimrent`  
+Syntax is as follows  
+`/claimrent [cancel|info|list|create <rate> [max]]`
+
+### Example 1
+
+Create a rental for $10 per hour with a maximum of 1 day  
+`/claimrent create 10h 1`
+
+### Example 2
+
+Create a rental for $10 per hour with unlimited rentals  
+`/claimrent create 10h`
+
+### Example 3
+
+Cancel rental  
+`/claimrent cancel`
+
+
+### Example 4
+
+List all available rentals  
+`/claimrent list`
+
+
+### Example 5
+
+List current rental info  
+`/claimrent info`
+
+
+
 ## Current Features
 * Claims can be restored using schematics option. If this is enabled, both the claim owner and the person renting it will receive a warning message.
 * When a person rents the claim, the owner claim will lose the privileges inside it until the rent period is over. The person who rented it will get the _Trust_ permission inside the claim and will be able to interact with blocks like doors, levers, pistons, plates, etc. After the rental is finished, the trust permission will be automatically removed.
