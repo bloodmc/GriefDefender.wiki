@@ -86,8 +86,7 @@ Option                                           | Default Value | Description |
 
 ## Admin Options
 
-Claim Options can be set on individual claims, claim types, server, world, group or player.  
-They can only be set or changed by a user with admin permissions for the option.  
+Admin Options can be set on individual claims, claim types, server, world, group or player.  
 
 Permissions for using Admin Options are `griefdefender.admin.claim.option.admin.<optionname>`
 
