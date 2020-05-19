@@ -36,23 +36,34 @@ Reset all users accrued claimblocks
 Reset all users bonus claimblocks  
 `/lp bulkupdate users delete "permission ~~ meta.griefdefender\\.bonus-blocks.%"`
 
-## Options Overview
+## Global Options
+
+Global Options can be set globally, or on a server, world, group or player.  
+They cannot be set on individual claims or claim types.
 
 Option                                           | Default Value | Description | 
 -------------------------------------------------|---------------|--------------|
-```griefdefender.abandon-delay```  | 0 | The number of days to delay before allowing a player to abandon a newly created claim.
 ```griefdefender.abandon-return-ratio```       |   1.0         | The portion of claim blocks returned to a player when a claim is abandoned.
 ```griefdefender.accrued-blocks```       |   0        | The total number of claim blocks accrued by a player.  Note: This does not account for bonus blocks, and has no use/effect being set on a group.
 ```griefdefender.blocks-accrued-per-hour```    |   120         | Blocks earned per hour. By default, each 'active' player should receive 6 blocks every 5 min.  Note: The player must have moved at least 3 blocks since last delivery. If using 'wilderness-cuboids', this value is 30720 by default with 1536 blocks every 5 min to players. Minimum setting is 12 due to 5 minute check interval, setting it lower will result in no blocks accruing.
 ```griefdefender.bonus-blocks```       |   0        | The total number of bonus claim blocks given to a player, and has no use/effect being set on a group.
 ```griefdefender.chest-expiration```     |   7           | Number of days of inactivity before an automatic chest claim will be deleted.
-```griefdefender.create-mode```    | area | The default claiming mode set for players on login. (area = 2D, volume = 3D)
-```griefdefender.create-limit```         |   -1           | Maximum number of claims per player. (-1 = unlimited)
 ```griefdefender.economy-block-cost``` | 0.0 | The economy amount to charge per block of a claim.  Note: If set to 0 or less, the buy block feature will be disabled.
 ```griefdefender.economy-block-sell-return``` | 0.0 | The return ratio for selling claim blocks. Note: If set to 0 or less, the sell block feature will be disabled.
 ```griefdefender.expiration```    |   14          | Number of days of inactivity before a claim will be deleted.<br />Note: If set to 0, it will disable claim expiration for user/group.
 ```griefdefender.initial-blocks```       |   120         | The number of bonus starter claim blocks a player has initially. <br />Note: This number is not counted as part of accrued blocks. <br />Note: If using 'wilderness-cuboids', this value is 25600 by default.
 ```griefdefender.max-accrued-blocks```   |   80000       | The limit on accrued blocks (over time). doesn't limit purchased or admin-gifted blocks. Note: If using 'wilderness-cuboids', this value is 20480000 by default.
+```griefdefender.radius-inspect``` | 100 | The radius in blocks used to search for nearby claims while inspecting.
+
+## Claim Options
+
+Claim Options can be set on individual claims, claim types, server, world, group or player.
+
+Option                                           | Default Value | Description | 
+-------------------------------------------------|---------------|--------------|
+```griefdefender.abandon-delay```  | 0 | The number of days to delay before allowing a player to abandon a newly created claim.
+```griefdefender.create-mode```    | area | The default claiming mode set for players on login. (area = 2D, volume = 3D)
+```griefdefender.create-limit```         |   -1           | Maximum number of claims per player. (-1 = unlimited)
 ```griefdefender.min-level```<br>```griefdefender.max-level```    |   0/255          | The minimum/maximum level that a claim can be created in.
 ```griefdefender.min-size-x```<br>```griefdefender.max-size-x```    |   10/5000          | The min/max size in blocks that the x-axis can be.
 ```griefdefender.min-size-y```<br>```griefdefender.max-size-y```    |   5/256          | The min/max size in blocks that the y-axis can be.
@@ -60,6 +71,22 @@ Option                                           | Default Value | Description |
 ```griefdefender.player-command-enter``` | undefined | Used for executing a command on claim enter with specific contexts. Accepts the following placeholders : %player%, %owner%, %uuid%, %world%, %server%, %location%
 ```griefdefender.player-command-exit``` | undefined | Used for executing a command on claim exit with specific contexts. Accepts the following placeholders : %player%, %owner%, %uuid%, %world%, %server%, %location%
 ```griefdefender.player-deny-flight``` | false | Used to determine if a player is unable to fly in a claim.  Note: This does not give players the ability to fly, it merely removes the ability if set. This provides the greatest compatibility with plugins.
+```griefdefender.player-weather``` | undefined | Used to a set player's weather in a claim. Supported types are clear and rain.
+```griefdefender.pvp``` | undefined | Used to determine if players can combat each other.
+```griefdefender.pvp-combat-command``` | false | Used to determine if a player can use commands during PvP combat.
+```griefdefender.pvp-combat-teleport``` | false | Used to determine if a player can teleport during PvP combat.
+```griefdefender.pvp-combat-timeout``` | 15 | Used to determine how many seconds PvP combat is considered to continue after the most recent damage.
+```griefdefender.tax-expiration``` | 7		| Number of days after not paying taxes before an automatic chest claim will be frozen.
+```griefdefender.tax-expiration-days-keep``` | 7 		| Number of days to keep a claim after frozen and before being deleted 
+```griefdefender.tax-rate``` | 1.0 | Tax is calculated by the number of claimblocks in the claim. ```Number of claimblocks * tax-rate```
+
+## Admin Options
+
+Claim Options can be set on individual claims, claim types, server, world, group or player.  
+They can only be set or changed by a user with admin permissions for the option.
+
+Option                                           | Default Value | Description | 
+-------------------------------------------------|---------------|--------------|
 ```griefdefender.player-deny-godmode``` | false | Used to determine if a player can be in godmode within a claim.  Note: This does not give players the ability to be in godmode, it merely removes the ability if set. This provides the greatest compatibility with plugins.
 ```griefdefender.player-deny-hunger``` | false | Used to if a player's hunger is denied in a claim.
 ```griefdefender.player-gamemode``` | undefined | Used to determine the gamemode of a player in a claim. Accepts the following values : ADVENTURE, CREATIVE, SURVIVAL, SPECTATOR, UNDEFINED.
@@ -68,16 +95,7 @@ Option                                           | Default Value | Description |
 ```griefdefender.player-keep-level``` | undefined | Used to determine if a player can keep their level after death in a claim.
 ```griefdefender.player-teleport-delay``` | undefined | Used to determine the delay before teleporting a player to a new location.
 ```griefdefender.player-walk-speed``` | -1.0 | Used to set a player's walk speed in a claim.  Note: (-1 = undefined)
-```griefdefender.player-weather``` | undefined | Used to a player's weather in a claim. Supported types are clear and rain.
-```griefdefender.pvp``` | undefined | Used to determine if players can combat each other.
-```griefdefender.pvp-combat-command``` | false | Used to determine if a player can use commands during PvP combat.
-```griefdefender.pvp-combat-teleport``` | false | Used to determine if a player can teleport during PvP combat.
-```griefdefender.pvp-combat-timeout``` | 15 | Used to determine how many seconds PvP combat is considered to continue after the most recent damage.
-```griefdefender.radius-inspect``` | 100 | The radius in blocks used to search for nearby claims while inspecting.
 ```griefdefender.spawn-limit``` | 0 | The limit of entity spawns a claim can have.
-```griefdefender.tax-expiration``` | 7		| Number of days after not paying taxes before an automatic chest claim will be frozen.
-```griefdefender.tax-expiration-days-keep``` | 7 		| Number of days to keep a claim after frozen and before being deleted 
-```griefdefender.tax-rate``` | 1.0 | Tax is calculated by the number of claimblocks in the claim. ```Number of claimblocks * tax-rate```
 
 ## Contexts
 
