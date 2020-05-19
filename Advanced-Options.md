@@ -39,7 +39,9 @@ Reset all users bonus claimblocks
 ## Global Options
 
 Global Options can be set globally, or on a server, world, group or player.  
-They cannot be set on individual claims or claim types.
+They cannot be set on individual claims or claim types.  
+
+Permissions for using Global Options are `griefdefender.admin.claim.option.global.<optionname>`
 
 Option                                           | Default Value | Description | 
 -------------------------------------------------|---------------|--------------|
@@ -57,7 +59,9 @@ Option                                           | Default Value | Description |
 
 ## Claim Options
 
-Claim Options can be set on individual claims, claim types, server, world, group or player.
+Claim Options can be set on individual claims, claim types, server, world, group or player.  
+
+Permissions for using Claim Options are `griefdefender.user.claim.option.<optionname>`
 
 Option                                           | Default Value | Description | 
 -------------------------------------------------|---------------|--------------|
@@ -83,7 +87,9 @@ Option                                           | Default Value | Description |
 ## Admin Options
 
 Claim Options can be set on individual claims, claim types, server, world, group or player.  
-They can only be set or changed by a user with admin permissions for the option.
+They can only be set or changed by a user with admin permissions for the option.  
+
+Permissions for using Admin Options are `griefdefender.admin.claim.option.admin.<optionname>`
 
 Option                                           | Default Value | Description | 
 -------------------------------------------------|---------------|--------------|
