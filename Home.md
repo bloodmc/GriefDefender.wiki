@@ -9,6 +9,9 @@ It works out of the box and fully integrates with [LuckPerms](https://ci.lucko.m
 > **Note: Since GriefDefender relies heavily on permission contexts, it has a hard dependency on [LuckPerms]. See <https://github.com/lucko/LuckPerms/wiki/Migration> on how to migrate to LP from another permissions plugin.
 
 ## Features
+* **NEW** Rent System (Still in current development)
+* **NEW** Spawn-Limits to avoid having farms with huge amount of entities in the same place/chunk (configurabe per claim, all claims, wilderness and much more)
+* **NEW** Customizable options per claim, such as teleport delay, pvp handlers, player gamemodes, player flight mode, and much more.
 * Advanced permission options (meta).
 * Command system built on Aikar's [ACF] library.
 * Economy mode to buy/sell claims with currency.
