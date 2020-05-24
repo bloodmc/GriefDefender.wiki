@@ -1,4 +1,4 @@
-If you want to have a quickstart, there are 2 basic permissions you can give ```griefdefender.user.*``` to your players and ```griefdefender.admin.*``` to your staff.
+If you want to have a quickstart, there are 2 basic permissions you can give ```griefdefender.user.*``` to your players and both ```griefdefender.user.*```, ```griefdefender.admin.*``` to your staff/admins.
 Obviously these permissions are rather rough and if you want a more fine control read all permissions below and assign accordingly.
 
 ### IMPORTANT
