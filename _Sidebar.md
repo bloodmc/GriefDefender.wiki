@@ -3,6 +3,7 @@
 * [**Claim Management**](https://github.com/bloodmc/GriefDefender/wiki/Claim-Management)
 * [**Claim Types**](https://github.com/bloodmc/GriefDefender/wiki/Claim-Types)
 * [**Commands**](https://github.com/bloodmc/GriefDefender/wiki/Commands)
+* [**Custom Alias**](https://github.com/bloodmc/GriefDefender/wiki/Custom-Alias-Creation)
 * [**Permissions**](https://github.com/bloodmc/GriefDefender/wiki/Permissions)
 * [**PvP**](https://github.com/bloodmc/GriefDefender/wiki/PvP)
 
