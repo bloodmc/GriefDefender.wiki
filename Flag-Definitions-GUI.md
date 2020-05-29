@@ -1,3 +1,5 @@
+## Overview
+
 The flag definition system provides both users and admins the ability to manage their claim flags with ease.
 GriefDefender delivers a bundle of flag definitions by default to provide the best compatibility across servers.
 All flag definition data can be found in the following location
@@ -7,13 +9,17 @@ All flag definition data can be found in the following location
 `./plugins/GriefDefender/flags.conf`
 
 
+
 ## Admin
 
 Admins are given full control to add/remove/customize flag definitions.
 
 To add a flag definition to an existing group, open the `flags.conf` file and search for `custom-flags` section.
-Within this section, you will see 2 delivered groups 'admin' and 'user'. If you want to add a flag to the 'admin' section, do the following
+Within this section, you will see 2 delivered groups 'admin' and 'user'.  
 
+### Add new flag definition
+
+If you want to add a flag to the 'admin' section, do the following
 1. Clone an existing flag definition. We will use `ambient-spawn` for this example.
 
 ```
@@ -100,6 +106,41 @@ To locate a value for `used_item` or any other context, locate the Context colum
 Another way to find an id you are looking for is to check a community run wiki for it
 
 See https://minecraft-ids.grahamedgecombe.com/
+
+### Add flag definition that affects claim owners  
+
+To add a new flag definition to the `USER` group that also affects owners, clone an existing flag definition. We will use `fire-spread` as it is setup to set a global default as well as affect all users in claim.  
+
+```
+fire-spread {
+    contexts=[
+        "gd_claim_override=claim",
+        "gd_claim_default=global"
+    ]
+    default-value=false
+    description="Controls whether fire can spread."
+    enabled=true
+    permissions=[
+        "flag=block-spread, source=minecraft:fire"
+    ]
+}
+```
+
+```
+contexts=[
+    "gd_claim_override=claim",
+    "gd_claim_default=global"
+]
+```
+
+As you can see above, there are 2 contexts in this definition.  
+The first context `gd_claim_override=claim` will instruct GD to apply to all users in a claim including claim owners.  
+The second context `gd_claim_default=global` will instruct GD to apply this definition at startup as a default to all claim types except wilderness.  
+
+If you only want to add a definition for users in a claim and not have a global default then remove `gd_claim_default=global` and just include `gd_claim_override=claim`
+
+
+### Flags Config  
 
 For more information on what you can do with the flags config, see below
 
@@ -920,4 +961,5 @@ As a user, if you enter the `/cf` command, you will see the following
 
 ![User GUI](https://i.imgur.com/M0lIsal.png)
 
-As shown above, all user flags start off as either `true` or `false` and will represent the current active value of claim you are in.
+As shown above, all user flags start off as either `true` or `false` and will represent the current active value of claim you are in.  
+As a claim owner, by default all flags, except `fire-spread`, will only affect non-trusted users.
