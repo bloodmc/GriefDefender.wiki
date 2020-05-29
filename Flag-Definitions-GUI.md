@@ -73,9 +73,10 @@ permissions=[
 ]
 ```
 These are the flag permissions to assign this definition. Permissions can hold one or more flag entries. To add an additional line, add a `,` at end of previous then insert a new line.  
-Each line requires a `flag=<flag_name>` entry followed by either source or target.  
+Each line requires a `flag=<flag_name>` entry followed by either source or target  context.  
 If you want to apply a permission to all possible targets then don't include `target` as GD will automatically apply to all targets.  
 If you want to apply a permission to all possible sources then don't include `source` as GD will automatically apply to all sources.  
+
 All supported contexts for permissions are as follows
 ```
 source
@@ -86,6 +87,15 @@ server
 state
 world
 ```
+
+The accepted context value must be a valid identifier. To locate the proper value in game, do the following
+
+1. Run command `/gddebug record claim` - This will start a debug session in the claim you are in.
+2. Perform an action you want to manage via flag definition.
+3. Run command `/gddebug paste` - This will display a web link to view debug results.
+4. Open link, and you will see a list of actions GD checked for the claim. You will a `source` and `target` column which will contain the values you need.
+
+To locate a value for `used_item` or any other context, locate the Context column and you will see a list of all support contexts for the specific line action.
 
 For more information on what you can do with the flags config, see 
 
