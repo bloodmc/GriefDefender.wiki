@@ -97,10 +97,11 @@ The accepted context value must be a valid identifier. To locate the proper valu
 
 To locate a value for `used_item` or any other context, locate the Context column and you will see a list of all support contexts for the specific line action.
 
-For more information on what you can do with the flags config, see 
+Another way to find an id you are looking for is to check a community run wiki for it
 
-Admins have the ability to edit delivered
-When an admin runs the command, they will see the following
+See https://minecraft-ids.grahamedgecombe.com/
+
+For more information on what you can do with the flags config, see below
 
 <details>
   <summary>Custom Flag Config</summary>
