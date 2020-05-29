@@ -1,18 +1,96 @@
-The flag GUI is designed to allow both users and admins to easily administer their claim flags.
+The flag definition system provides both users and admins the ability to manage their claim flags with ease.
+GriefDefender delivers a bundle of flag definitions by default to provide the best compatibility across servers.
+All flag definition data can be found in the following location
+### Sponge
+`./config/GriefDefender/flags.conf`
+### Bukkit
+`./plugins/GriefDefender/flags.conf`
 
-The command to access the flags GUI is `/cf` or `/gd flag claim`
 
 ## Admin
 
+Admins are given full control to add/remove/customize flag definitions.
+
+To add a flag definition to an existing group, open the `flags.conf` file and search for `custom-flags` section.
+Within this section, you will see 2 delivered groups 'admin' and 'user'. If you want to add a flag to the 'admin' section, do the following
+
+1. Clone an existing flag definition. We will use `ambient-spawn` for this example.
+
+```
+ambient-spawn {
+    contexts=[
+        "gd_claim_default=global"
+    ]
+    default-value=true
+    description="Controls whether ambients, such as bats, can spawn."
+    enabled=true
+    permissions=[
+        "flag=entity-spawn, target=#ambient"
+    ]
+}
+```
+
+Lets break this example down
+
+#### Name  
+
+`ambient-spawn` - This is the name of your definition that will be displayed to users when they open it up in the flag GUI. It can be whatever you like.
+
+#### Contexts  
+
+```
+contexts=[
+        "gd_claim_default=global"
+    ]
+```
+These are the contexts the will be applied to all flag permissions.  
+It currently only supports context keys `default`, `override`, or `gd_claim=claim`.  
+The `gd_claim=claim` context is a special context which will only in the claim you are in.  
+See https://github.com/bloodmc/GriefDefender/wiki/Flags#contexts for a list of contexts and how they work.  
+Note: Delivered Flag definitions use a prefix `gd_claim`. This prefix is only required if you want to apply it to claim only but not required rest.
+
+#### Default value  
+
+`default-value=true` - This is the default-value GD will use when applying the definition during startup.  
+GD will only apply this value during startup as a transient permission if the contexts include either `gd_claim_default` or `gd_claim_override`.  
+If the definition does not contain one of these contexts then the default value is ignored.
+
+#### Description  
+
+`description="Controls whether ambients, such as bats, can spawn."` - This is the description used when a user hovers over the name in GUI.
+
+
+#### Enabled  
+
+`enabled=true` - This controls whether the definition is enabled in GD or disabled. If set to `false`, the definition will be ignored.
+
+
+#### Permissions  
+
+```
+permissions=[
+    "flag=entity-spawn, target=#ambient"
+]
+```
+These are the flag permissions to assign this definition. Permissions can hold one or more flag entries. To add an additional line, add a `,` at end of previous then insert a new line.  
+Each line requires a `flag=<flag_name>` entry followed by either source or target.  
+If you want to apply a permission to all possible targets then don't include `target` as GD will automatically apply to all targets.  
+If you want to apply a permission to all possible sources then don't include `source` as GD will automatically apply to all sources.  
+All supported contexts for permissions are as follows
+```
+source
+target
+used_item
+item_name
+server
+state
+world
+```
+
+For more information on what you can do with the flags config, see 
+
+Admins have the ability to edit delivered
 When an admin runs the command, they will see the following
-
-![Admin GUI](https://i.imgur.com/qhjURb6.png)
-
-By default, admins have access to 2 modes `PRESET` and `ADVANCED`.
-The `PRESET` mode is designed for users that a claim owner can modify to further control his/her claim.
-There are 2 delivered groups that GD ships with, `USER` and `ADMIN`.  
-By default, ALL `USER` flags start off as `undefined` which simply means it has not been set in the claim.
-Both groups are dynamically generated on server startup from config as shown below
 
 <details>
   <summary>Custom Flag Config</summary>
@@ -58,9 +136,42 @@ Both groups are dynamically generated on server startup from config as shown bel
                 # Note: If user group (admin set false), the permission is 'griefdefender.user.custom.flag.<groupname>
                 admin-group=true
                 definitions {
+                    ambient-spawn {
+                        contexts=[
+                            "gd_claim_default=global"
+                        ]
+                        default-value=true
+                        description="Controls whether ambients, such as bats, can spawn."
+                        enabled=true
+                        permissions=[
+                            "flag=entity-spawn, target=#ambient"
+                        ]
+                    }
+                    animal-spawn {
+                        contexts=[
+                            "gd_claim_default=global"
+                        ]
+                        default-value=true
+                        description="Controls whether animals, such as cows and pigs, can spawn."
+                        enabled=true
+                        permissions=[
+                            "flag=entity-spawn, target=#animal"
+                        ]
+                    }
+                    aquatic-spawn {
+                        contexts=[
+                            "gd_claim_default=global"
+                        ]
+                        default-value=true
+                        description="Controls whether aquatics, such as squids and guardians, can spawn."
+                        enabled=true
+                        permissions=[
+                            "flag=entity-spawn, target=#aquatic"
+                        ]
+                    }
                     chorus-fruit-teleport {
                         contexts=[
-                            "gd_claim_default=basic"
+                            "gd_claim_default=global"
                         ]
                         default-value=false
                         description="Controls whether a player can use chorus fruit to teleport."
@@ -71,7 +182,7 @@ Both groups are dynamically generated on server startup from config as shown bel
                     }
                     creeper-block-explosion {
                         contexts=[
-                            "gd_claim_default=basic"
+                            "gd_claim_default=global"
                         ]
                         default-value=false
                         description="Controls whether a creeper can explode blocks."
@@ -82,7 +193,7 @@ Both groups are dynamically generated on server startup from config as shown bel
                     }
                     creeper-entity-explosion {
                         contexts=[
-                            "gd_claim_default=basic"
+                            "gd_claim_default=global"
                         ]
                         default-value=false
                         description="Controls whether a creeper can explode entities."
@@ -93,7 +204,7 @@ Both groups are dynamically generated on server startup from config as shown bel
                     }
                     exp-drop {
                         contexts=[
-                            "gd_claim_default=basic"
+                            "gd_claim_default=global"
                         ]
                         default-value=true
                         description="Controls whether experience orbs can drop."
@@ -102,9 +213,20 @@ Both groups are dynamically generated on server startup from config as shown bel
                             "flag=entity-spawn, target=minecraft:xp_orb"
                         ]
                     }
+                    fall-entity-damage {
+                        contexts=[
+                            "gd_claim_default=global"
+                        ]
+                        default-value=true
+                        description="Controls whether entities can take fall damage."
+                        enabled=true
+                        permissions=[
+                            "flag=entity-damage, source=minecraft:fall"
+                        ]
+                    }
                     fall-player-damage {
                         contexts=[
-                            "gd_claim_override=global"
+                            "gd_claim_default=global"
                         ]
                         default-value=true
                         description="Controls whether players can take fall damage."
@@ -113,21 +235,55 @@ Both groups are dynamically generated on server startup from config as shown bel
                             "flag=entity-damage, target=minecraft:player, source=minecraft:fall"
                         ]
                     }
-                    fire-spread {
+                    falling-block-break {
                         contexts=[
-                            "gd_claim_override=basic"
+                            "gd_claim_default=global"
+                        ]
+                        default-value=true
+                        enabled=true
+                        permissions=[
+                            "flag=block-break, source=minecraft:falling_block"
+                        ]
+                    }
+                    fire-block-damage {
+                        contexts=[
+                            "gd_claim_default=global"
                         ]
                         default-value=false
-                        description="Controls whether fire can spread."
+                        description="Controls whether fire can cause block damage."
+                        enabled=true
+                        permissions=[
+                            "flag=block-modify, source=minecraft:fire"
+                        ]
+                    }
+                    fire-entity-damage {
+                        contexts=[
+                            "gd_claim_default=global"
+                        ]
+                        default-value=true
+                        description="Controls whether fire can cause entity damage."
                         enabled=true
                         permissions=[
                             "flag=entity-damage, source=minecraft:fire",
-                            "flag=block-modify, source=minecraft:fire"
+                            "flag=entity-damage, source=minecraft:fire_tick",
+                            "flag=entity-damage, source=minecraft:magma_block",
+                            "flag=entity-damage, source=minecraft:lava"
+                        ]
+                    }
+                    lightning-damage {
+                        contexts=[
+                            "gd_claim_default=global"
+                        ]
+                        default-value=true
+                        description="Controls whether lightning can cause harm."
+                        enabled=true
+                        permissions=[
+                            "flag=entity-damage, source=minecraft:lightning_bolt"
                         ]
                     }
                     monster-animal-damage {
                         contexts=[
-                            "gd_claim_default=basic"
+                            "gd_claim_default=global"
                         ]
                         default-value=false
                         description="Controls whether monsters can deal damage to animals."
@@ -139,7 +295,7 @@ Both groups are dynamically generated on server startup from config as shown bel
                     }
                     monster-player-damage {
                         contexts=[
-                            "gd_claim_default=basic"
+                            "gd_claim_default=global"
                         ]
                         default-value=true
                         description="Controls whether monsters can deal damage to players."
@@ -151,7 +307,7 @@ Both groups are dynamically generated on server startup from config as shown bel
                     }
                     monster-spawn {
                         contexts=[
-                            "gd_claim_default=basic"
+                            "gd_claim_default=global"
                         ]
                         default-value=true
                         description="Controls whether monsters, such as creepers and skeletons, can spawn."
@@ -160,21 +316,34 @@ Both groups are dynamically generated on server startup from config as shown bel
                             "flag=entity-spawn, target=#monster"
                         ]
                     }
+                    piston-item-spawn {
+                        contexts=[
+                            "gd_claim_default=global"
+                        ]
+                        default-value=true
+                        enabled=true
+                        permissions=[
+                            "flag=item-spawn, source=minecraft:piston",
+                            "flag=item-spawn, source=minecraft:sticky_piston"
+                        ]
+                    }
                     piston-use {
                         contexts=[
-                            "gd_claim_default=basic"
+                            "gd_claim_default=global"
                         ]
                         default-value=true
                         description="Controls whether pistons can be used."
                         enabled=true
                         permissions=[
                             "flag=block-break, source=minecraft:piston",
-                            "flag=block-place, source=minecraft:piston"
+                            "flag=block-place, source=minecraft:piston",
+                            "flag=block-break, source=minecraft:sticky_piston",
+                            "flag=block-place, source=minecraft:sticky_piston"
                         ]
                     }
                     player-block-break {
                         contexts=[
-                            "gd_claim_default=basic"
+                            "gd_claim_default=global"
                         ]
                         default-value=false
                         description="Controls whether players can break blocks."
@@ -185,7 +354,7 @@ Both groups are dynamically generated on server startup from config as shown bel
                     }
                     player-block-interact {
                         contexts=[
-                            "gd_claim_default=basic"
+                            "gd_claim_default=global"
                         ]
                         default-value=false
                         description="Controls whether players can interact with blocks.\n&bNote&f: This does not include inventory blocks such as chests."
@@ -196,7 +365,7 @@ Both groups are dynamically generated on server startup from config as shown bel
                     }
                     player-block-place {
                         contexts=[
-                            "gd_claim_default=basic"
+                            "gd_claim_default=global"
                         ]
                         default-value=false
                         description="Controls whether players can place blocks."
@@ -207,7 +376,7 @@ Both groups are dynamically generated on server startup from config as shown bel
                     }
                     player-damage {
                         contexts=[
-                            "gd_claim_default=basic"
+                            "gd_claim_default=global"
                         ]
                         default-value=true
                         description="Controls whether players can be damaged."
@@ -218,7 +387,7 @@ Both groups are dynamically generated on server startup from config as shown bel
                     }
                     player-enderpearl-interact {
                         contexts=[
-                            "gd_claim_default=basic"
+                            "gd_claim_default=global"
                         ]
                         default-value=true
                         description="Controls whether players can use an enderpearl."
@@ -240,7 +409,7 @@ Both groups are dynamically generated on server startup from config as shown bel
                     }
                     player-entity-interact {
                         contexts=[
-                            "gd_claim_default=basic"
+                            "gd_claim_default=global"
                         ]
                         default-value=true
                         description="Controls whether players can interact with entities.\n&bNote&f: This does not include chest access with entities such as horses."
@@ -262,7 +431,7 @@ Both groups are dynamically generated on server startup from config as shown bel
                     }
                     player-item-drop {
                         contexts=[
-                            "gd_claim_default=basic"
+                            "gd_claim_default=global"
                         ]
                         default-value=true
                         description="Controls whether players can drop items."
@@ -273,7 +442,7 @@ Both groups are dynamically generated on server startup from config as shown bel
                     }
                     player-item-pickup {
                         contexts=[
-                            "gd_claim_default=basic"
+                            "gd_claim_default=global"
                         ]
                         default-value=true
                         description="Controls whether players can pickup items."
@@ -282,9 +451,20 @@ Both groups are dynamically generated on server startup from config as shown bel
                             "flag=item-pickup, source=minecraft:player"
                         ]
                     }
+                    player-itemframe-interact {
+                        contexts=[
+                            "gd_claim_default=global"
+                        ]
+                        default-value=false
+                        description="Controls whether players can interact with item frames."
+                        enabled=true
+                        permissions=[
+                            "flag=interact-entity-secondary, target=minecraft:item_frame, source=minecraft:player"
+                        ]
+                    }
                     player-portal-use {
                         contexts=[
-                            "gd_claim_default=basic"
+                            "gd_claim_default=global"
                         ]
                         default-value=true
                         description="Controls whether players can use portals."
@@ -295,7 +475,7 @@ Both groups are dynamically generated on server startup from config as shown bel
                     }
                     player-teleport-from {
                         contexts=[
-                            "gd_claim_default=basic"
+                            "gd_claim_default=global"
                         ]
                         default-value=true
                         description="Controls whether players can teleport from this claim."
@@ -306,7 +486,7 @@ Both groups are dynamically generated on server startup from config as shown bel
                     }
                     player-teleport-to {
                         contexts=[
-                            "gd_claim_default=basic"
+                            "gd_claim_default=global"
                         ]
                         default-value=true
                         description="Controls whether players can teleport to this claim."
@@ -315,9 +495,20 @@ Both groups are dynamically generated on server startup from config as shown bel
                             "flag=entity-teleport-to, target=minecraft:player"
                         ]
                     }
+                    pvp {
+                        contexts=[
+                            "gd_claim_default=global"
+                        ]
+                        default-value=true
+                        description="Controls whether PvP combat is allowed."
+                        enabled=true
+                        permissions=[
+                            "flag=entity-damage, target=minecraft:player, source=minecraft:player"
+                        ]
+                    }
                     tnt-block-explosion {
                         contexts=[
-                            "gd_claim_default=basic"
+                            "gd_claim_default=global"
                         ]
                         default-value=false
                         description="Controls whether tnt can explode blocks."
@@ -328,7 +519,7 @@ Both groups are dynamically generated on server startup from config as shown bel
                     }
                     tnt-entity-explosion {
                         contexts=[
-                            "gd_claim_default=basic"
+                            "gd_claim_default=global"
                         ]
                         default-value=false
                         description="Controls whether tnt can explode entities."
@@ -337,9 +528,32 @@ Both groups are dynamically generated on server startup from config as shown bel
                             "flag=explosion-entity, source=minecraft:tnt"
                         ]
                     }
+                    turtle-egg-hatch {
+                        contexts=[
+                            "gd_claim_default=global"
+                        ]
+                        default-value=true
+                        description="Controls whether turtle eggs can hatch."
+                        enabled=true
+                        permissions=[
+                            "flag=block-break, source=minecraft:turtle_egg, target=minecraft:air"
+                        ]
+                    }
+                    villager-farm {
+                        contexts=[
+                            "gd_claim_override=claim",
+                            "gd_claim_default=global"
+                        ]
+                        default-value=true
+                        description="Controls whether villages can farm crops."
+                        enabled=true
+                        permissions=[
+                            "flag=block-break, target=#crop, source=minecraft:villager"
+                        ]
+                    }
                     wither-block-break {
                         contexts=[
-                            "gd_claim_default=basic"
+                            "gd_claim_default=global"
                         ]
                         default-value=false
                         description="Controls whether withers can break blocks."
@@ -350,7 +564,7 @@ Both groups are dynamically generated on server startup from config as shown bel
                     }
                     wither-entity-break {
                         contexts=[
-                            "gd_claim_default=basic"
+                            "gd_claim_default=global"
                         ]
                         default-value=false
                         description="Controls whether withers can damage entities."
@@ -375,7 +589,7 @@ Both groups are dynamically generated on server startup from config as shown bel
                 definitions {
                     block-trampling {
                         contexts=[
-                            "gd_claim_default=basic"
+                            "gd_claim_default=global"
                         ]
                         default-value=false
                         description="Controls whether farmland and turtle eggs can be trampled."
@@ -386,7 +600,7 @@ Both groups are dynamically generated on server startup from config as shown bel
                     }
                     chest-access {
                         contexts=[
-                            "gd_claim_default=basic"
+                            "gd_claim_default=global"
                         ]
                         default-value=false
                         description="Controls whether a player can access chest inventories."
@@ -398,9 +612,9 @@ Both groups are dynamically generated on server startup from config as shown bel
                     }
                     crop-growth {
                         contexts=[
-                            "gd_claim_default=basic"
+                            "gd_claim_default=global"
                         ]
-                        default-value=false
+                        default-value=true
                         description="Controls whether crops can grow."
                         enabled=true
                         permissions=[
@@ -409,7 +623,7 @@ Both groups are dynamically generated on server startup from config as shown bel
                     }
                     damage-animals {
                         contexts=[
-                            "gd_claim_default=basic"
+                            "gd_claim_default=global"
                         ]
                         default-value=false
                         description="Controls whether animals can be damaged."
@@ -420,7 +634,7 @@ Both groups are dynamically generated on server startup from config as shown bel
                     }
                     enderman-grief {
                         contexts=[
-                            "gd_claim_default=basic"
+                            "gd_claim_default=global"
                         ]
                         default-value=false
                         description="Controls whether enderman can grief."
@@ -429,20 +643,21 @@ Both groups are dynamically generated on server startup from config as shown bel
                             "flag=block-break, source=minecraft:enderman"
                         ]
                     }
-                    fire-damage {
+                    fire-spread {
                         contexts=[
-                            "gd_claim_default=basic"
+                            "gd_claim_override=claim",
+                            "gd_claim_default=global"
                         ]
                         default-value=false
-                        description="Controls whether fire can cause damage."
+                        description="Controls whether fire can spread."
                         enabled=true
                         permissions=[
-                            "flag=block-modify, source=minecraft:fire"
+                            "flag=block-spread, source=minecraft:fire"
                         ]
                     }
                     grass-growth {
                         contexts=[
-                            "gd_claim_default=basic"
+                            "gd_claim_default=global"
                         ]
                         default-value=true
                         description="Controls whether grass can grow."
@@ -453,7 +668,7 @@ Both groups are dynamically generated on server startup from config as shown bel
                     }
                     ice-form {
                         contexts=[
-                            "gd_claim_default=basic"
+                            "gd_claim_default=global"
                         ]
                         default-value=true
                         description="Controls whether ice can form."
@@ -464,7 +679,7 @@ Both groups are dynamically generated on server startup from config as shown bel
                     }
                     ice-melt {
                         contexts=[
-                            "gd_claim_default=basic"
+                            "gd_claim_default=global"
                         ]
                         default-value=true
                         description="Controls whether ice can melt."
@@ -475,7 +690,7 @@ Both groups are dynamically generated on server startup from config as shown bel
                     }
                     lava-flow {
                         contexts=[
-                            "gd_claim_default=basic"
+                            "gd_claim_default=global"
                         ]
                         default-value=false
                         description="Controls whether lava can flow."
@@ -486,7 +701,7 @@ Both groups are dynamically generated on server startup from config as shown bel
                     }
                     leaf-decay {
                         contexts=[
-                            "gd_claim_default=basic"
+                            "gd_claim_default=global"
                         ]
                         default-value=true
                         description="Controls whether leaves can decay."
@@ -497,7 +712,7 @@ Both groups are dynamically generated on server startup from config as shown bel
                     }
                     lighter {
                         contexts=[
-                            "gd_claim_default=basic"
+                            "gd_claim_default=global"
                         ]
                         default-value=false
                         description="Controls whether a player can use flint and steel."
@@ -506,20 +721,9 @@ Both groups are dynamically generated on server startup from config as shown bel
                             "flag=interact-item-secondary, target=minecraft:flint_and_steel"
                         ]
                     }
-                    lightning {
-                        contexts=[
-                            "gd_claim_default=basic"
-                        ]
-                        default-value=false
-                        description="Controls whether lightning can cause harm."
-                        enabled=true
-                        permissions=[
-                            "flag=entity-damage, source=minecraft:lightning_bolt"
-                        ]
-                    }
                     mushroom-growth {
                         contexts=[
-                            "gd_claim_default=basic"
+                            "gd_claim_default=global"
                         ]
                         default-value=true
                         description="Controls whether mushrooms can grow."
@@ -530,7 +734,7 @@ Both groups are dynamically generated on server startup from config as shown bel
                     }
                     mycelium-spread {
                         contexts=[
-                            "gd_claim_default=basic"
+                            "gd_claim_default=global"
                         ]
                         default-value=true
                         description="Controls whether mycelium can spread."
@@ -539,20 +743,9 @@ Both groups are dynamically generated on server startup from config as shown bel
                             "flag=block-spread, target=minecraft:mycelium"
                         ]
                     }
-                    pvp {
-                        contexts=[
-                            "gd_claim_default=basic"
-                        ]
-                        default-value=true
-                        description="Controls whether PvP combat is allowed."
-                        enabled=true
-                        permissions=[
-                            "flag=entity-damage, source=minecraft:lava, target=minecraft:air"
-                        ]
-                    }
                     ride {
                         contexts=[
-                            "gd_claim_default=basic"
+                            "gd_claim_default=global"
                         ]
                         default-value=true
                         description="Controls whether vehicles(including animals) can be mounted."
@@ -564,7 +757,7 @@ Both groups are dynamically generated on server startup from config as shown bel
                     }
                     sleep {
                         contexts=[
-                            "gd_claim_default=basic"
+                            "gd_claim_default=global"
                         ]
                         default-value=true
                         description="Controls whether players can sleep in beds."
@@ -576,40 +769,42 @@ Both groups are dynamically generated on server startup from config as shown bel
                     }
                     snow-fall {
                         contexts=[
-                            "gd_claim_default=basic"
+                            "gd_claim_override=claim",
+                            "gd_claim_default=global"
                         ]
                         default-value=true
                         description="Controls whether snow can fall."
                         enabled=true
                         permissions=[
-                            "flag=block-place, target=minecraft:snow"
+                            "flag=block-place, target=minecraft:snow, source=minecraft:air"
                         ]
                     }
                     snow-melt {
                         contexts=[
-                            "gd_claim_default=basic"
+                            "gd_claim_override=claim",
+                            "gd_claim_default=global"
                         ]
                         default-value=true
                         description="Controls whether snow can melt."
                         enabled=true
                         permissions=[
-                            "flag=block-break, target=minecraft:snow"
+                            "flag=block-break, source=minecraft:snow, target=minecraft:air"
                         ]
                     }
                     snowman-trail {
                         contexts=[
-                            "gd_claim_default=basic"
+                            "gd_claim_default=global"
                         ]
                         default-value=true
                         description="Controls whether snowmen can create snow beneath them."
                         enabled=true
                         permissions=[
-                            "flag=block-modify, source=minecraft:snowman"
+                            "flag=block-place, source=minecraft:snow_golem, target=minecraft:snow"
                         ]
                     }
                     soil-dry {
                         contexts=[
-                            "gd_claim_default=basic"
+                            "gd_claim_default=global"
                         ]
                         default-value=true
                         description="Controls whether soil will dry."
@@ -618,57 +813,35 @@ Both groups are dynamically generated on server startup from config as shown bel
                             "flag=block-modify, state=moisture:0"
                         ]
                     }
-                    spawn-ambient {
-                        contexts=[
-                            "gd_claim_default=basic"
-                        ]
-                        default-value=true
-                        description="Controls whether ambients, such as bats, can spawn."
-                        enabled=true
-                        permissions=[
-                            "flag=entity-spawn, target=#ambient"
-                        ]
-                    }
-                    spawn-animal {
-                        contexts=[
-                            "gd_claim_default=basic"
-                        ]
-                        default-value=true
-                        description="Controls whether animals, such as cows and pigs, can spawn."
-                        enabled=true
-                        permissions=[
-                            "flag=entity-spawn, target=#animal"
-                        ]
-                    }
-                    spawn-aquatic {
-                        contexts=[
-                            "gd_claim_default=basic"
-                        ]
-                        default-value=true
-                        description="Controls whether aquatics, such as squids and guardians, can spawn."
-                        enabled=true
-                        permissions=[
-                            "flag=entity-spawn, target=#aquatic"
-                        ]
-                    }
                     vehicle-use {
                         contexts=[
-                            "gd_claim_default=basic"
+                            "gd_claim_default=global"
                         ]
                         default-value=false
                         description="Controls whether vehicles(boats, minecarts, etc.) can be placed, ridden and broken."
                         enabled=true
                         permissions=[
-                            "flag=interact-block-secondary, used_item=#vehicle",
-                            "flag=interact-item-secondary, target=#vehicle",
-                            "flag=entity-damage, target=#vehicle",
-                            "flag=entity-riding, target=#vehicle",
-                            "flag=interact-entity-secondary, target=#vehicle"
+                            "flag=interact-block-secondary, used_item=#vehicle, source=minecraft:player",
+                            "flag=interact-item-secondary, target=#vehicle, source=minecraft:player",
+                            "flag=entity-damage, target=#vehicle, source=minecraft:player",
+                            "flag=entity-riding, target=#vehicle, source=minecraft:player",
+                            "flag=interact-entity-secondary, target=#vehicle, source=minecraft:player"
+                        ]
+                    }
+                    villager-trade {
+                        contexts=[
+                            "gd_claim_default=global"
+                        ]
+                        default-value=true
+                        description="Controls whether players can trade with villagers."
+                        enabled=true
+                        permissions=[
+                            "flag=interact-entity-secondary, target=minecraft:villager, source=minecraft:player"
                         ]
                     }
                     vine-growth {
                         contexts=[
-                            "gd_claim_default=basic"
+                            "gd_claim_default=global"
                         ]
                         default-value=true
                         description="Controls whether vines(and kelp) can grow."
@@ -679,7 +852,7 @@ Both groups are dynamically generated on server startup from config as shown bel
                     }
                     water-flow {
                         contexts=[
-                            "gd_claim_default=basic"
+                            "gd_claim_default=global"
                         ]
                         default-value=false
                         description="Controls whether water can flow."
@@ -698,28 +871,42 @@ Both groups are dynamically generated on server startup from config as shown bel
             }
         }
     }
-}
 ```
 
 </details>
 
-Admins are free to fully customize the delivered flag definitions as they see fit. Read the config comments on how to create your own flag definitions.
+## GUI  
+
+The flag GUI is designed to allow both users and admins to easily administer their claim flags.
+
+The command to access the flags GUI is `/cf` or `/gd flag claim`
+
+### Permissions  
 
 The following permission controls access to each user flag `griefdefender.user.custom.flag.<group>.<flagname>`.
 As an example, lets assume you want to deny user access to the `damage-animals` flag. You would enter the following in LuckPerms , `/lp group <groupname> set griefdefender.user.custom.flag.user.damage-animals false`
 
-If you want to modify `USER` flag definitions in a claim that you do not own, you must have ignoreclaims permissions and enter `/ignoreclaims` before executing `/cf` command.
+### ADMIN
+![Admin GUI](https://i.imgur.com/MC3JBU9.png)
+![Admin User GUI](https://i.imgur.com/mJzBiKX.png)
 
-The ADMIN tab in GUI will list the delivered admin flag definitions which are designed to be a bit more user friendly for staff members that have control to modify server flags.
 
+By default, admins have access to 2 modes `PRESET` and `ADVANCED`.
+The `PRESET` mode is directly linked to the flag definitions config file. Each group is read into the GUI as a tab along with its definitions.
+There are 2 delivered groups that GD ships with, `USER` and `ADMIN`. 
+ 
+The `ADMIN` group will do a direct lookup to LuckPerms start off as the `default-value` configured in `flags.conf`.  
+Note: This tab does NOT automatically apply to claim unless the flag definition uses `gd_claim=claim`. To make flags easier to administer for staff, GD will automatically merge all admin flag definitions into the USER tab where you can toggle to apply to claim only.
 
-## User
+As a claim owner, if you want to test what non-trusted users experience in your claim, use the `/cfd` (claim flag debug) command which will toggle you as a non-trusted user for test purposes. When done testing, simply run `/cfd` again to disable it.
+
+### USER
+
+:warning: If you want to modify `USER` flag definitions in a claim that you do not own, you must have ignoreclaims permissions and enter `/ignoreclaims` before executing `/cf` command.
+
 
 As a user, if you enter the `/cf` command, you will see the following
 
-![User GUI](https://i.imgur.com/phLGMou.png)
+![User GUI](https://i.imgur.com/M0lIsal.png)
 
-As shown above, all user flags start off as `undefined` which simply means the owner of claim you are standing in has not set any user flags.
-Note: This does NOT mean the claim is not protected, it just means that GD will fallback to default flag permissions to determine if a specific action should be protected or not.
-
-As a claim owner, if you want to test what non-trusted users experience in your claim, use the `/cfd` (claim flag debug) command which will toggle you as a non-trusted user for test purposes. When done testing, simply run `/cfd` again to disable it.
+As shown above, all user flags start off as either `true` or `false` and will represent the current active value of claim you are in.
