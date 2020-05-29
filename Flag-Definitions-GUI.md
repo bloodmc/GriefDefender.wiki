@@ -912,7 +912,7 @@ Note: This tab does NOT automatically apply to claim unless the flag definition 
 As a claim owner, if you want to test what non-trusted users experience in your claim, use the `/cfd` (claim flag debug) command which will toggle you as a non-trusted user for test purposes. When done testing, simply run `/cfd` again to disable it.
 
 ### USER
-:warning: User flags will ONLY affect the claim you are in.
+:warning: User flags will ONLY affect the claim you are in.  
 :warning: If you want to modify `USER` flag definitions in a claim that you do not own, you must have ignoreclaims permissions and enter `/ignoreclaims` before executing `/cf` command.
 
 
