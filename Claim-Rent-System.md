@@ -29,7 +29,7 @@ After you have properly modified the config and did `/gdreload` or (better) rest
 
 This system currently works fine for Basic, Town and Subdivided claims.
 
-![Renting Sign](https://i.imgur.com/SSQJmKr.png)
+![Renting Sign](https://i.imgur.com/sPB7pMs.png)
 
 In order to start renting your claim, you need to put a sign inside a specific owned claim, and fill it using the following format:
 
