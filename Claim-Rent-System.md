@@ -44,16 +44,16 @@ rent
 ```
 GD
 rent
-100/d
-30
+100d
+5 30
 ```
-This example means that you will charge **100 per day** and your claim will be available for rent up to **30 days.**
+This example means that you will charge a minimum of ***500*** to start the rental (5 x 100) which will give the user 5 hours already paid and your claim will be available for rent up to **30 days.**  
 
 ### Example 2
 ```
 GD
 rent
-10/h
+10h
 60
 ```
 This example means that you will charge **10 per hour** and your claim will be available for rent up to **60 days.**
@@ -62,9 +62,9 @@ This example means that you will charge **10 per hour** and your claim will be a
 ```
 GD
 rent
-100/d
+100d
 ```
-This example means that you will charge **100 per day** and your claim will be avaible for rent with unlimited time.
+This example means that you will charge **100 per day** and your claim will be available for rent with unlimited time.
 
 **Sidenote:** The rent time availability of your claim will start ticking as soon as you set up the sign, which means that if you start a rental with a max of **30 days** and a person starts renting it on the 5th day, that user will only have the claim available for **25 days**.
 
