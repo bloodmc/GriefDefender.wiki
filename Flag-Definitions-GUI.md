@@ -950,6 +950,14 @@ There are 2 delivered groups that GD ships with, `USER` and `ADMIN`.
 The `ADMIN` group will do a direct lookup to LuckPerms start off as the `default-value` configured in `flags.conf`.  
 Note: This tab does NOT automatically apply to claim unless the flag definition uses `gd_claim=claim`. To make flags easier to administer for staff, GD will automatically merge all admin flag definitions into the USER tab where you can toggle to apply to claim only.
 
+#### Colors
+The GUI colors based on how the flag is applied to claims.  Here is a list of colors and what they mean  
+`Purple` - A purple color flag means it uses the `default` context which will apply the flag to all claims except wilderness.  
+`Yellow` - A yellow color flag means it uses the `claim` context and will only apply to the claim you are standing in.  
+Note: These flags do not apply at startup and must be toggled in order to take affect. By default, the active value will be whatever is set as a default or in the claim.  
+`Red` - A red color flag means it uses the `override` context and will be forced to all claims of the type specified.  
+Note: Overrides will always affect owners of claims too. They function like bans.
+
 As a claim owner, if you want to test what non-trusted users experience in your claim, use the `/cfd` (claim flag debug) command which will toggle you as a non-trusted user for test purposes. When done testing, simply run `/cfd` again to disable it.
 
 ### USER
