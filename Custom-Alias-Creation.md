@@ -15,4 +15,5 @@ Here is one example of using the brand new fly-speed option. This example was de
 ```
 
 You could basically make anything from GriefDefender shortened with custom alias.
+
 **NOTE:** For this specific case, apart from having a CMI permission to execute the `/fspeed` command, the player also needs to have the GriefDefender permission to alter Advanced Options. For more information: [See Advanced Options Wiki](https://github.com/bloodmc/GriefDefender/wiki/Advanced-Options)
