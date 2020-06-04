@@ -13,6 +13,7 @@ Here is one example of using the brand new fly-speed option. This example was de
     - cop [playerName] player-fly-speed $1 context[default=global]
     Perm: true
 ```
+This will result on a player executing `/fspeed 0.5` and having his flight updated immediately, instead of using the longer input.
 
 You could basically make anything from GriefDefender shortened with custom alias.
 
