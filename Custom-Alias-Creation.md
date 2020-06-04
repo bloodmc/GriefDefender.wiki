@@ -10,9 +10,7 @@ Here is one example of using the brand new fly-speed option. This example was de
  CustomAlias:
   fspeed:
     Cmds:
-    - asConsole! lp user [playerName] meta set griefdefender.player-fly-speed $1
-    - asConsole! cmi msg [playerName] !&aFlight Speed set to &6$1
-    - asConsole! cmi msg [playerName] !&aTo make it effective, please join and leave a claim.
+    - cop [playerName] player-fly-speed $1 context[default=global]
     Perm: true
 ```
 
