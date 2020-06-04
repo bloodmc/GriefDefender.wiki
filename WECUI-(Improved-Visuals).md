@@ -21,4 +21,4 @@ Simply place both WECUI and Fabric API jars into the mods client folder.
 
 If installed correctly, you should be able to see the same visuals as above when you right-click on a claim using a stick.
 
-**Disclaimer:** It's a known issue that Shaders don't get along with this feature due to Optifine having its own rendering pipeline, so shaders are probably even more custom and just plain break certain things. Resource packs, on the other hand, will work fine. Therefore, use at your own risk.
+**Disclaimer:** It's a known issue that Shaders don't get along with this feature due to Optifine having its own rendering pipeline. Shaders are probably even more custom and just plain break certain things. Resource packs, on the other hand, will work fine. Therefore, use at your own risk.
