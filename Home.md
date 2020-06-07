@@ -27,6 +27,8 @@ It works out of the box and fully integrates with [LuckPerms](https://ci.lucko.m
 * Tracking system for improved protection.  
 * WorldGuard support.
 * Vault support.
+* Dynmap support.
+* McMMO support.
 
 [ACF]: https://github.com/aikar/commands
 [Discord]: https://discord.gg/jy4FQDz
