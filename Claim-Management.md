@@ -34,8 +34,8 @@ You can give other players access to your basic claim using the [trust commands]
 
 ## How to disable claiming in a specific world
 
-To disable claiming for a specific group of users in a world called `valhalla`, enter the following command  
-`/lp group <group> permission set griefdefender.user.* false world=valhalla`
+To disable creating claims for a specific group of users in a world called `valhalla`, enter the following command  
+`/lp group <group> permission set griefdefender.user.claim.create.* false world=valhalla`
 
 ## How to disable GD in a specific world
 
