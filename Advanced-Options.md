@@ -80,6 +80,7 @@ Option                                           | Default Value | Description |
 ```griefdefender.pvp-combat-command``` | false | Used to determine if a player can use commands during PvP combat.
 ```griefdefender.pvp-combat-teleport``` | false | Used to determine if a player can teleport during PvP combat.
 ```griefdefender.pvp-combat-timeout``` | 15 | Used to determine how many seconds PvP combat is considered to continue after the most recent damage.
+```griefdefender.rent-restore``` | false | Used to determine if a rent owner has permission to have their claim automatically restored on rent end date.<br />Note: This requires the claim rental to have an end date.
 ```griefdefender.tax-expiration``` | 7		| Number of days after not paying taxes before an automatic chest claim will be frozen.
 ```griefdefender.tax-expiration-days-keep``` | 7 		| Number of days to keep a claim after frozen and before being deleted 
 ```griefdefender.tax-rate``` | 1.0 | Tax is calculated by the number of claimblocks in the claim. ```Number of claimblocks * tax-rate```
