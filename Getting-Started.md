@@ -53,28 +53,28 @@ You can change a number of settings in the [config file](https://github.com/bloo
 
 Global configuration files can affect all of a server’s worlds and dimensions. This is the default level for configs. Dimension configuration files are used to affect a certain dimension or group of worlds. These types of configs will override the global config files. World configuration files are used to modify individual worlds only. World configs override dimension and global configs.
 
-Claim data can be found inside the folder of the dimension the claim is in, e.g. all overworld world claims are saved inside `config/GriefDefender/worlds/minecraft/overworld/world/ClaimData`.
+Claim data can be found inside the folder of the dimension the claim is in, e.g. all overworld world claims are saved inside 
 
-By default player data for all worlds combined is found inside the ´GlobalPlayerData´ folder at the root of the GriefGrevention configuration folder. If you set `use-global-storage=false` inside your `global.conf` each dimension will save its player data separately, this will for example change that accrued blocks are per dimension and related to the time spend in that specific dimension.
-
+`config/GriefDefender/worlds/minecraft/overworld/world/ClaimData` for Sponge  
+`plugins/GriefDefender/worlds/minecraft/overworld/world/ClaimData` for Bukkit  
 
  
 ### Permissions
 
-After install GriefDefender correctly, you need to give your players permission to claim land, they aren't given by default. The only permission needed for basic GP setup is `griefdefender.user.*`. For basic admin setup, use the permission `griefdefender.admin.*`. 
+After install GriefDefender correctly, you need to give your players permission to claim land, they aren't given by default. The only permission needed for basic GD setup is `griefdefender.user.*`. For basic admin setup, give admins the permission `griefdefender.admin.*` and `griefdefender.user.*`. 
 
 If you want more fine tuned permissions you can find all permissions [here](https://github.com/bloodmc/GriefDefender/wiki/Permissions) and for a list of all command permissions & their usage check [here](https://github.com/bloodmc/GriefDefender/wiki/Commands-Usage-&-Permissions). 
 
 If you believe that commands might be a little longer or hard to memorize, consider creating custom alias. [Click here for more information](https://github.com/bloodmc/GriefDefender/wiki/Custom-Alias-Creation)
 
-To apply the above permissions in LuckPerms, run the following command
+To apply the above permissions to a group in LuckPerms, run the following command
 
 ```
-/lp group <defaultgroup> permission set griefdefender.user.*
+/lp group <group> permission set griefdefender.user.*
 ```
 
-For ´defaultgroup´ use your default group, use "default" if you don't have one.
+For ´group´ use your default group, use "default" if you don't have one.
 
-[Paper]: https://github.com/PaperMC/Paper.git
+[Paper]: https://papermc.io/downloads
 [Spigot]: https://www.spigotmc.org/wiki/buildtools/
 [Sponge]: https://www.spongepowered.org/downloads
