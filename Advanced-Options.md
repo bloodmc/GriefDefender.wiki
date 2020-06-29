@@ -113,7 +113,7 @@ Context                                          |     Value     | Description |
 
 
 ## Option Config  
-On server startup, GD will generate a file named `options.conf` which will have various configs to control options.  
+On server startup, GD will generate a file named `options.conf` which will have various settings to manage options.  
 
 ### Default Options  
 The default options section `default-options` controls the default transient meta values that GD will set in LP at server startup.  
