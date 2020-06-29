@@ -2,8 +2,6 @@
 
 This new system will allow you to set your claim up for rent and earn some money on the way. 
 
-**DISCLAIMER:** As for May 15th, 2020 this system is still in constant development, so bugs and issues may still appear. If that's your case, reach us on Discord for follow-up. _(We don't recommend to use it on production server yet. Use at your own risk.)_
-
 # How to enable it
 
 Open your global.conf file and under economy section, you will find the following lines:
