@@ -109,3 +109,55 @@ Context                                          |     Value     | Description |
 -------------------------------------------------|---------------|--------------|
 ```gd_claim_default```    |   ```admin```<br>```basic```<br>```subdivision```<br>```town```<br>```global```<br>```user```  | Applies context as a default to all claims of type specified. <br />Note: Use `global` as value to apply to all types.<br />Note: Use `user` as value to apply to all types EXCEPT wilderness.
 ```gd_claim_override```   |   ```admin```<br>```basic```<br>```claim```<br>```subdivision```<br>```town```<br>```global```<br>```user```  | Applies context as an override to all claims of type specified. <br />Note: Use `global` as value to apply to all types.<br />Note: Use `user` as value to apply to all types EXCEPT wilderness.
+
+
+
+## Option Config  
+On server startup, GD will generate a file named `options.conf` which will have various configs to control options.  
+
+### Default Options  
+The default options section `default-options` controls the default transient meta values that GD will set in LP at server startup.  
+There are 4 subsections within this section.  
+
+`default-user-basic-options` - Controls the default transient meta values for basic claims.  
+`default-user-options` - Controls the default transient meta values used for all claims.  
+`default-user-subdivision-options` - Controls the default transient meta values for subdivision claims.  
+`default-user-town-options` - Controls the default transient meta values for town claims.  
+
+### Option Control  
+The option control section lets you enable/disable option functionality. By default, all player/pvp and spawn options are disabled. To enable this functionality, you will need to set the corresponding option to true.  
+
+Here are the delivered options that can be controlled  
+```
+option-control {
+    player-command-enter=false
+    player-command-exit=false
+    player-deny-flight=false
+    player-deny-godmode=false
+    player-deny-hunger=false
+    player-fly-speed=false
+    player-gamemode=false
+    player-health-regen=false
+    player-keep-inventory=false
+    player-keep-level=false
+    player-teleport-delay=false
+    player-walk-speed=false
+    player-weather=false
+    pvp=false
+    pvp-combat-command=false
+    pvp-combat-teleport=false
+    pvp-combat-timeout=false
+    spawn-limit=false
+}
+```
+
+### Vanilla fallback values  
+This section is currently only used for player fly and walk default speeds. If your server uses a different default value, you can adjust it here.  
+
+The delivered defaults are  
+```
+vanilla-fallback-values {
+    player-fly-speed="0.1"
+    player-walk-speed="0.2"
+}
+```
