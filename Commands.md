@@ -19,6 +19,7 @@ Arguments Key: \<required\> [optional]
 * [/gd claim inherit](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-inherit)
 * [/gd claim list [\<player\> [world]]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-list)
 * [/gd claim name [name]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-name)
+* [/gd claim rent create [\<rate\> [max_days]]|info|list|cancel](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-rent)
 * [/gd claim setspawn](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-setspawn)
 * [/gd claim spawn](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-spawn)
 * [/gd claim transfer [player]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-transfer)
@@ -170,6 +171,14 @@ ___
 #### `/gd claim name`
 **Arguments**: `<name>`  
 Sets the name of your claim
+
+
+___
+#### `/gd claim rent`
+**Arguments**: `create [<rate> [<max_days>]]|info|list|cancel]`  
+Used to rent/list claims.  
+Note: Requires economy plugin.
+
 
 ___
 #### `/gd claim setspawn`
