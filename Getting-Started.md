@@ -7,6 +7,8 @@
 * [LuckPerms](https://luckperms.github.io/) permission plugin.  
 > **NOTE: GD only supports LuckPerms v5.**
 
+:warning: GD makes heavy use of LP's `default group`. Make sure your LP groups are inheriting the `default` group or GD will not function properly. LP also strongly recommends to never disable this group. See https://github.com/lucko/LuckPerms/wiki/Default-Groups#where-to-start :warning: 
+
 ##### Sponge
 * An up-to-date [Sponge].
 
