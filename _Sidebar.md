@@ -8,7 +8,7 @@
 * [**PvP**](https://github.com/bloodmc/GriefDefender/wiki/PvP)
 
 ### Advanced Usage
-* [**Advanced Options**](https://github.com/bloodmc/GriefDefender/wiki/Advanced-Options)
+* [**Options**](https://github.com/bloodmc/GriefDefender/wiki/Options-(Meta))
 * [**Claiminfo**](https://github.com/bloodmc/GriefDefender/wiki/Claiminfo)
 * [**Debugging**](https://github.com/bloodmc/GriefDefender/wiki/Debugging)
 * [**Flags**](https://github.com/bloodmc/GriefDefender/wiki/Flags)
