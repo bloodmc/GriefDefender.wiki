@@ -22,6 +22,9 @@
 * [**PlaceholderAPI**](https://github.com/bloodmc/GriefDefender/wiki/PlaceholderAPI)
 * [**WECUI**](https://github.com/bloodmc/GriefDefender/wiki/WECUI-(Improved-Visuals))
 
+### Mods
+* [**Pixelmon**](https://github.com/bloodmc/GriefDefender/wiki/Pixelmon)
+
 ### Migration
 * [**GriefPrevention**](https://github.com/bloodmc/GriefDefender/wiki/GriefPrevention)
 * [**WorldGuard**](https://github.com/bloodmc/GriefDefender/wiki/WorldGuard)
