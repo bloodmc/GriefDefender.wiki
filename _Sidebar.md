@@ -2,20 +2,20 @@
 * [**Getting Started**](https://github.com/bloodmc/GriefDefender/wiki/Getting-Started)
 * [**Claim Management**](https://github.com/bloodmc/GriefDefender/wiki/Claim-Management)
 * [**Claim Types**](https://github.com/bloodmc/GriefDefender/wiki/Claim-Types)
+* [**Claiminfo**](https://github.com/bloodmc/GriefDefender/wiki/Claiminfo)
 * [**Commands**](https://github.com/bloodmc/GriefDefender/wiki/Commands)
 * [**Custom Alias**](https://github.com/bloodmc/GriefDefender/wiki/Custom-Alias-Creation)
+* [**Flags Definitions/GUI**](https://github.com/bloodmc/GriefDefender/wiki/Flag-Definitions-GUI)
+* [**Options**](https://github.com/bloodmc/GriefDefender/wiki/Options-(Meta))
 * [**Permissions**](https://github.com/bloodmc/GriefDefender/wiki/Permissions)
 * [**PvP**](https://github.com/bloodmc/GriefDefender/wiki/PvP)
-
-### Advanced Usage
-* [**Options**](https://github.com/bloodmc/GriefDefender/wiki/Options-(Meta))
-* [**Claiminfo**](https://github.com/bloodmc/GriefDefender/wiki/Claiminfo)
-* [**Debugging**](https://github.com/bloodmc/GriefDefender/wiki/Debugging)
-* [**Flags**](https://github.com/bloodmc/GriefDefender/wiki/Flags)
-* [**Flags Definitions/GUI**](https://github.com/bloodmc/GriefDefender/wiki/Flag-Definitions-GUI)
-* [**Global Config**](https://github.com/bloodmc/GriefDefender/wiki/Global-Config)
 * [**Trust System**](https://github.com/bloodmc/GriefDefender/wiki/Trust-System)
 * [**Rent System**](https://github.com/bloodmc/GriefDefender/wiki/Claim-Rent-System)
+
+### Advanced Usage
+* [**Debugging**](https://github.com/bloodmc/GriefDefender/wiki/Debugging)
+* [**Flags**](https://github.com/bloodmc/GriefDefender/wiki/Flags)
+* [**Global Config**](https://github.com/bloodmc/GriefDefender/wiki/Global-Config)
 
 ### Plugin hooks
 * [**Dynmap**](https://github.com/bloodmc/GriefDefender/wiki/Dynmap)
