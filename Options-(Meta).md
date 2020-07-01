@@ -45,7 +45,7 @@ Permissions for using Global Options are `griefdefender.admin.claim.option.globa
 
 Option                                           | Default Value | Description | 
 -------------------------------------------------|---------------|--------------|
-```griefdefender.abandon-return-ratio```       |   1.0         | The portion of claim blocks returned to a player when a claim is abandoned.
+```griefdefender.abandon-return-ratio```       |   1.0         | The portion of claim blocks returned to a player when a claim is abandoned. Note: When using Economy Mode, this is the ratio of funds returned when abandoning a claim.
 ```griefdefender.accrued-blocks```       |   0        | The total number of claim blocks accrued by a player.  Note: This does not account for bonus blocks, and has no use/effect being set on a group.
 ```griefdefender.blocks-accrued-per-hour```    |   120         | Blocks earned per hour. By default, each 'active' player should receive 6 blocks every 5 min.  Note: The player must have moved at least 3 blocks since last delivery. If using 'wilderness-cuboids', this value is 30720 by default with 1536 blocks every 5 min to players. Minimum setting is 12 due to 5 minute check interval, setting it lower will result in no blocks accruing.
 ```griefdefender.bonus-blocks```       |   0        | The total number of bonus claim blocks given to a player, and has no use/effect being set on a group.
