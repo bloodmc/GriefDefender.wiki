@@ -7,7 +7,8 @@ To use, paste the below config text over your original `flags.conf` which can be
 <details>
   <summary>Pixelmon Flag Definitions (GD 1.4.6)</summary>
 
-```GriefDefender {
+```
+GriefDefender {
     # Used to define a group of custom flags for players/admins.
     # Each group defined will be displayed in the flag GUI for users.
     # Groups can have the following settings : 
