@@ -2,8 +2,9 @@ If you want to have a quickstart, apply ```griefdefender.user.*``` to your playe
 Obviously these permissions are rather rough and if you want a more fine control read all permissions below and assign accordingly.
 
 ### IMPORTANT
+:warning: GD makes heavy use of LP's `default` group. Make sure your LP groups are inheriting the `default` group or GD will not function properly. LP also strongly recommends to never disable this group. See https://github.com/lucko/LuckPerms/wiki/Default-Groups#where-to-start :warning:   
 - If you alter any admin permissions while in-game, make sure you run /gdreload as GD caches various permissions for performance gains.
-- Wildcard permission ```*``` is currently not supported. Use ```griefdefender.user.*``` and ```griefdefender.admin.*``` for admins instead.
+- Wildcard permission ```*``` is currently not supported. Use ```griefdefender.user.*``` and ```griefdefender.admin.*``` for admins instead.  
 
 # User Permissions
 
