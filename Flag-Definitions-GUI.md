@@ -1180,4 +1180,4 @@ Both groups will apply flags to claim you are standing in. If you need flags set
 
 As a user, if you enter the `/cf` command, you will see the following
 
-![User GUI](https://i.imgur.com/i7eyb6U.png)
+![User GUI](https://i.imgur.com/kqzZCbQ.png)
