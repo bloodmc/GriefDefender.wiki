@@ -49,11 +49,10 @@ contexts=[
         "gd_claim_default=global"
     ]
 ```
-These are the contexts the will be applied to all flag permissions.  
-It currently only supports context keys `default`, `override`, or `gd_claim=claim`.  
-The `gd_claim=claim` context is a special context which will only in the claim you are in.  
+These are the definition contexts that will be used with all permissions defined within `permissions=[...]`.  
+It currently only supports context keys `gd_claim_default`, `gd_claim_override`, or `gd_claim`.  
+The `gd_claim=claim` context is a special context which avoid setting a default startup value.  
 See https://github.com/bloodmc/GriefDefender/wiki/Flags#contexts for a list of contexts and how they work.  
-Note: Delivered Flag definitions use a prefix `gd_claim`. This prefix is only required if you want to apply it to claim only but not required rest.
 
 #### Default value  
 
@@ -147,7 +146,8 @@ For more information on what you can do with the flags config, see below
 <details>
   <summary>Custom Flag Config</summary>
 
-```GriefDefender {
+```
+GriefDefender {
     # Used to define a group of custom flags for players/admins.
     # Each group defined will be displayed in the flag GUI for users.
     # Groups can have the following settings : 
@@ -226,11 +226,12 @@ For more information on what you can do with the flags config, see below
                             "gd_claim_default=user"
                         ]
                         default-value=false
+                        description="Controls whether armorstands can be placed or broken."
                         enabled=true
                         permissions=[
                             "flag=interact-item-secondary, target=minecraft:armor_stand, source=minecraft:player",
-                            "flag=entity-damage, target=minecraft:armorstand, source=minecraft:player",
-                            "flag=interact-entity-secondary, target=minecraft:armorstand, source=minecraft:player"
+                            "flag=entity-damage, target=minecraft:armor_stand, source=minecraft:player",
+                            "flag=interact-entity-secondary, target=minecraft:armor_stand, source=minecraft:player"
                         ]
                     }
                     chorus-fruit-teleport {
@@ -271,11 +272,36 @@ For more information on what you can do with the flags config, see below
                             "gd_claim_default=user"
                         ]
                         default-value=false
+                        description="Controls whether endcrystals can be placed or broken."
                         enabled=true
                         permissions=[
                             "flag=interact-item-secondary, target=minecraft:end_crystal, source=minecraft:player",
-                            "flag=entity-damage, target=minecraft:endercrystal, source=minecraft:player",
-                            "flag=interact-entity-secondary, target=minecraft:endercrystal, source=minecraft:player"
+                            "flag=entity-damage, target=minecraft:end_crystal, source=minecraft:player",
+                            "flag=interact-entity-secondary, target=minecraft:end_crystal, source=minecraft:player"
+                        ]
+                    }
+                    entity-armorstand-damage {
+                        contexts=[
+                            "gd_claim_default=user"
+                        ]
+                        default-value=false
+                        description="Controls whether entities can deal damage to armorstands."
+                        enabled=true
+                        permissions=[
+                            "flag=entity-damage, target=minecraft:armor_stand",
+                            "flag=projectile-impact-entity, target=minecraft:armor_stand"
+                        ]
+                    }
+                    entity-itemframe-damage {
+                        contexts=[
+                            "gd_claim_default=user"
+                        ]
+                        default-value=false
+                        description="Controls whether entities can deal damage to item frames."
+                        enabled=true
+                        permissions=[
+                            "flag=entity-damage, target=minecraft:item_frame",
+                            "flag=projectile-impact-entity, target=minecraft:item_frame"
                         ]
                     }
                     exp-drop {
@@ -405,7 +431,7 @@ For more information on what you can do with the flags config, see below
                     }
                     piston-use {
                         contexts=[
-                            "gd_claim=claim"
+                            "gd_claim_default=user"
                         ]
                         default-value=false
                         description="Controls whether pistons can be used."
@@ -458,7 +484,8 @@ For more information on what you can do with the flags config, see below
                         description="Controls whether players can be damaged."
                         enabled=true
                         permissions=[
-                            "flag=entity-damage, target=minecraft:player"
+                            "flag=entity-damage, target=minecraft:player",
+                            "flag=projectile-impact-entity, target=minecraft:player"
                         ]
                     }
                     player-enderpearl-interact {
@@ -469,7 +496,18 @@ For more information on what you can do with the flags config, see below
                         description="Controls whether players can use an enderpearl."
                         enabled=true
                         permissions=[
-                            "flag=interact-item-secondary, target=minecraft:enderpearl, source=minecraft:player"
+                            "flag=interact-item-secondary, source=minecraft:player, target=minecraft:ender_pearl"
+                        ]
+                    }
+                    player-endportal-use {
+                        contexts=[
+                            "gd_claim_default=global"
+                        ]
+                        default-value=true
+                        description="Controls whether players can use end portal."
+                        enabled=true
+                        permissions=[
+                            "flag=entity-teleport-from, source=minecraft:end_portal, target=minecraft:player"
                         ]
                     }
                     player-enter {
@@ -548,15 +586,15 @@ For more information on what you can do with the flags config, see below
                             "flag=interact-item-secondary, target=#hanging, source=minecraft:player"
                         ]
                     }
-                    player-portal-use {
+                    player-netherportal-use {
                         contexts=[
-                            "gd_claim_default=user"
+                            "gd_claim_default=global"
                         ]
                         default-value=true
-                        description="Controls whether players can use portals."
+                        description="Controls whether players can use nether portal."
                         enabled=true
                         permissions=[
-                            "flag=interact-block-secondary, target=#portal, source=minecraft:player"
+                            "flag=entity-teleport-from, source=minecraft:nether_portal, target=minecraft:player"
                         ]
                     }
                     player-teleport-from {
@@ -581,6 +619,18 @@ For more information on what you can do with the flags config, see below
                             "flag=entity-teleport-to, target=minecraft:player"
                         ]
                     }
+                    player-villager-damage {
+                        contexts=[
+                            "gd_claim_default=user"
+                        ]
+                        default-value=false
+                        description="Controls whether players can deal damage to villagers."
+                        enabled=true
+                        permissions=[
+                            "flag=entity-damage, target=minecraft:villager, source=minecraft:player",
+                            "flag=projectile-impact-entity, target=minecraft:villager, source=minecraft:player"
+                        ]
+                    }
                     pvp {
                         contexts=[
                             "gd_claim_default=user"
@@ -589,7 +639,8 @@ For more information on what you can do with the flags config, see below
                         description="Controls whether PvP combat is allowed."
                         enabled=true
                         permissions=[
-                            "flag=entity-damage, target=minecraft:player, source=minecraft:player"
+                            "flag=entity-damage, target=minecraft:player, source=minecraft:player",
+                            "flag=projectile-impact-entity, target=minecraft:player, source=minecraft:player"
                         ]
                     }
                     tnt-block-explosion {
@@ -619,6 +670,7 @@ For more information on what you can do with the flags config, see below
                             "gd_claim_default=user"
                         ]
                         default-value=true
+                        description="Controls whether turtle eggs can hatch."
                         enabled=true
                         permissions=[
                             "flag=block-break, source=minecraft:turtle_egg, target=minecraft:air"
@@ -647,11 +699,11 @@ For more information on what you can do with the flags config, see below
                             "flag=block-break, source=minecraft:wither"
                         ]
                     }
-                    wither-entity-break {
+                    wither-entity-damage {
                         contexts=[
                             "gd_claim_default=user"
                         ]
-                        default-value=false
+                        default-value=true
                         description="Controls whether withers can damage entities."
                         enabled=true
                         permissions=[
@@ -714,7 +766,8 @@ For more information on what you can do with the flags config, see below
                         description="Controls whether animals can be damaged."
                         enabled=true
                         permissions=[
-                            "flag=entity-damage, target=#animal"
+                            "flag=entity-damage, target=#animal",
+                            "flag=projectile-impact-entity, target=#animal"
                         ]
                     }
                     enderman-grief {
@@ -731,7 +784,7 @@ For more information on what you can do with the flags config, see below
                     fire-spread {
                         contexts=[
                             "gd_claim_override=claim",
-                            "gd_claim_default=global"
+                            "gd_claim_override=global"
                         ]
                         default-value=false
                         description="Controls whether fire can spread."
@@ -957,6 +1010,137 @@ For more information on what you can do with the flags config, see below
             }
         }
     }
+    default-flags {
+        # The default flag settings used by claims. The group name represents the claim type.
+        # Ex: The group admin will ONLY affect admin claims.
+        # Supported groups are : user, admin, basic, subdivision, town, and wilderness.
+        # Note: User represents all claim types EXCEPT wilderness.
+        # Note: Specific types, such as wilderness, have higher priority than user.
+        # Note: Defaults do not force flags onto user claims. A newly created claim will have no flags set and use these default settings until a claim owner sets flags.
+        default-claim-flags {
+            user {
+                block-break=false
+                block-grow=true
+                block-modify=true
+                block-place=false
+                block-spread=true
+                collide-block=false
+                collide-entity=false
+                command-execute=true
+                command-execute-pvp=true
+                enter-claim=true
+                entity-chunk-spawn=true
+                entity-damage=true
+                entity-riding=true
+                entity-spawn=true
+                entity-teleport-from=true
+                entity-teleport-to=true
+                exit-claim=true
+                explosion-block=false
+                explosion-entity=false
+                interact-block-primary=false
+                interact-block-secondary=false
+                interact-entity-primary=false
+                interact-entity-secondary=true
+                interact-inventory=false
+                interact-inventory-click=true
+                interact-item-primary=true
+                interact-item-secondary=true
+                inventory-item-move=true
+                item-drop=true
+                item-pickup=true
+                item-spawn=true
+                item-use=true
+                leaf-decay=true
+                liquid-flow=false
+                portal-use=true
+                projectile-impact-block=false
+                projectile-impact-entity=true
+            }
+            wilderness {
+                block-break=true
+                block-grow=true
+                block-modify=true
+                block-place=true
+                block-spread=true
+                collide-block=true
+                collide-entity=true
+                command-execute=true
+                command-execute-pvp=true
+                enter-claim=true
+                entity-chunk-spawn=true
+                entity-damage=true
+                entity-riding=true
+                entity-spawn=true
+                entity-teleport-from=true
+                entity-teleport-to=true
+                exit-claim=true
+                explosion-block=true
+                explosion-entity=true
+                interact-block-primary=true
+                interact-block-secondary=true
+                interact-entity-primary=true
+                interact-entity-secondary=true
+                interact-inventory=true
+                interact-inventory-click=true
+                interact-item-primary=true
+                interact-item-secondary=true
+                inventory-item-move=true
+                item-drop=true
+                item-pickup=true
+                item-spawn=true
+                item-use=true
+                leaf-decay=true
+                liquid-flow=true
+                portal-use=true
+                projectile-impact-block=true
+                projectile-impact-entity=true
+            }
+        }
+    }
+    # Controls which flags are enabled.
+    # Note: Disabling a flag will cause GD to bypass all functionality for it.
+    # Note: If you want full protection, it is recommended to keep everything enabled.
+    flag-control {
+        block-break=true
+        block-grow=true
+        block-modify=true
+        block-place=true
+        block-spread=true
+        collide-block=true
+        collide-entity=true
+        command-execute=true
+        command-execute-pvp=true
+        enter-claim=true
+        entity-chunk-spawn=false
+        entity-damage=true
+        entity-riding=true
+        entity-spawn=true
+        entity-teleport-from=true
+        entity-teleport-to=true
+        exit-claim=true
+        explosion-block=true
+        explosion-entity=true
+        interact-block-primary=true
+        interact-block-secondary=true
+        interact-entity-primary=true
+        interact-entity-secondary=true
+        interact-inventory=true
+        interact-inventory-click=true
+        interact-item-primary=true
+        interact-item-secondary=true
+        inventory-item-move=true
+        item-drop=true
+        item-pickup=true
+        item-spawn=true
+        item-use=true
+        leaf-decay=true
+        liquid-flow=true
+        portal-use=false
+        projectile-impact-block=true
+        projectile-impact-entity=true
+    }
+}
 ```
 
 </details>
