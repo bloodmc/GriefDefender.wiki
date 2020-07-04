@@ -1156,9 +1156,15 @@ The command to access the flags GUI is `/cf` or `/gd flag claim`
 The following permission controls access to each user flag `griefdefender.user.custom.flag.<group>.<flagname>`.
 As an example, lets assume you want to deny user access to the `damage-animals` flag. You would enter the following in LuckPerms , `/lp group <groupname> set griefdefender.user.custom.flag.user.damage-animals false`
 
+### Flag Values
+
+As shown below, both admin/user flags start off as either `true` or `false` and will represent the current active value of claim you are in.  
+As a claim owner, by default all flags, except `fire-spread`, will only affect non-trusted users.
+
 ### ADMIN
-![Admin GUI](https://i.imgur.com/MC3JBU9.png)
-![Admin User GUI](https://i.imgur.com/mJzBiKX.png)
+:warning: Admin flags will ONLY affect the claim you are in.  
+
+![Admin GUI](https://i.imgur.com/i7eyb6U.png)
 
 
 By default, admins have access to 2 modes `PRESET` and `ADVANCED`.
@@ -1167,16 +1173,6 @@ There are 2 delivered groups that GD ships with, `USER` and `ADMIN`.
  
 Both groups will apply flags to claim you are standing in. If you need flags set as a default, set it up in config as shown above.
 
-#### Colors
-The GUI colors based on how the flag is applied to claims.  Here is a list of colors and what they mean  
-`Purple` - A purple color flag means it uses the `default` context which will apply the flag to all claims except wilderness.  
-`Yellow` - A yellow color flag means it uses the `claim` context and will only apply to the claim you are standing in.  
-Note: These flags do not apply at startup and must be toggled in order to take affect. By default, the active value will be whatever is set as a default or in the claim.  
-`Red` - A red color flag means it uses the `override` context and will be forced to all claims of the type specified.  
-Note: Overrides will always affect owners of claims too. They function like bans.
-
-As a claim owner, if you want to test what non-trusted users experience in your claim, use the `/cfd` (claim flag debug) command which will toggle you as a non-trusted user for test purposes. When done testing, simply run `/cfd` again to disable it.
-
 ### USER
 :warning: User flags will ONLY affect the claim you are in.  
 :warning: If you want to modify `USER` flag definitions in a claim that you do not own, you must have ignoreclaims permissions and enter `/ignoreclaims` before executing `/cf` command.
@@ -1184,7 +1180,4 @@ As a claim owner, if you want to test what non-trusted users experience in your 
 
 As a user, if you enter the `/cf` command, you will see the following
 
-![User GUI](https://i.imgur.com/M0lIsal.png)
-
-As shown above, all user flags start off as either `true` or `false` and will represent the current active value of claim you are in.  
-As a claim owner, by default all flags, except `fire-spread`, will only affect non-trusted users.
+![User GUI](https://i.imgur.com/i7eyb6U.png)
