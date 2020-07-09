@@ -80,7 +80,7 @@ Obviously these permissions are rather rough and if you want a more fine control
 | griefdefender.user.claim.command.flag.player | Allows to use the claimflag for players command |
 | griefdefender.user.claim.command.flag.group | Allows to use the claimflag for groups command |
 | griefdefender.user.claim.command.flag.reset | Allows to use the claimreset command |
-| griefdefender.user.claim.flag | Base permission used to check if user has access to use a specific core flag. <br />The format is `griefdefender.user.claim.flag.<flag_name>`.<br />Note: This is checked when accessing the flag ADVANCED GUI section and to when using the flag command with arguments.<br />Note: The flag name is not to be confused with a definition flag name. This checks for GD's core flags. The list can be found [here](https://github.com/bloodmc/GriefDefender/wiki/Flags#available-flags) |
+| griefdefender.user.claim.flag | Base permission used to check if user has access to use a specific core flag. <br />The format is `griefdefender.user.claim.flag.<flag_name>`.<br />Note: This is checked when accessing the flag ADVANCED GUI section and when using the flag command with arguments.<br />Note: The flag name is not to be confused with a definition flag name. This checks for GD's core flags. The list can be found [here](https://github.com/bloodmc/GriefDefender/wiki/Flags#available-flags) |
 
 ## Flag Definitions
 | Permission Node | Description |
