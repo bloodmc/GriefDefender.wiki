@@ -8,6 +8,7 @@ In order to use GriefDefender's Dynmap provider, you must have Dynmap installed.
 <details>
   <summary>Sample Dynmap Configuration</summary>
 
+```
 dynmap {
     claimtype-styles {
         admin {
@@ -53,5 +54,5 @@ dynmap {
     owner-styles {}
     use-3d-regions=false
 }
-
+```
 </details>
