@@ -68,7 +68,7 @@ Note: Use `public` if you want to trust all users.
 * [/gd claim restore](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-restore)
 * [/gd claim schematic \<create|delete\> <name>](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-schematic)
 * [/gd delete claim](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-delete-claim)
-* [/gd delete all [player] [world]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-delete-all)
+* [/gd delete all <player> [world]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-delete-all)
 * [/gd delete alladmin [world]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-delete-alladmin)
 * [/gd mode admin](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-mode-admin)
 * [/gd mode nature](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-mode-nature)
