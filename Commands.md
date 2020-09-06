@@ -61,14 +61,15 @@ Note: Use `public` if you want to trust all users.
 
 ### Admin
 
+* [/gd abandon world [world]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-abandon-world)
 * [/gd ban [hand | \<type\> \<target\> [\<message\>]]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-ban)
 * [/gd claim clear \<target\> [\<claim\> [\<world\>]]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-clear)
 * [/gd claim ignore](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-ignore)
 * [/gd claim restore](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-restore)
 * [/gd claim schematic \<create|delete\> <name>](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-schematic)
 * [/gd delete claim](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-delete-claim)
-* [/gd delete all [player]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-delete-all)
-* [/gd delete alladmin](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-delete-alladmin)
+* [/gd delete all [player] [world]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-delete-all)
+* [/gd delete alladmin [world]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-delete-alladmin)
 * [/gd mode admin](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-mode-admin)
 * [/gd mode nature](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-mode-nature)
 * [/gd permission group \<group\> [\<permission\> \<value\>]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-permission-group)
@@ -380,6 +381,12 @@ Lists permissions for the claim you're standing in
 ### Admin
 
 ___
+#### `/gd abandon world`  
+**Aliases**: `abandonworld`  
+**Arguments**: `[world]`  
+
+Special admin command used to abandon ALL user claims in world.  
+___
 #### `/gd ban`  
 **Aliases**: `claimban`  
 **Arguments**: `hand | <type> <target> [<message>]`  
@@ -415,12 +422,14 @@ Deletes the claim you're standing in, even if it's not your claim
 ___
 #### `/gd delete all`
 **Aliases**: `deleteall`  
-**Arguments**: `[player]`  
+**Arguments**: `<player> [world]`  
 
 Delete all of another player's claims
 
 ___
 #### `/gd delete alladmin`
+
+**Arguments**: `[world]`  
 Deletes all administrative claims
 
 ___
