@@ -428,8 +428,8 @@ Delete all of another player's claims
 
 ___
 #### `/gd delete alladmin`
-
 **Arguments**: `[world]`  
+
 Deletes all administrative claims
 
 ___
