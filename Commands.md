@@ -428,6 +428,7 @@ Delete all of another player's claims
 
 ___
 #### `/gd delete alladmin`
+**Aliases**: `deletealladmin`  
 **Arguments**: `[world]`  
 
 Deletes all administrative claims
@@ -440,6 +441,7 @@ Toggles ignore claims mode
 
 ___
 #### `/gd claim clear`
+**Aliases**: `claimclear`  
 **Arguments**: `<target> [<claim> [<world>]]`  
 Allows clearing of entities within one or more claims.
 
@@ -465,17 +467,21 @@ Switches the shovel tool to restoration mode
 
 ___
 #### `/gd debug`
+**Aliases**: `gddebug`  
 **Arguments**: `<on>|<off>|<record>|<paste> [<player>]`  
+
 Toggles debug
 
 ___
 #### `/gd reload`
+
 Reloads Grief Prevention's configuration settings
 
 ___
 #### `/gd schematic`  
 **Aliases**: `claimschematic`  
 **Arguments**: `<create|delete> <name>`  
+
 Manages claim schematics. Use '/claimschematic create <name>' to create a live backup of claim. 
 
 ___
@@ -483,6 +489,7 @@ ___
 **Aliases**: `claimunban`  
 **Arguments**: `hand | <type> <target> [<message>]`  
 Note: Valid types are `entity`, `item`, `block`  
+
 Unbans target id allowing it to be used again. 
 
 
@@ -490,5 +497,10 @@ Unbans target id allowing it to be used again.
 
 ___
 #### `/gd`
+
 Lists detailed information on each command.
 
+___
+#### `/gd version`
+
+Lists version information.
