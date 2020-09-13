@@ -7,17 +7,30 @@ This new system will allow you to set your claim up for rent and earn some money
 Open your global.conf file and under economy section, you will find the following lines:
 
 ```
-        # The specific hour in day to apply rent to all claims. Note: This uses military time and accepts values between 0-23. (Default: 12 means that every 12 hours from real time, the player will be charged the rent cost)
-        rent-apply-hour=12
-        # Whether rented claims should restore back to original state before it was rented. (Default: false) - This will create a schematic from how the Claim looks before the rental sign is placed and correctly setup. (WorldEdit required)
-        rent-schematic-restore=true
-        # Whether rent signs are enabled. (Default: false)
-        rent-sign=true
-        #Limit of transaction that it logs (Default: 60 - No need to move this value)
+        # The specific hour in day to attempt to get owed claim rent balances from delinquent renters. Note: This uses military time and accepts values between 0-23. Default: 0
+        rent-delinquent-task-apply-hour=0
+        # Controls the maximum time limit(hours or days) that a claim owner can have their rental max set to.
+        # Note: This only affects claim rentals that have a max specified. If no max is specified by the claim owner, a renter may rent as long as they want.
+        rent-max-time-limit=100
+        # Controls which day a player should start to receive warnings about their rented claim nearing expiration. 
+        # Ex. If set to '5', this will begin to send players messaging on login and at the rent apply hour when 5 days are remaining before expiration.
+        # Note: This only applies if the owner has 'rent-restore' option enabled and the rent owner sets a max.
+        rent-restore-day-warning=5
+        # Controls whether rented admin claims will use a schematic for restoration.
+        # Note: If set, the claim will create a schematic on rental start and restore it back when finished.
+        # Note: This ONLY applies to rentals with a max date set.
+        rent-schematic-restore-admin=false
+        # Whether rent signs are enabled.
+        rent-sign=false
+        # Controls whether the rent system is enabled. Note: This is currently experimental, use with caution.
+        rent-system=false
+        # The interval in minutes for checking claim rent payments that are due. Default: 1. Set to 0 to disable.
+        rent-task-interval=1
+        # The amount of transactions to keep for history. Default: 60
         rent-transaction-log-limit=60
         # Whether sell signs are enabled.
-        sell-sign=true
-        # The interval in minutes for updating sign data. Default: 5. Set to 0 to disable. (Not currently used on latest build DEV21)
+        sell-sign=false
+        # The interval in minutes for updating sign data. Default: 5. Set to 0 to disable.
         sign-update-interval=5
 ```
 
