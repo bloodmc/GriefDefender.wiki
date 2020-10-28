@@ -26,7 +26,8 @@ Obviously these permissions are rather rough and if you want a more fine control
 | griefdefender.user.claim.command.expand | Allows to expand a claim in a direction |
 | griefdefender.user.claim.command.farewell | Allows to set a claim farewell |
 | griefdefender.user.claim.command.give.book | Allows players to get a manual about claiming (Not currently implemented) |
-| griefdefender.user.claim.command.give.pet  | Allows a player to give away a pet they tamed |
+| griefdefender.user.claim.command.give.blocks | Allows to give claim blocks to another player |
+| griefdefender.user.claim.command.give.pet | Allows a player to give away a pet they tamed |
 | griefdefender.user.claim.command.greeting | Allows to set a claim greeting |
 | griefdefender.user.claim.command.info.others | Allows to get information about others claims |
 | griefdefender.user.claim.command.info.base | Allows to get information about claims |
