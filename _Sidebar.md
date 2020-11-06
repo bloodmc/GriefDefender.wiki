@@ -9,6 +9,7 @@
 * [**Options**](https://github.com/bloodmc/GriefDefender/wiki/Options-(Meta))
 * [**Permissions**](https://github.com/bloodmc/GriefDefender/wiki/Permissions)
 * [**PvP**](https://github.com/bloodmc/GriefDefender/wiki/PvP)
+* [**Tags**](https://github.com/bloodmc/GriefDefender/wiki/Tags)
 * [**Trust System**](https://github.com/bloodmc/GriefDefender/wiki/Trust-System)
 * [**Rent System**](https://github.com/bloodmc/GriefDefender/wiki/Claim-Rent-System)
 
