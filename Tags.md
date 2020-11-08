@@ -1,5 +1,3 @@
-## Tags
-
 A `Tag` is a new system introduced in Minecraft 1.13 that allows users to group one or more item, block, entity identifiers under a single group known as a tag. GriefDefender integrates into the tag system and exposes all available tags as contexts that can applied with a flag or option.
 
 For example, lets say you wanted to allow interaction with the following standing signs 
