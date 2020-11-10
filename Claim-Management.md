@@ -26,18 +26,69 @@ Basic tool, you can use it to indicate the position of claims, and identify who 
 ## Claim Settings
 
 To get general information about claims use `/claiminfo` while standing in them. Hover over things to find various details you can change directly without entering any commands.
-There are also commands to change the claim name, greeting, and farewell.
+There are also commands to change the claim name, greeting, and farewell.  
 
-## Allowing other players to access your claim
+
+## Claim Entry Control
+
+### Allowing other players to access your claim
 
 You can give other players access to your basic claim using the [trust commands](https://github.com/bloodmc/GriefDefender/wiki/Commands#trust), e.g. to give your friend "Applehead" building permissions to your claim just run `/trust Applehead`.
 
-## How to disable claiming in a specific world
+### Require trust for players to enter claims
+
+* Edit the `flags.conf` file within the plugin folder.
+* Modify the `player-enter` definition to the following
+```
+player-enter {
+    contexts=[
+        "gd_claim_default=global"
+    ]
+    default-value=false
+    description="Controls whether a player can enter this claim."
+    enabled=true
+    permissions=[
+        "flag=enter-claim, source=minecraft:player"
+    ]
+}
+```
+* Restart server or use `/gdreload` to refresh flag definitions.
+
+Once the above is done, no player will be able to enter other player claims unless they are trusted.
+
+To allow entry for all users
+`/at public`
+
+To allow entry for a single user
+`/at <playername>`
+
+To remove entry for all users
+`/untrust public`
+
+To remove entry for a specific user
+`/untrust <playername>`
+
+### Allow players to enter claims by default but give them the ability to control
+
+Admin must do the following
+
+1. Edit `flags.conf` and move `player-enter` definition to `user` section.
+
+Player could then do the following
+
+1. Run command `/cf`
+2. Click `USER` tab
+3. Toggle `player-enter` flag  
+
+
+## How to disable claiming/GD functionality
+
+### Disable claiming in a specific world
 
 To disable creating claims for a specific group of users in a world called `valhalla`, enter the following command  
 `/lp group <group> permission set griefdefender.user.claim.create.* false world=valhalla`
 
-## How to disable GD in a specific world
+### Disable GD in a specific world
 
 To disable GD functionality in an overworld world named `valhalla`, go to GD config folder then to `worlds`
 
