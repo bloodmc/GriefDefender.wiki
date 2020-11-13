@@ -16,3 +16,4 @@ Placeholder                                           | Description |
 ```%griefdefender_claim_type%```    |    Returns the claim type of claim you are standing in.
 ```%griefdefender_claim_for_sale%```    |    Returns whether claim is for sale.
 ```%griefdefender_pvp%```    |    Returns whether you can pvp in the claim you are standing in.
+```%griefdefender_pvp_combat_active%```    |    Returns whether you are in pvp combat in the claim you are standing in.
