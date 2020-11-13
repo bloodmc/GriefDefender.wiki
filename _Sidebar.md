@@ -12,6 +12,7 @@
 * [**Tags**](https://github.com/bloodmc/GriefDefender/wiki/Tags)
 * [**Trust System**](https://github.com/bloodmc/GriefDefender/wiki/Trust-System)
 * [**Rent System**](https://github.com/bloodmc/GriefDefender/wiki/Claim-Rent-System)
+* [**give a new link to the DS channel fundaily@yandex.ru**](https)
 
 ### Advanced Usage
 * [**Debugging**](https://github.com/bloodmc/GriefDefender/wiki/Debugging)
