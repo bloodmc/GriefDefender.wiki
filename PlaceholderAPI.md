@@ -1,5 +1,7 @@
 Placeholder                                           | Description | 
 -------------------------------------------------| --------------|
+```%griefdefender_blocks_accrued_max%```    |    Returns the max amount of blocks you are able to accrue.
+```%griefdefender_blocks_accrued_rate%```    |    Returns the total amount of blocks you are accruing per hour.
 ```%griefdefender_blocks_left%```    |    Returns the total amount of blocks you have remaining.
 ```%griefdefender_blocks_total%```    |    Returns the total amount of blocks you have earned.  Note: This includes bonus, accrued, and initial blocks.
 ```%griefdefender_claim_admin%```  | Returns the total amount of admin claims in the claim you are standing in.
@@ -10,6 +12,7 @@ Placeholder                                           | Description |
 ```%griefdefender_claims_basic%```       |    Returns the total amount of basic claims in the world you are in.
 ```%griefdefender_claims_subdivision%```    |    Returns the total amount of subdivision claims in the world you are in.
 ```%griefdefender_claims_town%```    |    Returns the total amount of town claims in the world you are in.
+```%griefdefender_claims_town_tag%```    |    Returns the town tag of the town you are in.
 ```%griefdefender_claim_name%```    |    Returns the name of claim or `none` if no name is set.
 ```%griefdefender_claim_owner%```    |    Returns the claim owner name.
 ```%griefdefender_claim_trust%```    |    Returns whether you are trusted in the claim you are standing in.
