@@ -8,6 +8,11 @@ Claim - `/claimoption <option> <value> [context[key=value]]`
 Player - `/cop <player> <option> <value> [context[key=value]]`  
 Group - `/cog <group> <option> <value> [context[key=value]]`  
 
+### Contexts
+
+All options may use one or more contexts when applied as meta in LuckPerms.   
+See https://github.com/bloodmc/GriefDefender/wiki/Contexts on what contexts you can use and how they work.   
+
 ### Examples  
 
 * Send a welcome message to players entering a claim as console.  
