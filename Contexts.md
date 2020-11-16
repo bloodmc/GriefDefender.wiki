@@ -137,5 +137,8 @@ Note: When using commands `/cfp`, `/cfg`, `/cop`, `/cog` which will apply a flag
 1. Why do some contexts not affect owners when used with flags?  
 A. The reason is simple, it gives claim owners the ability to manage their own claims from non-trusted players. So an owner can deny specific actions but still have themselves not be affected.  
 2. Do flags affect trusted users?  
-A. Trusted users may not be affected depending on the level of trust required for the action. For example, if a player attempts to place a block in a claim, the `block-place` flag would be checked with `builder`. GD would then verify if a flag is specifically denying this action against the user and if not it would proceed to check if the user has `builder` trust or higher and if so stop there and allow the action.   
+A. Trusted users may not be affected depending on the level of trust required for the action. For example, if a player attempts to place a block in a claim, the `block-place` flag would be checked with `builder`. GD would then verify if a flag is specifically denying this action against the user and if not it would proceed to check if the user has `builder` trust or higher and if so stop there and allow the action.  
 Note: Overrides will always affect owners and trusted users.  
+3. How would I know what contexts, trust, permissions are being checked when I perform an action?  
+If you are an administrator, you can find information for each action by performing a `/gddebug record claim` command inside the claim you are in.  
+See https://github.com/bloodmc/GriefDefender/wiki/Debugging for more info  
