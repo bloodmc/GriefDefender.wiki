@@ -13,6 +13,7 @@
 * [**Rent System**](https://github.com/bloodmc/GriefDefender/wiki/Claim-Rent-System)
 
 ### Advanced Usage
+* [**Contexts**](https://github.com/bloodmc/GriefDefender/wiki/Contexts)
 * [**Debugging**](https://github.com/bloodmc/GriefDefender/wiki/Debugging)
 * [**Flags**](https://github.com/bloodmc/GriefDefender/wiki/Flags)
 * [**Global Config**](https://github.com/bloodmc/GriefDefender/wiki/Global-Config)
