@@ -48,7 +48,7 @@ In order to start renting your claim, you need to put a sign inside a specific o
 GD
 rent
 <amount per day/hour>
-(Optional)<Min rent time> <Max rent time>
+[Min rent time] [Max rent time]
 ```
 
 ### Example 1
