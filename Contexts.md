@@ -36,7 +36,7 @@ Note: A uuid stands for [Universal Unique Identifier](https://en.wikipedia.org/w
 
 * **gd_claim**  
 
-:warning: This context does NOT affect owners of claims :warning: 
+:warning: This context does NOT affect owners of claims when used with flags but does affect owners when used with options :warning: 
 
 The context `gd_claim=<claim_uuid>` is used to apply a flag or option to a specific claim that matches the uuid specified.  
 Note: If you ONLY want to apply a flag or option to the claim you are standing in, GD will automatically apply this context as long as you do not provide `gd_claim`, `gd_claim_default`, or `gd_claim_override` in the context section of command.  
@@ -59,18 +59,18 @@ This permission is denying the flag `entity-spawn` in claim with uuid `9594ca69-
 
 * **gd_claim_default**  
 
-:warning: This context does NOT affect owners of claims :warning: 
+:warning: This context does NOT affect owners of claims when used with flags but does affect owners when used with options :warning: 
 
-The most important thing about this context is it acts as a `default` permission meaning it is only applied
-It is used to apply a flag or option to one or more claim types or globally. 
+It is used to apply a flag or option to one or more claim types or globally and acts as a default permission meaning it is applied to users until a higher context is used.  
+See https://github.com/bloodmc/GriefDefender/wiki/Contexts#context-core-priority  
 
 Let's break each combination down  
 
 `gd_claim_default=admin` - A permission containing this context will only affect admin claims and act as a default permission.  
 `gd_claim_default=basic` - A permission containing this context will only affect basic claims and act as a default permission.  
 `gd_claim_default=subdivision` - A permission containing this context will only affect subdivision claims and act as a default permission.  
-`gd_claim_default=global` - A permission containing this context will all claims, including wilderness, and act as a default permission.  
-`gd_claim_default=user` - A permission containing this context will all claims except wilderness and act as a default permission.  
+`gd_claim_default=global` - A permission containing this context will affect all claims, including wilderness, and act as a default permission.  
+`gd_claim_default=user` - A permission containing this context will affect all claims except wilderness and act as a default permission.  
 
 Taking our previous LuckPerms example, here is how it might show up as a permission
 
@@ -102,8 +102,8 @@ Note: When using this context with commands, you can replace `<claim_uuid>` with
 `gd_claim_override=admin` - A permission containing this context will only affect admin claims.  
 `gd_claim_override=basic` - A permission containing this context will only affect basic claims.  
 `gd_claim_override=subdivision` - A permission containing this context will only affect subdivision claims.  
-`gd_claim_override=global` - A permission containing this context will all claims including wilderness.  
-`gd_claim_override=user` - A permission containing this context will all claims except wilderness.  
+`gd_claim_override=global` - A permission containing this context will affect all claims including wilderness.  
+`gd_claim_override=user` - A permission containing this context will affect all claims except wilderness.  
 
 Let's go over an example of how this would look in LuckPerms
 
@@ -119,8 +119,6 @@ Let's go over an example of how this would look in LuckPerms
 ```
 This permission is banning the ability to spawn animals in ALL basic claims. It will also affect claim owners.  
 
-
-
 ### Context core priority
 
 One of the following contexts are required in every flag or option permission set in LuckPerms 
@@ -131,4 +129,10 @@ The order of context priority in permissions is as follows starting with the low
 * `gd_claim_default` - Lowest priority. Always used with the `griefdefender_definition` and `griefdefender_default` groups to apply as a default to all players.  
 * `gd_claim` - Higher than default. If using commands or ADVANCED GUI, these permissions will always end up in `griefdefender_claim` group. If using the flag definition GUI w/ PRESET, permissions will always end up in `griefdefender_definition`.  
 Note: When using commands `/cfp`, `/cfg`, `/cop`, `/cog` which will apply a flag or permission to user or group, the `gd_claim` context will always be used.  
-* `gd_claim_override` - The highest priority context GD uses. GD will always do a permission lookup for any permission with this context. If found, this will be the end result. This context supports overrides to a single claim or multiple. For single claim, the claim uuid is used as the value. For multiple, the same values as `gd_claim_default` can be used. 
+* `gd_claim_override` - The highest priority context GD uses. GD will always do a permission lookup for any permission with this context. If found, this will be the end result. This context supports overrides to a single claim or multiple. For single claim, the claim uuid is used as the value. For multiple, the same values as `gd_claim_default` can be used.  
+
+
+## FAQ
+
+1. Why do some contexts not affect owners when used with flags?  
+A. The reason is simple, it gives claim owners the ability to manage their own claims from non-trusted players. So an owner can deny specific actions but still have themselves and trusted users not be affected.  
