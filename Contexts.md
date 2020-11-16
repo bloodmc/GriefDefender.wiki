@@ -39,6 +39,7 @@ Note: A uuid stands for [Universal Unique Identifier](https://en.wikipedia.org/w
 :warning: This context does NOT affect owners of claims :warning: 
 
 The context `gd_claim=<claim_uuid>` is used to apply a flag or option to a specific claim that matches the uuid specified.  
+Note: If you ONLY want to apply a flag or option to the claim you are standing in, GD will automatically apply this context as long as you do not provide `gd_claim`, `gd_claim_default`, or `gd_claim_override` in the context section of command.  
 
 Let's go over an example of how this would look in LuckPerms
 
