@@ -11,7 +11,7 @@ Arguments Key: \<required\> [optional]
 * [/gd buy blocks [numberOfBlocks]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-buy-blocks)
 * [/gd buy claim](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-buy-claim)
 * [/gd claim contract \<amount\> [direction]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-contract)
-* [/gd claim create \<radius\> [type] [player]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-create)
+* [/gd claim create \<radius\> [type]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-create)
 * [/gd claim expand \<amount\> [direction]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-expand)
 * [/gd claim farewell \<message\>](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-farewell)
 * [/gd claim greeting \<message\>](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-greeting)
@@ -126,8 +126,8 @@ Contracts/Shrinks the claim from the direction you are facing.
 ___
 #### `/gd claim create`
 **Aliases**: `claimcreate`  
-**Arguments**: `<radius> [type] [player]`  
-Creates a claim around the player..   
+**Arguments**: `<radius> [type]`  
+Creates a claim around the player of the given type. If no claimtype (or an incorrect one) is specified, a basic claim will be created.   
 
 ___
 #### `/gd claim expand`
