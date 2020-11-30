@@ -125,9 +125,9 @@ Note: Use `interact-block-primary` for left-click
 ### Example 1
 Disable animal damage in all basic claim's for group `starters`
 
-GD:  `/cfg starters entity-damage animal false context[default=basic]`
+GD:  `/cfg starters entity-damage #animal false context[default=basic]`
 
-LP: `/lp group starters set permission griefdefender.flag.entity-damage.minecraft.animal.* false gd_claim_default=basic`
+LP: `/lp group starters set permission griefdefender.flag.entity-damage false gd_claim_default=basic target=#animal`
 
 
 ## Available Flags
