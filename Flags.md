@@ -132,7 +132,7 @@ GD:
 
 LP: 
 ```
-/lp group starters set permission griefdefender.flag.entity-damage false gd_claim_default=basic target=#animal
+/lp group starters permission set griefdefender.flag.entity-damage false gd_claim_default=basic target=#animal
 ```
 
 
