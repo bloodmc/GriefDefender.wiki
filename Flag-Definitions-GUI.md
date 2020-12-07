@@ -52,7 +52,7 @@ contexts=[
 These are the definition contexts that will be used with all permissions defined within `permissions=[...]`.  
 It currently only supports context keys `gd_claim_default`, `gd_claim_override`, or `gd_claim`.  
 The `gd_claim=claim` context is a special context which avoid setting a default startup value.  
-See https://github.com/bloodmc/GriefDefender/wiki/Flags#contexts for a list of contexts and how they work.  
+See https://github.com/bloodmc/GriefDefender/wiki/Contexts to learn how contexts work.  
 
 #### Default value  
 
