@@ -133,7 +133,7 @@ contexts=[
 ```
 
 As you can see above, there are 2 contexts in this definition.  
-The first context `gd_claim_override=claim` will instruct GD to apply to all users in a claim including claim owners.  
+The first context `gd_claim_override=claim` will instruct GD to apply to all users in a claim including claim owners, once toggled by a user. In this case it will need to be toggled to true and then false by a user to get a FALSE override in their claim as this context is only applied when toggled by a user.  
 The second context `gd_claim_default=global` will instruct GD to apply this definition at startup as a default to all claim types.  
 
 If you only want to add a definition for users in a claim and not have a global default then remove `gd_claim_default=global` and just include `gd_claim_override=claim`
