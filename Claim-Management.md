@@ -4,11 +4,98 @@ All the examples are with the defaults at the time of writing this in mind.
 
 ## Claim Creation
 
-There are three types of claims, admin, town and basic, with each having a 2D and 3D mode. To switch between types use `/adminclaims`, `/townclaims` and `/basicclaims`. Admin claims have no size limitations and different flags compared to basic claims which normal players can make. Towns can also be made by players, and supports the creation of basic claims within town claims. The two different modes, (3D and 2D) are defined in the way the claims are shaped. To switch between modes use `/cuboidclaims`: 2D claims will go from bedrock to max Y-level (Default 255). In 3D mode the Y-level is set depending on where exactly you clicked allowing for more control over your exact claim size.  
-For a player to claim chunks they need the permissions and enough claim-blocks for the size of their claim which can be configured with [Options](https://github.com/bloodmc/GriefDefender/wiki/Options).
+A player can create claims in two types of modes.
+
+### 2D 
+
+A 2D claim creates a claim by `AREA` (X and Z). It creates the claim from bedrock (lowest block point) to sky (max Y level 255) in the world you are in. This mode is the most user friendly as it doesn't require the player to worry about block height or other players claiming above or below their claims. By default all players default to this mode unless the meta option `griefdefender.create-mode` is set to a different mode.  
+See https://github.com/bloodmc/GriefDefender/wiki/Options-(Meta)#claim-options for more info on claim options.  
+
+### 3D
+
+A 3D claim creates a claim by `VOLUME` (X, Y, and Z). It is the same as 2D except it respects the block height from your selections. This mode is ideal perfect for subdivisions (child claims). For example, if you wanted to create a building with floors you could use this mode so the height is respected.  
+Note: To switch to this mode, use the command `/cuboid` or  `/gd cuboid`. To exit back to 2D mode, enter the same command.
+
+### Force players to default to 3D on login
+
+If you want to force players to default to 3D claiming mode on login, set `griefdefender.create-mode` to `VOLUME` on a LP group or player.  
+Note: This does not mean a player cannot switch modes, it just defaults them to what is set on login.  
+
+
+In order to start creating a claim, first make sure you are in the correct claiming mode (2D or 3D) then do one of the following
+
+1. Switch to the claiming tool which by default is a `minecraft:golden_shovel`.  
+OR
+2. Switch to claiming mode by using command `/claim` or `/claimmode`.  
+Note: Claim mode requires no tools in hand.
+
+Claim mode has the following functionality  
+
+* Left-click to inspect existing claims based on your mouse cursor. The first non-air block hit will be the claim it inspects.  
+* Shift Left-click to scan for existing claims around you.
+* Right-click to create a new claim. This requires 2 block points to complete. If in 2D mode, simply select 2 points in a square format. If in 3D mode, do the same as 2D but block height will matter so choose the lowest and highest block position you want your claim to be.  
+
+
+Once you have the proper claiming tool equipped or are in `/claimmode` , it is time to decide what claim type you want to create.
+
+
+There are four types of claims
+
+1. Admin - Use `/adminclaims` or `/gd mode admin` to switch.
+2. Basic - Use `/basicclaims` or `/gd mode basic` to switch.
+3. Subdivision - Use `/subdivideclaims` or `/gd mode subdivide` to switch.
+4. Town - Use `/townclaims` or `/gd mode town` to switch.
+
+
+### Admin Claim
+
+An admin claim has the following capabilities  
+
+* No size restrictions.
+* Does not cost anything to create.
+* Can be created around any existing claim.
+* Can rented. 
+* Used by administrators only.
+
+Note: Use `/adminclaims` or `/gd mode admin` to switch to this claim type mode.
+
+### Basic Claim
+
+A basic claim has the following capabilities  
+
+* 5x5 size restriction in 2D mode. 5x5x5 size restriction in 3D mode.  
+* Can be sold, rented, or transferred to another player.  
+* Requires claim blocks.  
+
+This is the default claim type mode when equipping the claiming tool (minecraft:golden_shovel).  
+Note: Use `/basicclaims` or `/gd mode basic` to switch to this claim type mode.  
+
+### Subdivision Claim
+
+A subdivision claim has the following capabilities  
+
+* 1x1 size restriction in 2D mode. 1x1x1 size restriction in 3D mode.
+* Can be sold, rented, or transferred to another player.  
+* Requires no claim blocks when created by owner. 
+
+
+### Town Claim
+
+A town claim has the following capabilities  
+
+* 32x32 size restriction in 2D mode. 32x32x32 size restriction in 3D mode.
+* Requires claim blocks.  
+* Supports basic claims inside.  
+* A creation limit of 1 which means you can only create 1 town by default.  
+Note: This can be adjusted by changing `griefdefender.create-limit` to a value higher than 1 with `gd_claim_default=town` context. 
+
+
+Note: For a player to claim chunks they need the permissions and enough claim-blocks for the size of their claim which can be configured with [Options](https://github.com/bloodmc/GriefDefender/wiki/Options).
+
+See https://github.com/bloodmc/GriefDefender/wiki/Claim-Types for more information on each claim type.
 
 ### Golden Shovel
-You create claims with a golden shovel (item can be changed in the configs), which can also change claim size and position. Remember there are commands to switch claim type and mode, `/adminclaims`, `/townclaims` and `/basicclaims`!
+You create claims with a golden shovel (item can be changed in the configs), which can also change claim size and position. Remember there are commands to switch claim type and mode, `/adminclaims`, `/townclaims`, `/basicclaims`, `/subdivideclaims`!
 
 * Creating a new claim: Right click at two points to mark the corners
 * Resizing a claim: Right click once in an existing claim to see the markers. Right click on a corner block and then again on a different position to move that corner.
