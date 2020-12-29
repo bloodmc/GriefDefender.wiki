@@ -124,10 +124,12 @@ On server startup, GD will generate a file named `options.conf` which will have 
 The default options section `default-options` controls the default transient meta values that GD will set in LP at server startup.  
 There are 4 subsections within this section.  
 
-`default-user-basic-options` - Controls the default transient meta values for basic claims.  
-`default-user-options` - Controls the default transient meta values used for all claims.  
-`default-user-subdivision-options` - Controls the default transient meta values for subdivision claims.  
-`default-user-town-options` - Controls the default transient meta values for town claims.  
+| Variable | Description | Default Value |
+| --------- | ----------- | ----------- |
+| default-user-options | The default user options for all players. <br />Note: Setting default claim type options will override this. | [ ] |
+| default-user-basic-options | The default options applied to users for basic claims. <br />Note: These options override default global options. | [ ] |
+| default-user-subdivision-options | The default options applied to users for subdivisions. <br />Note: These options override default global options. | [ ] |
+| default-user-town-options | The default options applied to users for towns. <br />Note: These options override default global options. | [ ] |
 
 ### Option Control  
 The option control section lets you enable/disable option functionality. By default, all player/pvp and spawn options are disabled. To enable this functionality, you will need to set the corresponding option to true.  
