@@ -133,3 +133,5 @@ A. Make sure you use the investigation tool (minecraft:stick by default) or are 
 A. Give them accessor trust by using `/at public` where public represents all players.  See https://github.com/bloodmc/GriefDefender/wiki/Trust-System.  If you need more detailed protection then use the flag system. See https://github.com/bloodmc/GriefDefender/wiki/Flag-Definitions-GUI
 6. How do I select a specific claim to work in? (change settings, etc..)  
 A. Most GD commands will use the claim you are standing in. Simply stand in the claim and make your change. If the claim is far, use `/claimlist` and TP to it.  
+7. How do I test flags as a non-trusted user in a claim?  
+A. Use `/cfdebug` to put yourself into claim flag debug mode then perform any action. This will internally set you as a non-trusted player for all claims. When done, simply run `/cfdebug` command again.  
