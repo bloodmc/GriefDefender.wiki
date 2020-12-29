@@ -44,6 +44,7 @@ Used to store a list of global banned blocks, entities, and items. Use the `/cla
 | flag-id-blacklist | A list of id's ignored by flags. | [ ] |
 | global-source | A global list of source id's that are ignored by events. <br />Note: This only affects events where the id specified is the source. | [ ] |
 | global-target | A global list of target id's that are ignored by events. <br />Note: This only affects events where the id specified is the target. | [ ] |
+| entity-damage-source-blacklist | A global list of entity damage sources that are ignored in events by default. | [ ] |
 
 The blacklist controls events from interacting with items, blocks, or entities on either a per-flag or global basis.
 
@@ -62,75 +63,52 @@ An example of how to block items from being checked by GD is as shown
 | auto-chest-claim-block-radius | Radius used (in blocks) for auto-created claim when a chest is placed. Set to -1 to disable chest claim creation. | 4 |
 | auto-nature-restore | Whether survival claims will be automatically restored to nature when auto-deleted. | FALSE |
 | auto-schematic-restore | Whether survival claims will be automatically restored to its claim creation schematic on abandon/expiration. <br />Note: Enabling this feature will cause ALL newly created claims to automatically create a special schematic that will be used to restore claim on abandon/expiration.<br />Note: Enabling this feature will disable ability to resize claims.<br />Note: It is HIGHLY recommended to disable building in the wilderness before using this feature to avoid players exploiting.<br />Note: It is also recommended to ONLY use this feature in newly created worlds where there is no existing player data.<br />Note: This does NOT affect deletions. If admins want to restore back to original schematic, they can select '__restore__' by using /claimschematic command.| FALSE |
-| bank-tax-system | Whether to enable the bank/tax system for claims. | FALSE |
-| bank-transaction-log-limit | Limit of the bank backlog. | 60 |
 | border-block-radius | Set claim border of specified radius (in blocks), centered on claim. If set to 1, adds an additional 1 block protected radius around claim. <br />Note: It is not recommended to set this value too high as performance can degrade due to deeper claim searches. | 0 |
 | claims-enabled | Whether claiming is enabled or not. (0 = Disabled, 1 = Enabled). | 1 |
 | claim-list-max | Controls the max displayed claims when using the '/claimlist' command. | 200 |
-| expiration-cleanup-interval | The interval in minutes for cleaning up expired claims. Set to 0 to disable. | 0 |
+| expiration-cleanup-interval | The interval in minutes for cleaning up expired claims. Set to 0 to disable. | 63 |
+| explosion-block-surface-blacklist | A list of source id's that cannot cause explosion damage to blocks above sea level. | [ ] |
+| explosion-entity-surface-blacklist | A list of id's that cannot cause explosion damage to entities above sea level. | [ ] |
+| explosion-surface-block-level | The 'Y' block level that is considered the surface for explosions. | 0 |
 | investigation-tool | The item used to investigate claims with a right-click. <br />Note: Set to empty quotes if you want to assign no item and use '/claim' mode exclusively. | "minecraft:stick" |
 | modification-tool | The item used to create/resize claims with a right click.<br />Note: Set to empty quotes if you want to assign no item and use '/claim' mode exclusively. | "minecraft:golden_shovel" |
-| tax-apply-hour | The specific hour in day to apply tax to all claims. | 12 |
+| piston-protection-in-claims | Whether piston protection should be enabled within claims. Note: This does not affect pistons crossing into another claim, that is always protected. This only determines whether or not GD should process pistons if it doesn't cross into another claim. | false |
+| player-trapped-cooldown | The cooldown time, in seconds, when using the '/trapped' command. | 300 |
+| protect-tamed-entities | Whether tamed entities should be protected in claims. | true |
+| reserved-claim-names | A list of reserved claim names for use only by administrators. | [ ] |
+| restrict-world-max-height | Whether to restrict claiming to world max height. | true |
 
-# Custom Flags
+# Context
 | Variable | Description | Default Value |
 | --------- | ----------- | ----------- |
-| custom-flags | See below | See https://github.com/bloodmc/GriefDefender/wiki/Flags-GUI |
-
-
-```
-# Used to define a group of custom flags for players/admins.
-# Each group defined will be displayed in the flag GUI for users.
-# Groups can have the following settings : 
-#    enabled=<true|false>: Whether the group is enabled.
-#    admin-group=<true|false>: Whether this group is considered for admin use only.
-#    hover=<text>: The hover text to be displayed when hovering over group name in GUI.
-#    title=<text>: The title text to be used for TAB display.
-#    value=<true|false>: This is used to set a default value for the flag definition. It is only used in conjunction with 'override=<type>, default=<type> settings.
-#    contexts=["key=value"]: A list of optional definition contexts that will be applied to all permissions.
-# Note: This is primary used with 'default' and 'override' contexts. Ex. contexts=["default=global"]
-# Each group will have an associated permission in order to be viewable.
-# The 'user' group will use the permission : 'griefdefender.custom.flag.group.user'
-# The 'admin' group will use the permission : 'griefdefender.custom.flag.group.admin'
-# Within each group, you can define flag definitions.
-# Each flag definition must be defined in the following format:
-# enabled: Controls whether the definition is enabled. Accepts a value of 'true' or 'false'
-# description: The flag description to display on hover. Uses the legacy text format.
-# permissions: The list of permissions to link to definition. Each permission accepts the following contexts :
-#    flag=<linked-flag>: This context is used to link the permission to a GD specific flag. Ex. 'flag=block-break' would link permission to GD's block-break flag
-#    source=<id>: This context is used to specify a source id such as 'minecraft:creeper'.
-#    target=<id>: This context is used to specify a target id such as 'minecraft:chest'.
-#    state=<properties>: This context is used to specify a blockstate property such as 'state=lit:true'.
-# Note: Required if no source or target context is specified, the permission will default to ALL.
-# Note: Available contexts are : flag, source, target, state, used_item, item_name
-# These contexts may change, See https://github.com/bloodmc/GriefDefender/wiki for latest information.
-```
-
-
-# Default Permissions
-| Variable | Description | Default Value |
-| --------- | ----------- | ----------- |
-| default-claim-flags | The default flag settings used by claims. The group name represents the claim type.<br />Ex: The group admin will ONLY affect admin claims.<br />Supported groups are : global, admin, basic, subdivision, town, and wilderness.<br />Note: Global represents all claim types.<br />Note: Specific types, such as wilderness, have higher priority than global.<br />Note: Defaults do not force flags onto user claims. A newly created claim will have no flags set and use these default settings until a claim owner sets flags. | [ ] |
-| default-user-options | The default user options for all players. <br />Note: Setting default claim type options will override this. | [ ] |
-| default-user-basic-options | The default options applied to users for basic claims. <br />Note: These options override default global options. | [ ] |
-| default-user-subdivision-options | The default options applied to users for subdivisions. <br />Note: These options override default global options. | [ ] |
-| default-user-town-options | The default options applied to users for towns. <br />Note: These options override default global options. | [ ] |
+| player-equipment | Whether player equipment contexts should be applied during permission checks. | true |
+| potion-effects | Whether potion effect contexts should be applied during permission checks. | true |
+| enchantments | Whether potion effect contexts should be applied during permission checks. | false |
 
 # Economy
 | Variable | Description | Default Value |
 | --------- | ----------- | ----------- |
-| economy-mode | Uses economy instead of player claim blocks for claim creation. If true, disables the claim block system in favor of economy. <br />Note: Using this mode disables the '/buyblocks' command as claim creation will pull funds directly from a player's economy balance. <br />Note: If players have existing claimblocks from past configurations, they can use the '/sellblocks' command to convert remainder to currency. | FALSE |
-| use-claim-block-task | Claim blocks earned will be converted to economy based on 'claim-block-cost'. <br />Note: This setting can only be used if 'economy-mode' is true. | FALSE |
-
-# General
-| Variable | Description | Default Value |
-| --------- | ----------- | ----------- |
-| max-claim-inspection-distance | The max claim inspection block distance. | 100 |
+| bank-system | Whether to enable the bank system for claims. Set to true to enable. | FALSE |
+| bank-transaction-log-limit | The amount of transactions to keep for history. | 60 |
+| economy-mode | Uses economy instead of player claim blocks for claim creation. If true, disables the claim block system in favor of economy. <br />Note: Using this mode disables the '/buyblocks' command as claim creation will pull funds directly from a player's economy balance. <br />Note: If players have existing claimblocks from past configurations, an admin must use the '/ecomigrateblocks' command to convert remainder to currency. | FALSE |
+| rent-delinquent-task-apply-hour | The specific hour in day to attempt to get owed claim rent balances from delinquent renters. <br />Note: This uses military time and accepts values between 0-23. | 0 |
+| rent-max-time-limit | Controls the maximum time limit(hours or days) that a claim owner can have their rental max set to. <br />Note: This only affects claim rentals that have a max specified. If no max is specified by the claim owner, a renter may rent as long as they want. | false |
+| rent-restore-day-warning | Controls which day a player should start to receive warnings about their rented claim nearing expiration. <br />Ex. If set to '5', this will begin to send players messaging on login and at the rent apply hour when 5 days are remaining before expiration. <br />Note: This only applies if the owner has 'rent-restore' option enabled and the rent owner sets a max. | 5 |
+| rent-schematic-restore-admin | Controls whether rented admin claims will use a schematic for restoration. <br />Note: If set, the claim will create a schematic on rental start and restore it back when finished. <br />Note: This ONLY applies to rentals with a max date set. | false |
+| rent-sign | Whether rent signs are enabled. | FALSE |
+| rent-system | Controls whether the rent system is enabled. | FALSE |
+| rent-task-interval | The interval in minutes for checking claim rent payments that are due. Set to '0' to disable | 1 |
+| rent-transaction-log-limit | The amount of transactions to keep for history. | 60 |
+| sell-sign | Whether sell signs are enabled. | false |
+| sign-update-interval | The interval in minutes for updating sign data. Set to '0' to disable | 1 |
+| tax-apply-hour | The specific hour in day to apply tax to all claims. <br />Note: This uses military time and accepts values between 0-23. | 0 |
+| tax-system | Whether to enable the tax system for claims. Set to true to enable. | FALSE |
+| tax-transaction-log-limit | The amount of transactions to keep for history. | 60 |
 
 # Message
 | Variable | Description | Default Value |
 | --------- | ----------- | ----------- |
-| locale | Set the locale to use for GP messages. Available languages: de_DE, en_US, fr_FR, ru_RU. The data is stored under assets in jar. <br />Note: The language code must be lowercase and the country code must be uppercase. | "en_US" |
+| locale | Set the locale to use for GP messages. Available languages: de_DE, en_US, es_ES, fr_FR, pl_PL, ru_RU, zh_HK. The data is stored under assets in jar. <br />Note: The language code must be lowercase and the country code must be uppercase. | "en_US" |
 | enter-exit-show-gd-prefix | Whether GD prefix should be shown in enter/exit claim messages. | true |
 | enter-exit-chat-type | The default chat type to use when sending enter/claim messages to a player. (0 = Chat, 1 = ActionBar, 2 = Title) | 0 |
 
@@ -154,16 +132,13 @@ An example of how to block items from being checked by GD is as shown
 | Variable | Description | Default Value |
 | --------- | ----------- | ----------- |
 | claim-block-system | Determines which claim block system to use for claims. <br />Note: If set to VOLUME, claim blocks will use the chunk count system to balance 3d claiming. <br />Note: If set to AREA, the standard 2d block count system will be used. | AREA |
-| migrate-area-rate | The rate to divide each accrued claim blocks total by. Set to a value greater than -1 to enable. <br />Note: This should only be used when migrating from volume (3D system) to area (2D system). <br />In this system, a chunk costs 256 blocks. <br />This requires 'claim-block-system' to be set to AREA.| -1 |
-| migrate-volume-rate | The rate to divide each accrued claim blocks total by. Set to a value greater than -1 to enable. <br />Note: This should only be used when migrating from area (2D system) to volume (3D system). <br />Each chunk is worth 65,536 blocks in the new system compared to 256 in old. <br />This requires 'claim-block-system' to be set to VOLUME. | -1 |
-| reset-accrued-claim-blocks | If enabled, resets all playerdata accrued claim blocks to match total cost of claims owned. <br />Example: If a player has 5 basic claims with a total cost of 1000, this will set their accrued claim blocks to 1000. <br />Note: This will also reset all bonus claim blocks to 0. It is highly recommended to backup before using. | FALSE |
-| reset-migrations | If enabled, resets all playerdata migration flags to allow for another migration. <br />Note: Use this with caution as it can easily mess up claim block data. It is highly recommended to backup before using. | FALSE |
-| use-global-storage | Whether player data should be stored globally. | TRUE |
 
 # PvP
 | Variable | Description | Default Value |
 | --------- | ----------- | ----------- |
+| combat-logout | Whether players should be killed if they logout while in pvp combat. | false |
 | combat-timeout | How long combat is considered to continue after the most recent damage. | 15 |
+| enabled | Whether pvp protection is enabled for players. <br />Note: Turnings this off disables all PvP functionality in GriefDefender. | true |
 
 # Thread
 | Variable | Description | Default Value |
