@@ -121,23 +121,30 @@ GriefDefender {
 
 ## FAQ
 
-**1. How do allow all users to create claims for free?  **
+**1. How do allow all users to create claims for free?**
+
 A. Set meta `griefdefender.initial-blocks` to a high value such as `9999999999`. See https://github.com/bloodmc/GriefDefender/wiki/Options-(Meta)#luckperms. You should also disable `use-claim-block-task` under economy category in `global.conf` so players do not accrue claim blocks.  
 
-**2. How do I transfer a claim to another player for free?  **
+**2. How do I transfer a claim to another player for free?**
+
 A. Create claim, use `/claiminfo` -> `Admin Settings` and toggle `Requires Claim Blocks` to false. Then use `/claimtransfer <playername>` to transfer claim to player.  
 
 **3. How do I create a claim using WorldEdit?**  
+
 A. First make sure your wand is set for cuboid mode as GD only supports cuboid. Use the wand to select your 2 points. If you want to create a 2D claim from bedrock to sky then type `/claimwe`. If you want to create a 3D claim that respect the height of your selection then type `/cuboid` then `/claimwe`. Using `/cuboid` will put you into 3D claiming mode where your selection will always respect block height.  
 
-**4. How do I make use of WECUI visuals with GD claims?  **
+**4. How do I make use of WECUI visuals with GD claims?**
+
 A. Make sure you use the investigation tool (minecraft:stick by default) or are in `/claimmode` then right-click an area.
   
-**5. How do I allow everyone to access my spawn? ** 
+**5. How do I allow everyone to access my spawn?** 
+
 A. Give them accessor trust by using `/at public` where public represents all players.  See https://github.com/bloodmc/GriefDefender/wiki/Trust-System.  If you need more detailed protection then use the flag system. See https://github.com/bloodmc/GriefDefender/wiki/Flag-Definitions-GUI
 
-**6. How do I select a specific claim to work in? (change settings, etc..)  **
+**6. How do I select a specific claim to work in? (change settings, etc..)**
+
 A. Most GD commands will use the claim you are standing in. Simply stand in the claim and make your change. If the claim is far, use `/claimlist` and TP to it.  
 
-**7. How do I test flags as a non-trusted user in a claim?  **
+**7. How do I test flags as a non-trusted user in a claim?**
+
 A. Use `/cfdebug` to put yourself into claim flag debug mode then perform any action. This will internally set you as a non-trusted player for all claims. When done, simply run `/cfdebug` command again.  
