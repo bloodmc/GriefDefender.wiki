@@ -32,19 +32,20 @@ All configuration files can be found in a folder called `GriefDefender` in your 
 ```
 config/
 └── GriefDefender/
-    ├── GlobalPlayerData/
-    ├── Logs/
+    ├── logs/
     ├── worlds/
     │   ├── minecraft/
     │   │   ├── normal/
     │   │   │   ├── world/
     │   │   │   │   ├── ClaimData/
+    │   │   │   │   ├── SchematicData/
     │   │   │   │   └── world.conf
     │   │   │   └── dimension.conf
     │   │   └── other...
     │   └── 
+    ├── flags.conf
     ├── global.conf
-    └── messages.conf
+    └── options.conf
 ```
 
 You can change a number of settings in the [config file](https://github.com/bloodmc/GriefDefender/wiki/Global-Config). The file has detailed annotations that should make it clear what each option does. There are three types of configs:
@@ -53,7 +54,9 @@ You can change a number of settings in the [config file](https://github.com/bloo
 * Dimension
 * World
 
-Global configuration files can affect all of a server’s worlds and dimensions. This is the default level for configs. Dimension configuration files are used to affect a certain dimension or group of worlds. These types of configs will override the global config files. World configuration files are used to modify individual worlds only. World configs override dimension and global configs.
+Global configuration files can affect all of a server’s worlds and dimensions. This is the default level for configs.  
+Dimension configuration files are used to affect a certain dimension or group of worlds. These types of configs will override the global config files. World configuration files are used to modify individual worlds only.   
+World configs override dimension and global configs.
 
 Claim data can be found inside the folder of the dimension the claim is in, e.g. all overworld world claims are saved inside 
 
@@ -76,6 +79,8 @@ To apply the above permissions to a group in LuckPerms, run the following comman
 ```
 
 For ´group´ use your default group, use "default" if you don't have one.
+
+Once GD is installed and running, see https://github.com/bloodmc/GriefDefender/wiki/Claim-Management to learn how to create a protection claim and manage it.
 
 [Paper]: https://papermc.io/downloads
 [Spigot]: https://www.spigotmc.org/wiki/buildtools/
