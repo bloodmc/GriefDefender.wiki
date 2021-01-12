@@ -60,6 +60,16 @@ GriefDefender {
                             "flag=entity-spawn, target=#ambient"
                         ]
                     }
+                    animal-block-modify {
+                        contexts=[
+                            "gd_claim_default=user"
+                        ]
+                        default-value=true
+                        enabled=true
+                        permissions=[
+                            "flag=block-modify, source=#animal"
+                        ]
+                    }
                     animal-spawn {
                         contexts=[
                             "gd_claim_default=user"
@@ -92,7 +102,8 @@ GriefDefender {
                         permissions=[
                             "flag=interact-item-secondary, target=minecraft:armor_stand, source=minecraft:player",
                             "flag=entity-damage, target=minecraft:armor_stand, source=minecraft:player",
-                            "flag=interact-entity-secondary, target=minecraft:armor_stand, source=minecraft:player"
+                            "flag=interact-entity-secondary, target=minecraft:armor_stand, source=minecraft:player",
+                            "flag=projectile-impact-entity, target=minecraft:end_crystal, source=minecraft:arrow"
                         ]
                     }
                     chorus-fruit-teleport {
@@ -103,7 +114,7 @@ GriefDefender {
                         description="Controls whether a player can use chorus fruit to teleport."
                         enabled=true
                         permissions=[
-                            "flag=interact-item-secondary, target=minecraft:chorus_fruit"
+                            "flag=interact-item-secondary, target=minecraft:chorus_fruit, source=minecraft:player"
                         ]
                     }
                     creeper-block-explosion {
@@ -205,7 +216,7 @@ GriefDefender {
                         default-value=true
                         enabled=true
                         permissions=[
-                            "flag=block-break, source=minecraft:falling_block"
+                            "flag=block-break, source=minecraft:fall"
                         ]
                     }
                     fire-block-damage {
@@ -230,7 +241,7 @@ GriefDefender {
                             "flag=entity-damage, source=minecraft:fire",
                             "flag=entity-damage, source=minecraft:fire_tick",
                             "flag=entity-damage, source=minecraft:magma_block",
-                            "flag=entity-damage, source=minecraft:lava"
+                            "flag=entity-damage, source=minecraft:flowing_lava"
                         ]
                     }
                     lightning-damage {
@@ -253,7 +264,8 @@ GriefDefender {
                         enabled=true
                         permissions=[
                             "flag=entity-damage, source=#monster, target=#animal",
-                            "flag=projectile-impact-entity, source=#monster, target=#animal"
+                            "flag=entity-damage, source=#monster, target=#aquatic",
+                            "flag=projectile-impact-entity, source=#monster, target=#aquatic"
                         ]
                     }
                     monster-player-damage {
@@ -504,6 +516,16 @@ GriefDefender {
                             "flag=projectile-impact-entity, target=minecraft:player, source=minecraft:player"
                         ]
                     }
+                    silverfish-block-infest {
+                        contexts=[
+                            "gd_claim_default=user"
+                        ]
+                        default-value=false
+                        enabled=true
+                        permissions=[
+                            "flag=block-modify, source=minecraft:silverfish"
+                        ]
+                    }
                     tnt-block-explosion {
                         contexts=[
                             "gd_claim_default=user"
@@ -534,7 +556,7 @@ GriefDefender {
                         description="Controls whether turtle eggs can hatch."
                         enabled=true
                         permissions=[
-                            "flag=block-break, source=minecraft:turtle_egg, target=minecraft:air"
+                            "flag=block-break, source=minecraft:turtle_egg, target=minecraft:turtle_egg"
                         ]
                     }
                     villager-farm {
@@ -546,7 +568,8 @@ GriefDefender {
                         description="Controls whether villages can farm crops."
                         enabled=true
                         permissions=[
-                            "flag=block-break, source=minecraft:villager, target=#crops"
+                            "flag=block-break, source=minecraft:villager, target=#crops",
+                            "flag=block-place, source=minecraft:villager, target=#crops"
                         ]
                     }
                     wither-block-break {
@@ -1184,20 +1207,21 @@ GriefDefender {
                         description="Controls whether enderman can grief."
                         enabled=true
                         permissions=[
-                            "flag=block-break, source=minecraft:enderman"
+                            "flag=block-break, source=minecraft:enderman",
+                            "flag=block-place, source=minecraft:enderman"
                         ]
                     }
                     fire-spread {
                         contexts=[
                             "gd_claim_override=claim",
-                            "gd_claim_override=global"
+                            "gd_claim_default=user"
                         ]
                         default-value=false
                         description="Controls whether fire can spread."
                         enabled=true
                         permissions=[
                             "flag=block-spread, source=minecraft:fire",
-                            "flag=block-spread, source=minecraft:lava"
+                            "flag=block-spread, source=minecraft:flowing_lava"
                         ]
                     }
                     grass-growth {
@@ -1241,7 +1265,7 @@ GriefDefender {
                         description="Controls whether lava can flow."
                         enabled=true
                         permissions=[
-                            "flag=liquid-flow, source=minecraft:lava, target=minecraft:air"
+                            "flag=liquid-flow, source=minecraft:flowing_lava, target=minecraft:air"
                         ]
                     }
                     leaf-decay {
@@ -1263,7 +1287,7 @@ GriefDefender {
                         description="Controls whether a player can use flint and steel."
                         enabled=true
                         permissions=[
-                            "flag=interact-item-secondary, target=minecraft:flint_and_steel"
+                            "flag=interact-item-secondary, target=minecraft:flint_and_steel, source=minecraft:player"
                         ]
                     }
                     mushroom-growth {
@@ -1321,7 +1345,7 @@ GriefDefender {
                         description="Controls whether snow can fall."
                         enabled=true
                         permissions=[
-                            "flag=block-place, target=minecraft:snow, source=minecraft:air"
+                            "flag=block-place, source=minecraft:air, target=minecraft:snow_layer"
                         ]
                     }
                     snow-melt {
@@ -1333,7 +1357,7 @@ GriefDefender {
                         description="Controls whether snow can melt."
                         enabled=true
                         permissions=[
-                            "flag=block-break, source=minecraft:snow, target=minecraft:air"
+                            "flag=block-break, source=minecraft:snow_layer"
                         ]
                     }
                     snowman-trail {
@@ -1344,7 +1368,7 @@ GriefDefender {
                         description="Controls whether snowmen can create snow beneath them."
                         enabled=true
                         permissions=[
-                            "flag=block-place, source=minecraft:snow_golem, target=minecraft:snow"
+                            "flag=block-place, source=minecraft:snowman, target=minecraft:snow"
                         ]
                     }
                     soil-dry {
@@ -1355,7 +1379,7 @@ GriefDefender {
                         description="Controls whether soil will dry."
                         enabled=true
                         permissions=[
-                            "flag=block-modify, state=moisture:0"
+                            "flag=block-modify, source=minecraft:farmland, state=moisture:0"
                         ]
                     }
                     vehicle-use {
@@ -1403,7 +1427,7 @@ GriefDefender {
                         description="Controls whether water can flow."
                         enabled=true
                         permissions=[
-                            "flag=liquid-flow, source=minecraft:water, target=minecraft:air"
+                            "flag=liquid-flow, target=minecraft:air, source=minecraft:flowing_water"
                         ]
                     }
                 }
@@ -1427,7 +1451,7 @@ GriefDefender {
             user {
                 block-break=false
                 block-grow=true
-                block-modify=true
+                block-modify=false
                 block-place=false
                 block-spread=true
                 collide-block=false
