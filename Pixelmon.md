@@ -5,7 +5,7 @@ Below is a modified `flags.conf` file that contains custom flag definitions crea
 To use, paste the below config text over your original `flags.conf` which can be found in the GD config folder.
 
 <details>
-  <summary>Pixelmon Flag Config (GD 1.4.7)</summary>
+  <summary>Pixelmon Flag Config (GD 1.5.9)</summary>
 
 ```
 GriefDefender {
