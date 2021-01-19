@@ -18,6 +18,7 @@
 ### Installation
 
 :warning: If using `spark`, update to latest version at https://ci.lucko.me/job/spark/ :warning: 
+:warning: Set `spawn-protection` to `0` in `server.properties` to allow GD to protect spawn. If this is not set properly, the server will block actions before GD has a chance to see it.
 
 Download the latest GriefDefender jar from spigot's plugin website. Be sure to choose your correct Minecraft version, and keep it always updated! After the download drop it into your server's plugins folder.
 
