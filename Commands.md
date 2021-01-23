@@ -17,6 +17,7 @@ Arguments Key: \<required\> [optional]
 * [/gd claim greeting \<message\>](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-greeting)
 * [/gd claim info [id]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-info)
 * [/gd claim inherit](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-inherit)
+* [/gd claim investigate](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-investigate)
 * [/gd claim list [\<player\> [world]]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-list)
 * [/gd claim name [name]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-name)
 * [/gd claim rent create [\<rate\> [max_days]]|info|list|cancel](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-rent)
@@ -161,6 +162,13 @@ ___
 **Aliases**: `inherit`  
 
 Toggles parent claim inherit mode
+
+___
+#### `/gd claim investigate`
+**Aliases**: `claiminvestigate`  
+**Arguments**: `[area|hide|hideall]`  
+
+Investigates the target block player is looking at or nearby claims.
 
 ___
 #### `/gd claim list`
