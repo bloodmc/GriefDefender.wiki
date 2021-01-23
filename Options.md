@@ -1,4 +1,4 @@
-Options, also known as Meta, are a way to configure plugins using player/group contexts through your permission system, this gives you the benefit of being able to set different settings for different players, groups, worlds etc.
+Options, also known as Meta, are a way to configure plugins using player/group contexts through your permission system, this gives you the benefit of being able to set different settings for different players, groups, worlds etc.  
 
 ## Built-in Commands
 
@@ -39,7 +39,9 @@ Reset all users accrued claimblocks
 `/lp bulkupdate users delete "permission ~~ meta.griefdefender\\.accrued-blocks.%"`
 
 Reset all users bonus claimblocks  
-`/lp bulkupdate users delete "permission ~~ meta.griefdefender\\.bonus-blocks.%"`
+`/lp bulkupdate users delete "permission ~~ meta.griefdefender\\.bonus-blocks.%"`  
+
+See https://luckperms.net/wiki/Prefixes,-Suffixes-&-Meta for more information on how to use it directly in LuckPerms
 
 ## Global Options
 
