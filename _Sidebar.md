@@ -5,7 +5,7 @@
 * [**Commands**](https://github.com/bloodmc/GriefDefender/wiki/Commands)
 * [**Custom Alias**](https://github.com/bloodmc/GriefDefender/wiki/Custom-Alias-Creation)
 * [**Flags Definitions/GUI**](https://github.com/bloodmc/GriefDefender/wiki/Flag-Definitions-GUI)
-* [**Options**](https://github.com/bloodmc/GriefDefender/wiki/Options-(Meta))
+* [**Options**](https://github.com/bloodmc/GriefDefender/wiki/Options)
 * [**Permissions**](https://github.com/bloodmc/GriefDefender/wiki/Permissions)
 * [**PvP**](https://github.com/bloodmc/GriefDefender/wiki/PvP)
 * [**Tags**](https://github.com/bloodmc/GriefDefender/wiki/Tags)
