@@ -1173,6 +1173,60 @@ There are 2 delivered groups that GD ships with, `USER` and `ADMIN`.
  
 Both groups will apply flags to claim you are standing in. If you need flags set as a default, set it up in config as shown above.
 
+
+Flag Definition                                  | Default Value | Description |
+-------------------------------------------------|---------------|--------------|
+```ambient-spawn``` |  true  | Controls whether ambients, such as bats, spawn.
+```animal-block-modify``` |  true  | Controls whether animals can modify blocks such as rabbits eating carrots.
+```animal-spawn``` |  true  | Controls whether animals, such as cows/pigs/horses/etc., spawn.
+```aquatic-spawn``` |  true  | Controls whether aquatics that live in water, such as squids, spawn.
+```armorstand-use``` |  false | Controls whether armorstands can be placed or broken.
+```chorus-fruit-teleport``` | false | Controls whether a player can use chorus fruit to teleport.
+```creeper-block-explosion``` | false | Controls whether a creeper can explode blocks.
+```creeper-entity-explosion``` | false | Controls whether a creeper can explode entities.
+```endcrystal-use```      | false  | Controls whether endcrystals can be placed or broken.
+```entity-armorstand-damage``` | false | Controls whether entities can deal damage to armorstands.
+```entity-itemframe-damage``` | false | Controls whether entities can deal damage to item frames.
+```exp-drop``` | true | Controls whether experience orbs can drop.
+```fall-entity-damage``` | true | Controls whether entities can take fall damage.
+```fall-player-damage``` | true | Controls whether players can take fall damage.
+```falling-block-break``` | true | Controls whether falling blocks can break.
+```fire-block-damage``` | true | Controls whether fire can cause block damage.
+```fire-entity-damage``` | true |  Controls whether fire can cause entity damage.
+```lightning-damage```  | true | Controls whether lightning can cause harm.
+```monster-animal-damage``` | false |  Controls whether monsters can deal damage to animals.
+```monster-player-damage``` | true | Controls whether monsters can deal damage to players.
+```monster-spawn```  | true | Controls whether monsters, such as creepers and skeletons, can spawn.
+```piston-item-spawn``` | true | Controls whether mycelium can spread.
+```piston-use``` | false | Controls whether pistons can be used.
+```player-block-break``` | false | Controls whether players can break blocks.
+```player-block-interact``` | false | Controls whether players can interact with blocks.<br />Note: This does not include inventory blocks such as chests.
+```player-block-place``` | false | Controls whether players can place blocks.
+```player-damage``` | true | Controls whether players can be damaged.
+```player-enderpearl-interact``` | true | Controls whether players can use an enderpearl.
+```player-endportal-use``` | true | Controls whether players can use end portal.
+```player-enter``` | true | Controls whether a player can enter this claim.
+```player-exit``` | true | Controls whether a player can exit this claim.
+```player-item-drop``` | true | Controls whether players can drop items.
+```player-item-pickup``` | true | Controls whether players can pickup items.
+```player-itemframe-interact``` | false | Controls whether players can interact with item frames.
+```player-itemhanging-place``` | false | Controls whether players can place hanging items such as itemframes.
+```player-netherportal-use``` | true | Controls whether players can use nether portal.
+```player-teleport-from``` | true | Controls whether players can teleport from this claim.
+```player-teleport-to``` | true | Controls whether players can teleport to this claim.
+```player-villager-damage``` | false | Controls whether players can deal damage to villagers.
+```pvp``` | true | Controls whether PvP combat is allowed.
+```ravager-block-break``` | true | Controls whether ravagers can break blocks during raids.
+```silverfish-block-infest``` | false | Controls whether silverfish can infest blocks such as cobblestone.
+```tnt-block-explosion``` | false | Controls whether tnt can explode blocks.
+```tnt-entity-explosion``` | false | Controls whether tnt can explode entities.
+```turtle-egg-hatch``` | true | Controls whether turtle eggs can hatch.
+```villager-farm``` | true | Controls whether villages can farm crops.
+```wither-block-break``` | false | Controls whether withers can break blocks.
+```wither-entity-damage``` | true | Controls whether withers can damage entities.
+
+Note: These definitions will ONLY affect owner if `gd_claim_override` context is used. Check the `flags.conf` for more information.
+
 ### USER
 :warning: User flags will ONLY affect the claim you are in.  
 :warning: If you want to modify `USER` flag definitions in a claim that you do not own, you must have ignoreclaims permissions and enter `/ignoreclaims` before executing `/cf` command.
@@ -1181,3 +1235,32 @@ Both groups will apply flags to claim you are standing in. If you need flags set
 As a user, if you enter the `/cf` command, you will see the following
 
 ![User GUI](https://i.imgur.com/kqzZCbQ.png)
+
+Flag Definition                                  | Default Value | Description | 
+-------------------------------------------------|---------------|--------------|
+```block-trampling``` |  false  | Controls whether farmland and turtle eggs can be trampled.
+```chest-access``` | false | Controls whether a player can access chest inventories.
+```crop-growth``` | true | Controls whether crops can grow.
+```damage-animals``` | false | Controls whether animals can be damaged.
+```enderman-grief``` | false | Controls whether enderman can grief.
+```fire-spread``` | false | Controls whether fire can spread.
+```grass-growth``` | true | Controls whether grass can grow.
+```ice-form``` | true | Controls whether ice can form.
+```ice-melt``` | true | Controls whether ice can melt.
+```lava-flow``` | false | Controls whether lava can flow.
+```leaf-decay``` | true | Controls whether leaves can decay.
+```lighter``` | false | Controls whether a player can use flint and steel.
+```mushroom-growth``` | true | Controls whether mushrooms can grow.
+```mycelium-spread``` | true | Controls whether mycelium can spread.
+```ride``` | false | Controls whether vehicles(including animals), now owned by the player, can be mounted.
+```sleep``` | true | Controls whether players can sleep in beds
+```snow-fall``` | true | Controls whether snow can fall.
+```snow-melt``` | true | Controls whether snow can melt.
+```snowman-trail``` | true | Controls whether snowmen can create snow beneath them.
+```soil-dry``` | true | Controls whether soil will dry.
+```vehicle-use``` | false | Controls whether vehicles(boats, minecarts, etc.) can be placed, ridden and broken.
+```villager-trade``` | true | Controls whether players can trade with villagers.
+```vine-growth``` | true | Controls whether vines(and kelp) can grow.
+```water-flow``` | false | Controls whether water can flow.
+
+Note: These definitions will ONLY affect owner if `gd_claim_override` context is used. Check the `flags.conf` for more information.
