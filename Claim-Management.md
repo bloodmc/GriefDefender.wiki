@@ -262,3 +262,38 @@ Use `/cfdebug` to put yourself into claim flag debug mode then perform any actio
 3. Execute command `/cpg <group> <permission> false`
 
 Note: The same steps can be applied to any claim.
+
+**9. How do I stop a player from executing a command in a claim like `/sethome` ?**  
+
+* Deny the permission on a group in claim.  
+
+1. Stand in claim where you want to deny the permission.  
+2. Execute command `/cpg <group> <permission> false`  
+ex. To deny the permission `essentials.sethome` for group `default`  
+`/cpg default essentials.sethome false`  
+
+* Deny the permission on a single player in claim.  
+
+1. Stand in claim where you want to deny the permission.  
+2. Execute command `/cpp <playername> <permission> false`  
+ex. To deny the permission `essentials.sethome` for player `Mike`  
+`/cpp Mike essentials.sethome false`  
+
+OR  
+
+* Deny the command-execute flag on a group in claim.  
+
+1. Stand in claim where you want to deny the `command-execute` flag.  
+2. Execute command `/cfg <group> command-execute <pluginid:command[arg]> false`  
+ex. To deny the essentials command `/sethome` for group `default`  
+`/cfg default command-execute essentials:sethome false`  
+
+* Deny the command-execute flag on a single player in claim.
+
+1. Stand in claim where you want to deny the `command-execute` flag.  
+2. Execute command `/cfp <playername> command-execute <pluginid:command[arg]> false`  
+ex. To deny the essentials command `/sethome` for player `Mike`  
+`/cfp Mike command-execute essentials:sethome false`  
+
+Note: Use `/gddebug record claim` to get the proper info for command.  
+See https://github.com/bloodmc/GriefDefender/wiki/Debugging for more info.
