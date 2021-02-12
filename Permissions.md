@@ -35,7 +35,6 @@ See https://luckperms.net/wiki/Default-Groups
 | griefdefender.user.claim.command.cuboid | Allows to toggle cuboid claims mode |
 | griefdefender.user.claim.command.expand | Allows to expand a claim in a direction |
 | griefdefender.user.claim.command.farewell | Allows to set a claim farewell |
-| griefdefender.user.claim.command.give.book | Allows players to get a manual about claiming (Not currently implemented) |
 | griefdefender.user.claim.command.give.blocks | Allows to give claim blocks to another player |
 | griefdefender.user.claim.command.give.pet | Allows a player to give away a pet they tamed |
 | griefdefender.user.claim.command.greeting | Allows to set a claim greeting |
