@@ -74,8 +74,6 @@ See https://luckperms.net/wiki/Default-Groups
 | griefdefender.user.town.command.bank |  |
 | griefdefender.user.town.command.info.base | Allows to get information about town claims |
 | griefdefender.user.town.command.info.others | Allows to get information about others town claims |
-| griefdefender.user.town.command.info.teleport.others | Allows a user to use the teleport feature in town claiminfo on other claims |
-| griefdefender.user.town.command.info.teleport.base | Allows a user to use the teleport feature in town claiminfo |
 | griefdefender.user.town.command.name | Allows to set a town claimname |
 | griefdefender.user.town.command.tag | Allows to set the tag of your town |
 | griefdefender.user.town.command.tax |  |
