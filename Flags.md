@@ -97,12 +97,12 @@ To prevent only players from using portals that are in the group "Jailed" in all
 
 ### Example 4
 
-To prevent a player called "notch" from rightlicking any bed, in the chunk you are standing in.
+To prevent a player called "notch" from rightlicking any bed, in the claim you are standing in.
 
 `/cfp notch interact-block-secondary minecraft:bed false`
 
 ### Example 5
-To prevent pixelmon's command '/shop select' from being run, in the chunk you are standing in.
+To prevent pixelmon's command '/shop select' from being run, in the claim you are standing in.
 
 `/cf command-execute pixelmon:shop[select] false`
 
