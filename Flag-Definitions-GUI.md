@@ -1252,7 +1252,7 @@ Flag Definition                                  | Default Value | Description |
 ```lighter``` | false | Controls whether a player can use flint and steel.
 ```mushroom-growth``` | true | Controls whether mushrooms can grow.
 ```mycelium-spread``` | true | Controls whether mycelium can spread.
-```ride``` | false | Controls whether vehicles(including animals), now owned by the player, can be mounted.
+```ride``` | false | Controls whether vehicles(including animals), not owned by the player, can be mounted.
 ```sleep``` | true | Controls whether players can sleep in beds
 ```snow-fall``` | true | Controls whether snow can fall.
 ```snow-melt``` | true | Controls whether snow can melt.
