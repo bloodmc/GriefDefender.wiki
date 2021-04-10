@@ -5,7 +5,7 @@ Below is a modified `flags.conf` file that contains custom flag definitions crea
 To use, paste the below config text over your original `flags.conf` which can be found in the GD config folder.
 
 <details>
-  <summary>Pixelmon Flag Config (GD 1.5.9)</summary>
+  <summary>Pixelmon Flag Config (GD 1.5.11)</summary>
 
 ```
 GriefDefender {
@@ -65,6 +65,7 @@ GriefDefender {
                             "gd_claim_default=user"
                         ]
                         default-value=true
+                        description="Controls whether animals can modify blocks."
                         enabled=true
                         permissions=[
                             "flag=block-modify, source=#animal"
@@ -102,8 +103,7 @@ GriefDefender {
                         permissions=[
                             "flag=interact-item-secondary, target=minecraft:armor_stand, source=minecraft:player",
                             "flag=entity-damage, target=minecraft:armor_stand, source=minecraft:player",
-                            "flag=interact-entity-secondary, target=minecraft:armor_stand, source=minecraft:player",
-                            "flag=projectile-impact-entity, target=minecraft:end_crystal, source=minecraft:arrow"
+                            "flag=interact-entity-secondary, target=minecraft:armor_stand, source=minecraft:player"
                         ]
                     }
                     chorus-fruit-teleport {
@@ -115,6 +115,29 @@ GriefDefender {
                         enabled=true
                         permissions=[
                             "flag=interact-item-secondary, target=minecraft:chorus_fruit, source=minecraft:player"
+                        ]
+                    }
+                    commandblock-block-break {
+                        contexts=[
+                            "gd_claim_override=claim",
+                            "gd_claim_default=user"
+                        ]
+                        default-value=true
+                        enabled=true
+                        permissions=[
+                            "flag=block-break, source=minecraft:command_block, source=minecraft:chain_command_block, source=minecraft:repeating_command_block"
+                        ]
+                    }
+                    commandblock-block-place {
+                        contexts=[
+                            "gd_claim_override=claim",
+                            "gd_claim_default=user"
+                        ]
+                        default-value=true
+                        enabled=true
+                        permissions=[
+                            "flag=block-place, source=minecraft:command_block, source=minecraft:chain_command_block, source=minecraft:repeating_command_block",
+                            "flag=projectile-impact-entity, target=minecraft:end_crystal, source=minecraft:arrow"
                         ]
                     }
                     creeper-block-explosion {
@@ -214,6 +237,7 @@ GriefDefender {
                             "gd_claim_default=user"
                         ]
                         default-value=true
+                        description="Controls whether falling blocks can break."
                         enabled=true
                         permissions=[
                             "flag=block-break, source=minecraft:fall"
@@ -296,6 +320,7 @@ GriefDefender {
                             "gd_claim_default=user"
                         ]
                         default-value=true
+                        description="Controls whether pistons can spawn items."
                         enabled=true
                         permissions=[
                             "flag=item-spawn, source=minecraft:piston",
@@ -454,6 +479,7 @@ GriefDefender {
                             "gd_claim_default=user"
                         ]
                         default-value=false
+                        description="Controls whether players can place hanging items such as itemframes."
                         enabled=true
                         permissions=[
                             "flag=interact-item-secondary, target=#hanging, source=minecraft:player"
@@ -504,23 +530,12 @@ GriefDefender {
                             "flag=projectile-impact-entity, target=minecraft:villager, source=minecraft:player"
                         ]
                     }
-                    pvp {
-                        contexts=[
-                            "gd_claim_default=user"
-                        ]
-                        default-value=true
-                        description="Controls whether PvP combat is allowed."
-                        enabled=true
-                        permissions=[
-                            "flag=entity-damage, target=minecraft:player, source=minecraft:player",
-                            "flag=projectile-impact-entity, target=minecraft:player, source=minecraft:player"
-                        ]
-                    }
                     silverfish-block-infest {
                         contexts=[
                             "gd_claim_default=user"
                         ]
                         default-value=false
+                        description="Controls whether silverfish can infest blocks such as cobblestone."
                         enabled=true
                         permissions=[
                             "flag=block-modify, source=minecraft:silverfish"
@@ -613,7 +628,7 @@ GriefDefender {
                             "gd_claim_default=global"
                         ]
                         default-value=true
-                        description="If false, players won't be able to spawn pokemon in Pixelmon grass"
+                        description="Controls whether players are forced into battle in Pixelmon grass"
                         enabled=true
                         permissions=[
                             "flag=collide-block, target=pixelmon:pixelmon_grass, source=minecraft:player"
@@ -624,18 +639,18 @@ GriefDefender {
                             "gd_claim_default=global"
                         ]
                         default-value=true
-                        description="Prevents the player from interacting with NPC's that Chat"
+                        description="Controls whether players can interact with NPC's that Chat"
                         enabled=true
                         permissions=[
                             "flag=interact-entity-secondary, target=pixelmon:chattingnpc, source=minecraft:player"
                         ]
                     }
-                    interact-with-healing-stations {
+                    interact-with-healer {
                         contexts=[
                             "gd_claim_default=global"
                         ]
                         default-value=true
-                        description="Prevents the player from interacting with the healing stations"
+                        description="Controls whether players can use the Healer"
                         enabled=true
                         permissions=[
                             "flag=interact-block-secondary, target=pixelmon:healer, source=minecraft:player"
@@ -646,7 +661,7 @@ GriefDefender {
                             "gd_claim_default=global"
                         ]
                         default-value=true
-                        description="Prevents the player from interacting with the Move Relearners"
+                        description="Controls whether players can interact with Move Relearners"
                         enabled=true
                         permissions=[
                             "flag=interact-entity-secondary, target=pixelmon:relearner, source=minecraft:player"
@@ -657,7 +672,7 @@ GriefDefender {
                             "gd_claim_default=global"
                         ]
                         default-value=true
-                        description="Prevents the player from interacting with the Move Tutors"
+                        description="Controls whether players can interact with Move Tutors"
                         enabled=true
                         permissions=[
                             "flag=interact-entity-secondary, target=pixelmon:tutor, source=minecraft:player"
@@ -668,7 +683,7 @@ GriefDefender {
                             "gd_claim_default=global"
                         ]
                         default-value=true
-                        description="Prevents the player from interacting with Nurses"
+                        description="Controls whether players can interact with Nurses"
                         enabled=true
                         permissions=[
                             "flag=interact-entity-secondary, target=pixelmon:nursejoy, source=minecraft:player"
@@ -679,7 +694,7 @@ GriefDefender {
                             "gd_claim_default=global"
                         ]
                         default-value=true
-                        description="Prevents the player from interacting with the Old Fisherman"
+                        description="Controls whether players can interact with Old Fisherman"
                         enabled=true
                         permissions=[
                             "flag=interact-entity-secondary, target=pixelmon:oldfisherman, source=minecraft:player"
@@ -690,7 +705,7 @@ GriefDefender {
                             "gd_claim_default=global"
                         ]
                         default-value=true
-                        description="Prevents the player from interacting with NPC Shopkeepers"
+                        description="Controls whether players can interact with Shopkeepers"
                         enabled=true
                         permissions=[
                             "flag=interact-entity-secondary, target=pixelmon:shopkeeper, source=minecraft:player"
@@ -701,7 +716,7 @@ GriefDefender {
                             "gd_claim_default=global"
                         ]
                         default-value=true
-                        description="Prevents the player from interacting with NPC Traders"
+                        description="Controls whether players can interact with Traders"
                         enabled=true
                         permissions=[
                             "flag=interact-entity-secondary, target=pixelmon:trader, source=minecraft:player"
@@ -715,7 +730,8 @@ GriefDefender {
                         description="Controls whether occupied pokeballs can be thrown or not"
                         enabled=true
                         permissions=[
-                            "flag=entity-spawn, target=pixelmon:occupiedpokeball"
+                            "flag=projectile-impact-block, source=pixelmon:occupied_pokeball",
+                            "flag=projectile-impact-entity, source=pixelmon:occupied_pokeball"
                         ]
                     }
                     throw-any-pokeball {
@@ -723,321 +739,11 @@ GriefDefender {
                             "gd_claim_default=global"
                         ]
                         default-value=true
-                        description="Prevents the player from throwing any kind of pokeball."
+                        description="Controls whether empty pokeballs can be thrown or not"
                         enabled=true
                         permissions=[
-                            "flag=interact-item-secondary, target=pixelmon:master_ball, source=minecraft:player",
-                            "flag=interact-item-secondary, target=pixelmon:poke_ball, source=minecraft:player",
-                            "flag=interact-item-secondary, target=pixelmon:great_ball, source=minecraft:player",
-                            "flag=interact-item-secondary, target=pixelmon:ultra_ball, source=minecraft:player",
-                            "flag=interact-item-secondary, target=pixelmon:level_ball, source=minecraft:player",
-                            "flag=interact-item-secondary, target=pixelmon:moon_ball, source=minecraft:player",
-                            "flag=interact-item-secondary, target=pixelmon:friend_ball, source=minecraft:player",
-                            "flag=interact-item-secondary, target=pixelmon:love_ball, source=minecraft:player",
-                            "flag=interact-item-secondary, target=pixelmon:safari_ball, source=minecraft:player",
-                            "flag=interact-item-secondary, target=pixelmon:heavy_ball, source=minecraft:player",
-                            "flag=interact-item-secondary, target=pixelmon:fast_ball, source=minecraft:player",
-                            "flag=interact-item-secondary, target=pixelmon:repeat_ball, source=minecraft:player",
-                            "flag=interact-item-secondary, target=pixelmon:timer_ball, source=minecraft:player",
-                            "flag=interact-item-secondary, target=pixelmon:nest_ball, source=minecraft:player",
-                            "flag=interact-item-secondary, target=pixelmon:net_ball, source=minecraft:player",
-                            "flag=interact-item-secondary, target=pixelmon:dive_ball, source=minecraft:player",
-                            "flag=interact-item-secondary, target=pixelmon:luxury_ball, source=minecraft:player",
-                            "flag=interact-item-secondary, target=pixelmon:heal_ball, source=minecraft:player",
-                            "flag=interact-item-secondary, target=pixelmon:dusk_ball, source=minecraft:player",
-                            "flag=interact-item-secondary, target=pixelmon:park_ball, source=minecraft:player",
-                            "flag=interact-item-secondary, target=pixelmon:quick_ball, source=minecraft:player",
-                            "flag=interact-item-secondary, target=pixelmon:lure_ball, source=minecraft:player",
-                            "flag=interact-item-secondary, target=pixelmon:sport_ball, source=minecraft:player",
-                            "flag=interact-item-secondary, target=pixelmon:premier_ball, source=minecraft:player",
-                            "flag=interact-item-secondary, target=pixelmon:cherish_ball, source=minecraft:player",
-                            "flag=interact-item-secondary, target=pixelmon:gs_ball, source=minecraft:player"
-                        ]
-                    }
-                    throw-cherish-pokeballs {
-                        contexts=[
-                            "gd_claim_default=global"
-                        ]
-                        default-value=true
-                        description="Prevents the player from throwing cherish pokeballs."
-                        enabled=true
-                        permissions=[
-                            "flag=interact-item-secondary, target=pixelmon:cherish_ball, source=minecraft:player"
-                        ]
-                    }
-                    throw-dive-pokeballs {
-                        contexts=[
-                            "gd_claim_default=global"
-                        ]
-                        default-value=true
-                        description="Prevents the player from throwing dive pokeballs."
-                        enabled=true
-                        permissions=[
-                            "flag=interact-item-secondary, target=pixelmon:dive_ball, source=minecraft:player"
-                        ]
-                    }
-                    throw-dusk-pokeballs {
-                        contexts=[
-                            "gd_claim_default=global"
-                        ]
-                        default-value=true
-                        description="Prevents the player from throwing dusk pokeballs."
-                        enabled=true
-                        permissions=[
-                            "flag=interact-item-secondary, target=pixelmon:dusk_ball, source=minecraft:player"
-                        ]
-                    }
-                    throw-fast-pokeballs {
-                        contexts=[
-                            "gd_claim_default=global"
-                        ]
-                        default-value=true
-                        description="Prevents the player from throwing fast pokeballs."
-                        enabled=true
-                        permissions=[
-                            "flag=interact-item-secondary, target=pixelmon:fast_ball, source=minecraft:player"
-                        ]
-                    }
-                    throw-friend-pokeballs {
-                        contexts=[
-                            "gd_claim_default=global"
-                        ]
-                        default-value=true
-                        description="Prevents the player from throwing friend pokeballs."
-                        enabled=true
-                        permissions=[
-                            "flag=interact-item-secondary, target=pixelmon:friend_ball, source=minecraft:player"
-                        ]
-                    }
-                    throw-great-pokeballs {
-                        contexts=[
-                            "gd_claim_default=global"
-                        ]
-                        default-value=true
-                        description="Prevents the player from throwing great pokeballs."
-                        enabled=true
-                        permissions=[
-                            "flag=interact-item-secondary, target=pixelmon:great_ball, source=minecraft:player"
-                        ]
-                    }
-                    throw-gs-pokeballs {
-                        contexts=[
-                            "gd_claim_default=global"
-                        ]
-                        default-value=true
-                        description="Prevents the player from throwing gs pokeballs."
-                        enabled=true
-                        permissions=[
-                            "flag=interact-item-secondary, target=pixelmon:gs_ball, source=minecraft:player"
-                        ]
-                    }
-                    throw-heal-pokeballs {
-                        contexts=[
-                            "gd_claim_default=global"
-                        ]
-                        default-value=true
-                        description="Prevents the player from throwing heal pokeballs."
-                        enabled=true
-                        permissions=[
-                            "flag=interact-item-secondary, target=pixelmon:heal_ball, source=minecraft:player"
-                        ]
-                    }
-                    throw-heavy-pokeballs {
-                        contexts=[
-                            "gd_claim_default=global"
-                        ]
-                        default-value=true
-                        description="Prevents the player from throwing heavy pokeballs."
-                        enabled=true
-                        permissions=[
-                            "flag=interact-item-secondary, target=pixelmon:heavy_ball, source=minecraft:player"
-                        ]
-                    }
-                    throw-level-pokeballs {
-                        contexts=[
-                            "gd_claim_default=global"
-                        ]
-                        default-value=true
-                        description="Prevents the player from throwing level pokeballs."
-                        enabled=true
-                        permissions=[
-                            "flag=interact-item-secondary, target=pixelmon:level_ball, source=minecraft:player"
-                        ]
-                    }
-                    throw-love-pokeballs {
-                        contexts=[
-                            "gd_claim_default=global"
-                        ]
-                        default-value=true
-                        description="Prevents the player from throwing love pokeballs."
-                        enabled=true
-                        permissions=[
-                            "flag=interact-item-secondary, target=pixelmon:love_ball, source=minecraft:player"
-                        ]
-                    }
-                    throw-lure-pokeballs {
-                        contexts=[
-                            "gd_claim_default=global"
-                        ]
-                        default-value=true
-                        description="Prevents the player from throwing lure pokeballs."
-                        enabled=true
-                        permissions=[
-                            "flag=interact-item-secondary, target=pixelmon:lure_ball, source=minecraft:player"
-                        ]
-                    }
-                    throw-luxury-pokeballs {
-                        contexts=[
-                            "gd_claim_default=global"
-                        ]
-                        default-value=true
-                        description="Prevents the player from throwing luxury pokeballs."
-                        enabled=true
-                        permissions=[
-                            "flag=interact-item-secondary, target=pixelmon:luxury_ball, source=minecraft:player"
-                        ]
-                    }
-                    throw-master-pokeballs {
-                        contexts=[
-                            "gd_claim_default=global"
-                        ]
-                        default-value=true
-                        description="Prevents the player from throwing master pokeballs."
-                        enabled=true
-                        permissions=[
-                            "flag=interact-item-secondary, target=pixelmon:master_ball, source=minecraft:player"
-                        ]
-                    }
-                    throw-moon-pokeballs {
-                        contexts=[
-                            "gd_claim_default=global"
-                        ]
-                        default-value=true
-                        description="Prevents the player from throwing moon pokeballs."
-                        enabled=true
-                        permissions=[
-                            "flag=interact-item-secondary, target=pixelmon:moon_ball, source=minecraft:player"
-                        ]
-                    }
-                    throw-nest-pokeballs {
-                        contexts=[
-                            "gd_claim_default=global"
-                        ]
-                        default-value=true
-                        description="Prevents the player from throwing nest pokeballs."
-                        enabled=true
-                        permissions=[
-                            "flag=interact-item-secondary, target=pixelmon:nest_ball, source=minecraft:player"
-                        ]
-                    }
-                    throw-net-pokeballs {
-                        contexts=[
-                            "gd_claim_default=global"
-                        ]
-                        default-value=true
-                        description="Prevents the player from throwing net pokeballs."
-                        enabled=true
-                        permissions=[
-                            "flag=interact-item-secondary, target=pixelmon:net_ball, source=minecraft:player"
-                        ]
-                    }
-                    throw-normal-pokeballs {
-                        contexts=[
-                            "gd_claim_default=global"
-                        ]
-                        default-value=true
-                        description="Prevents the player from throwing normal pokeballs."
-                        enabled=true
-                        permissions=[
-                            "flag=interact-item-secondary, target=pixelmon:poke_ball, source=minecraft:player"
-                        ]
-                    }
-                    throw-park-pokeballs {
-                        contexts=[
-                            "gd_claim_default=global"
-                        ]
-                        default-value=true
-                        description="Prevents the player from throwing park pokeballs."
-                        enabled=true
-                        permissions=[
-                            "flag=interact-item-secondary, target=pixelmon:park_ball, source=minecraft:player"
-                        ]
-                    }
-                    throw-premier-pokeballs {
-                        contexts=[
-                            "gd_claim_default=global"
-                        ]
-                        default-value=true
-                        description="Prevents the player from throwing premier pokeballs."
-                        enabled=true
-                        permissions=[
-                            "flag=interact-item-secondary, target=pixelmon:premier_ball, source=minecraft:player"
-                        ]
-                    }
-                    throw-quick-pokeballs {
-                        contexts=[
-                            "gd_claim_default=global"
-                        ]
-                        default-value=true
-                        description="Prevents the player from throwing quick pokeballs."
-                        enabled=true
-                        permissions=[
-                            "flag=interact-item-secondary, target=pixelmon:quick_ball, source=minecraft:player"
-                        ]
-                    }
-                    throw-repeat-pokeballs {
-                        contexts=[
-                            "gd_claim_default=global"
-                        ]
-                        default-value=true
-                        description="Prevents the player from throwing repeat pokeballs."
-                        enabled=true
-                        permissions=[
-                            "flag=interact-item-secondary, target=pixelmon:repeat_ball, source=minecraft:player"
-                        ]
-                    }
-                    throw-safari-pokeballs {
-                        contexts=[
-                            "gd_claim_default=global"
-                        ]
-                        default-value=true
-                        description="Prevents the player from throwing safari pokeballs."
-                        enabled=true
-                        permissions=[
-                            "flag=interact-item-secondary, target=pixelmon:safari_ball, source=minecraft:player"
-                        ]
-                    }
-                    throw-sport-pokeballs {
-                        contexts=[
-                            "gd_claim_default=global"
-                        ]
-                        default-value=true
-                        description="Prevents the player from throwing sport pokeballs."
-                        enabled=true
-                        permissions=[
-                            "flag=interact-item-secondary, target=pixelmon:sport_ball, source=minecraft:player"
-                        ]
-                    }
-                    throw-timer-pokeballs {
-                        contexts=[
-                            "gd_claim_default=global"
-                        ]
-                        default-value=true
-                        description="Prevents the player from throwing timer pokeballs."
-                        enabled=true
-                        permissions=[
-                            "flag=interact-item-secondary, target=pixelmon:timer_ball, source=minecraft:player"
-                        ]
-                    }
-                    throw-ultra-pokeballs {
-                        contexts=[
-                            "gd_claim_default=global"
-                        ]
-                        default-value=true
-                        description="Prevents the player from throwing ultra pokeballs."
-                        enabled=true
-                        permissions=[
-                            "flag=interact-item-secondary, target=pixelmon:ultra_ball, source=minecraft:player"
+                            "flag=projectile-impact-block, source=pixelmon:empty_pokeball",
+                            "flag=projectile-impact-entity, source=pixelmon:empty_pokeball"
                         ]
                     }
                     use-cushion-chairs {
@@ -1067,21 +773,10 @@ GriefDefender {
                             "gd_claim_default=global"
                         ]
                         default-value=true
-                        description="Use the Fossil Cleaners"
+                        description="Controls whether players can use Fossil Cleaners"
                         enabled=true
                         permissions=[
                             "flag=interact-block-secondary, target=pixelmon:fossil_cleaner, source=minecraft:player"
-                        ]
-                    }
-                    use-fossil-display {
-                        contexts=[
-                            "gd_claim_default=global"
-                        ]
-                        default-value=true
-                        description="Use the Fossil Displays"
-                        enabled=true
-                        permissions=[
-                            "flag=interact-block-secondary, target=pixelmon:fossil_display, source=minecraft:player"
                         ]
                     }
                     use-fossil-machines {
@@ -1089,7 +784,7 @@ GriefDefender {
                             "gd_claim_default=global"
                         ]
                         default-value=true
-                        description="Use the Fossile Machines"
+                        description="Controls whether players can use Fossile Machines"
                         enabled=true
                         permissions=[
                             "flag=interact-block-secondary, target=pixelmon:fossil_machine, source=minecraft:player"
@@ -1100,7 +795,7 @@ GriefDefender {
                             "gd_claim_default=global"
                         ]
                         default-value=true
-                        description="Use the Pokemon PC's"
+                        description="Controls whether players can use Pokemon PC's"
                         enabled=true
                         permissions=[
                             "flag=interact-block-secondary, target=pixelmon:pc, source=minecraft:player"
@@ -1111,7 +806,7 @@ GriefDefender {
                             "gd_claim_default=global"
                         ]
                         default-value=true
-                        description="Use the Trading Machines"
+                        description="Controls whether players can use Trading Machines"
                         enabled=true
                         permissions=[
                             "flag=interact-block-secondary, target=pixelmon:trade_machine, source=minecraft:player"
@@ -1122,7 +817,7 @@ GriefDefender {
                             "gd_claim_default=global"
                         ]
                         default-value=true
-                        description="Use Vending Machines"
+                        description="Controls whether players can use Vending Machines"
                         enabled=true
                         permissions=[
                             "flag=interact-block-secondary, target=pixelmon:pink_vending_machine, source=minecraft:player",
@@ -1155,6 +850,7 @@ GriefDefender {
                 definitions {
                     block-trampling {
                         contexts=[
+                            "gd_claim_override=claim",
                             "gd_claim_default=user"
                         ]
                         default-value=false
@@ -1178,6 +874,7 @@ GriefDefender {
                     }
                     crop-growth {
                         contexts=[
+                            "gd_claim_override=claim",
                             "gd_claim_default=user"
                         ]
                         default-value=true
@@ -1226,6 +923,7 @@ GriefDefender {
                     }
                     grass-growth {
                         contexts=[
+                            "gd_claim_override=claim",
                             "gd_claim_default=user"
                         ]
                         default-value=true
@@ -1237,6 +935,7 @@ GriefDefender {
                     }
                     ice-form {
                         contexts=[
+                            "gd_claim_override=claim",
                             "gd_claim_default=user"
                         ]
                         default-value=true
@@ -1248,6 +947,7 @@ GriefDefender {
                     }
                     ice-melt {
                         contexts=[
+                            "gd_claim_override=claim",
                             "gd_claim_default=user"
                         ]
                         default-value=true
@@ -1259,6 +959,7 @@ GriefDefender {
                     }
                     lava-flow {
                         contexts=[
+                            "gd_claim_override=claim",
                             "gd_claim_default=user"
                         ]
                         default-value=false
@@ -1270,6 +971,7 @@ GriefDefender {
                     }
                     leaf-decay {
                         contexts=[
+                            "gd_claim_override=claim",
                             "gd_claim_default=user"
                         ]
                         default-value=true
@@ -1292,6 +994,7 @@ GriefDefender {
                     }
                     mushroom-growth {
                         contexts=[
+                            "gd_claim_override=claim",
                             "gd_claim_default=user"
                         ]
                         default-value=true
@@ -1303,6 +1006,7 @@ GriefDefender {
                     }
                     mycelium-spread {
                         contexts=[
+                            "gd_claim_override=claim",
                             "gd_claim_default=user"
                         ]
                         default-value=true
@@ -1310,6 +1014,19 @@ GriefDefender {
                         enabled=true
                         permissions=[
                             "flag=block-spread, target=minecraft:mycelium"
+                        ]
+                    }
+                    pvp {
+                        contexts=[
+                            "gd_claim_override=claim",
+                            "gd_claim_default=user"
+                        ]
+                        default-value=true
+                        description="Controls whether PvP combat is allowed."
+                        enabled=true
+                        permissions=[
+                            "flag=entity-damage, target=minecraft:player, source=minecraft:player",
+                            "flag=projectile-impact-entity, target=minecraft:player, source=minecraft:player"
                         ]
                     }
                     ride {
@@ -1322,6 +1039,18 @@ GriefDefender {
                         permissions=[
                             "flag=entity-riding, target=#vehicle, source=minecraft:player",
                             "flag=interact-entity-secondary, target=#vehicle, source=minecraft:player"
+                        ]
+                    }
+                    sign-use {
+                        contexts=[
+                            "gd_claim_override=claim",
+                            "gd_claim_default=user"
+                        ]
+                        default-value=true
+                        enabled=true
+                        permissions=[
+                            "flag=interact-block-primary, target=#signs, source=minecraft:player",
+                            "flag=interact-block-secondary, target=#signs, source=minecraft:player"
                         ]
                     }
                     sleep {
@@ -1373,6 +1102,7 @@ GriefDefender {
                     }
                     soil-dry {
                         contexts=[
+                            "gd_claim_override=claim",
                             "gd_claim_default=user"
                         ]
                         default-value=true
@@ -1409,6 +1139,7 @@ GriefDefender {
                     }
                     vine-growth {
                         contexts=[
+                            "gd_claim_override=claim",
                             "gd_claim_default=user"
                         ]
                         default-value=true
