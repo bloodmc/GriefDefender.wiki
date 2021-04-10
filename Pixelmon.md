@@ -645,6 +645,30 @@ GriefDefender {
                             "flag=interact-entity-secondary, target=pixelmon:chattingnpc, source=minecraft:player"
                         ]
                     }
+                    interact-with-endtable {
+                        contexts=[
+                            "gd_claim_default=global"
+                        ]
+                        default-value=false
+                        description="Controls whether players can use the End Table"
+                        enabled=true
+                        permissions=[
+                            "flag=interact-block-secondary, source=minecraft:player, target=pixelmon:end_table",
+                            "flag=interact-inventory, source=minecraft:player, target=pixelmon:end_table"
+                        ]
+                    }
+                    interact-with-fridge {
+                        contexts=[
+                            "gd_claim_default=global"
+                        ]
+                        default-value=false
+                        description="Controls whether players can use the Fridge"
+                        enabled=true
+                        permissions=[
+                            "flag=interact-block-secondary, target=pixelmon:fridge, source=minecraft:player",
+                            "flag=interact-inventory, target=pixelmon:fridge, source=minecraft:player"
+                        ]
+                    }
                     interact-with-healer {
                         contexts=[
                             "gd_claim_default=global"
