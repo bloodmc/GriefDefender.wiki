@@ -755,7 +755,7 @@ GriefDefender {
                         enabled=true
                         permissions=[
                             "flag=projectile-impact-block, source=pixelmon:occupied_pokeball",
-                            "flag=projectile-impact-entity, source=pixelmon:occupied_pokeball"
+                            "flag=projectile-impact-entity, source=pixelmon:occupied_pokeball, target=pixelmon:any"
                         ]
                     }
                     throw-any-pokeball {
@@ -767,7 +767,7 @@ GriefDefender {
                         enabled=true
                         permissions=[
                             "flag=projectile-impact-block, source=pixelmon:empty_pokeball",
-                            "flag=projectile-impact-entity, source=pixelmon:empty_pokeball"
+                            "flag=projectile-impact-entity, source=pixelmon:empty_pokeball, target=pixelmon:any"
                         ]
                     }
                     use-cushion-chairs {
@@ -912,7 +912,7 @@ GriefDefender {
                         contexts=[
                             "gd_claim_default=user"
                         ]
-                        default-value=false
+                        default-value=true
                         description="Controls whether animals can be damaged."
                         enabled=true
                         permissions=[
