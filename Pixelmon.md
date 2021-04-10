@@ -223,6 +223,7 @@ GriefDefender {
                     }
                     fall-player-damage {
                         contexts=[
+                            "gd_claim_override=claim",
                             "gd_claim_default=user"
                         ]
                         default-value=true
