@@ -751,7 +751,7 @@ GriefDefender {
                             "gd_claim_default=global"
                         ]
                         default-value=true
-                        description="Use the cushiest of chairs (pixelmon:*_cushion_chair"
+                        description="Controls whether players can use cushion chairs"
                         enabled=true
                         permissions=[
                             "flag=interact-block-secondary, target=pixelmon:red_cushion_chair, source=minecraft:player",
