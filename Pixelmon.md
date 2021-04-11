@@ -136,8 +136,7 @@ GriefDefender {
                         default-value=true
                         enabled=true
                         permissions=[
-                            "flag=block-place, source=minecraft:command_block, source=minecraft:chain_command_block, source=minecraft:repeating_command_block",
-                            "flag=projectile-impact-entity, target=minecraft:end_crystal, source=minecraft:arrow"
+                            "flag=block-place, source=minecraft:command_block, source=minecraft:chain_command_block, source=minecraft:repeating_command_block"
                         ]
                     }
                     creeper-block-explosion {
@@ -756,7 +755,19 @@ GriefDefender {
                         enabled=true
                         permissions=[
                             "flag=projectile-impact-block, source=pixelmon:occupied_pokeball",
-                            "flag=projectile-impact-entity, source=pixelmon:occupied_pokeball, target=pixelmon:any"
+                            "flag=projectile-impact-entity, source=pixelmon:occupied_pokeball, target=pixelmon:any",
+                            "flag=entity-spawn, source=pixelmon:occupied_pokeball, target=#pixelmon:animal"
+                        ]
+                    }
+                    poke-spawn {
+                        contexts=[
+                            "gd_claim_default=global"
+                        ]
+                        default-value=true
+                        description="Controls whether Pokemon can spawn(NPC Pokemon will be invisible during battles if false)"
+                        enabled=true
+                        permissions=[
+                            "flag=entity-spawn, target=#pixelmon:animal"
                         ]
                     }
                     throw-any-pokeball {
@@ -768,7 +779,7 @@ GriefDefender {
                         enabled=true
                         permissions=[
                             "flag=projectile-impact-block, source=pixelmon:empty_pokeball",
-                            "flag=projectile-impact-entity, source=pixelmon:empty_pokeball, target=pixelmon:any"
+                            "flag=projectile-impact-entity, source=pixelmon:empty_pokeball"
                         ]
                     }
                     use-cushion-chairs {
