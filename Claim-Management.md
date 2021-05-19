@@ -39,7 +39,7 @@ Claim mode has the following functionality
 Once you have the proper claiming tool equipped or are in `/claimmode` , it is time to decide what claim type you want to create.
 
 
-There are four types of claims
+There are four types of claims a user can create
 
 1. Admin - Use `/adminclaims` or `/gd mode admin` to switch.
 2. Basic - Use `/basicclaims` or `/gd mode basic` to switch.
