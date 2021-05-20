@@ -297,3 +297,8 @@ ex. To deny the essentials command `/sethome` for player `Mike`
 
 Note: Use `/gddebug record claim` to get the proper info for command.  
 See https://github.com/bloodmc/GriefDefender/wiki/Debugging for more info.
+
+
+**10. How do I allow my admins to bypass protection ?**  
+
+Grant them access to use the `/ignoreclaims` command in order to toggle GriefDefender god-mode. 
