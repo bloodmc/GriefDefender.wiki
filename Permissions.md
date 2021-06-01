@@ -54,7 +54,9 @@ See https://luckperms.net/wiki/Default-Groups
 | griefdefender.user.claim.command.subdivide-mode | Allows to use subdivide shovel mode |
 | griefdefender.user.claim.command.town-mode | Allows to use town shovel mode |
 | griefdefender.user.claim.command.transfer  | Allows to transfer own claims |
+| griefdefender.user.claim.command.trapped | Teleports the player to a safe location if stuck and unable to build |
 | griefdefender.user.claim.command.unban-item | Allows to unban items in claims |
+| griefdefender.user.claim.command.unlock-drops | Allows other players to pickup any items dropped from death |
 | griefdefender.user.claim.command.worldedit-claim | Allows to use a worldedit selection to create a claim. |
 | griefdefender.user.claim.create.base  | Allows to create a basic claim |
 | griefdefender.user.claim.create.basic | Allows to create/resize basic claims |
