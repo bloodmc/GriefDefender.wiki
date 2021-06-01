@@ -32,6 +32,7 @@ Arguments Key: \<required\> [optional]
 * [/gd mode town](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-mode-town)
 * [/gd player info \<player\> \<world\>|\<player\>|[\<world\>]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-player-info)
 * [/gd player trapped](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-player-trapped)
+* [/gd player unlockdrops](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-player-unlockdrops)
 * [/gd sell blocks [numberOfBlocks]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-sell-blocks)
 * [/gd sell claim \<price\>](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-sell-claim-price)
 
@@ -247,8 +248,13 @@ ___
 #### `/gd player trapped`  
 **Aliases**: `trapped`  
 
-Transports a stuck player to a safe location.  
-Note: This can only be used if the player is unable to build at location.
+Teleports the player to a safe location if stuck and unable to build.
+
+___
+#### `/gd player unlockdrops`  
+**Aliases**: `unlockdrops`  
+
+Allows other players to pickup any items dropped from death.  
 
 ___
 #### `/gd sell blocks`
