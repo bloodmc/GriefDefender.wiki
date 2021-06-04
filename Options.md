@@ -41,7 +41,7 @@ Reset all users accrued claimblocks
 Reset all users bonus claimblocks  
 `/lp bulkupdate users delete "permission ~~ meta.griefdefender\\.bonus-blocks.%"`  
 
-See https://luckperms.net/wiki/Prefixes,-Suffixes-&-Meta for more information on how to use it directly in LuckPerms
+See https://luckperms.net/wiki/Prefixes,-Suffixes-&-Meta and https://luckperms.net/wiki/Meta-Commands for more information on how to use it directly in LuckPerms
 
 ## Global Options
 
