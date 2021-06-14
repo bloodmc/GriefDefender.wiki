@@ -9,12 +9,21 @@ Context                                          |     Value     | Description |
 ```gd_claim```            |   ```<claim_uuid>```  | Applies flag to claim with specified uuid.
 ```gd_claim_default```    |   ```admin```<br>```basic```<br>```subdivision```<br>```town```<br>```global```<br>```user```  | Applies flag as a default to all claims of type specified. <br />Note: Use `global` as value to apply to all types.<br/>Note: Use `user` as value to apply to all types EXCEPT wilderness.
 ```gd_claim_override```   |   ```admin```<br>```basic```<br>```claim```<br>```subdivision```<br>```town```<br>```global```<br>```user```  | Applies flag as an override to all claims of type specified. <br />Note: Use `global` as value to apply to all types.<br/>Note: Use `user` as value to apply to all types EXCEPT wilderness.
-```boots```   |   `<boots>`   | Applies flag to specific worn boots. <br />Example: `minecraft:diamond_boots`
-```chestplate```   |   `<chestplate>`   | Applies flag to a specific worn chestplate. <br />Example: `minecraft:diamond_chestplate`
-```helmet```   |   `<helmet>`   | Applies flag to a specific worn helmet. <br />Example: `minecraft:diamond_helmet`
 ```source```   |   `<source_id>`  | Applies flag to a specific source. <br />Example: `minecraft:creeper`
+```target```   |   `<target_id>`  | Applies flag to a specific target. <br />Example: `minecraft:player` <br />Note: Target is **ALWAYS** required after the flag in /cf command usage, but more than one target can be specified with use of context.
 ```state```   |   `<state>`  | Applies flag to a specific block state. <br />Example: `powered:true` <br /> See https://minecraft.gamepedia.com/Block_states for a list of all vanilla block states.
 ```used_item``` |   `<item_id>`  | Applies flag to a specific used item. <br />Example: `minecraft:diamond_sword`
+```boots```   |   `<item_id>`   | Applies flag to specific worn boots. <br />Example: `minecraft:diamond_boots`
+```chestplate```   |   `<item_id>`   | Applies flag to a specific worn chestplate. <br />Example: `minecraft:diamond_chestplate`
+```helmet```   |   `<item_id>`   | Applies flag to a specific worn helmet. <br />Example: `minecraft:diamond_helmet
+```leggings```   |   `<item_id>`   | Applies flag to specific worn leggings. <br />Example: `minecraft:diamond_leggings`
+```enchant```   |   `<enchant_id>`   | Applies flag to specific enchantment on item. <br />Example: `minecraft:flame`
+```enchant_data```   |   `<data_id>`   | Applies flag to specific enchantment data on item. <br />Example: `lvl:3`
+```mainhand_enchant```   |   `<enchant_id>`   | Applies flag to specific enchantment on item in main hand. <br />Example: `minecraft:efficiency`
+```offhand_enchant```   |   `<enchant_id>`   | Applies flag to specific enchantment on item in off-hand. <br />Example: `minecraft:unbreaking`
+```mainhand_enchant_data```   |   `<data_id>`   | Applies flag to specific enchantment data on item in main hand. <br />Example: `lvl:1`
+```offhand_enchant_data```   |   `<data_id>`   | Applies flag to specific enchantment data on item in off-hand. <br />Example: `lvl:2`
+```potion_effect```   |   `<potion_effect_id>`   | Applies flag to specific potion effect. <br />Example: `minecraft:speed`
 ```server```   |   `<server_name>`  | Applies flag to a specific server.<br />Note: This uses the server name specified in permissions plugin. If no server context is specified or server name is not set, it defaults to `global`.
 ```world```   |   `<world_name>`  | Applies flag to a specific world.
 
