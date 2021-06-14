@@ -9,6 +9,9 @@ Context                                          |     Value     | Description |
 ```gd_claim```            |   ```<claim_uuid>```  | Applies flag to claim with specified uuid.
 ```gd_claim_default```    |   ```admin```<br>```basic```<br>```subdivision```<br>```town```<br>```global```<br>```user```  | Applies flag as a default to all claims of type specified. <br />Note: Use `global` as value to apply to all types.<br/>Note: Use `user` as value to apply to all types EXCEPT wilderness.
 ```gd_claim_override```   |   ```admin```<br>```basic```<br>```claim```<br>```subdivision```<br>```town```<br>```global```<br>```user```  | Applies flag as an override to all claims of type specified. <br />Note: Use `global` as value to apply to all types.<br/>Note: Use `user` as value to apply to all types EXCEPT wilderness.
+```boots```   |   `<boots>`   | Applies flag to specific worn boots. <br />Example: `minecraft:diamond_boots`
+```chestplate```   |   `<chestplate>`   | Applies flag to a specific worn chestplate. <br />Example: `minecraft:diamond_chestplate`
+```helmet```   |   `<helmet>`   | Applies flag to a specific worn helmet. <br />Example: `minecraft:diamond_helmet`
 ```source```   |   `<source_id>`  | Applies flag to a specific source. <br />Example: `minecraft:creeper`
 ```state```   |   `<state>`  | Applies flag to a specific block state. <br />Example: `powered:true` <br /> See https://minecraft.gamepedia.com/Block_states for a list of all vanilla block states.
 ```used_item``` |   `<item_id>`  | Applies flag to a specific used item. <br />Example: `minecraft:diamond_sword`
