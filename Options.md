@@ -110,15 +110,6 @@ Option                                           | Default Value | Description |
 ```griefdefender.player-walk-speed``` | -1.0 | Used to set a player's walk speed in a claim.  Note: (-1 = undefined)
 ```griefdefender.spawn-limit``` | 0 | The limit of entity spawns a claim can have.
 
-## Contexts
-
-Context                                          |     Value     | Description | 
--------------------------------------------------|---------------|--------------|
-```gd_claim_default```    |   ```admin```<br>```basic```<br>```subdivision```<br>```town```<br>```global```<br>```user```<br>```wilderness```  | Applies context as a default to all claims of type specified. <br />Note: Use `global` as value to apply to all types.<br />Note: Use `user` as value to apply to all types EXCEPT wilderness.
-```gd_claim_override```   |   ```admin```<br>```basic```<br>```claim```<br>```subdivision```<br>```town```<br>```global```<br>```user```<br>```wilderness```  | Applies context as an override to all claims of type specified. <br />Note: Use `global` as value to apply to all types.<br />Note: Use `user` as value to apply to all types EXCEPT wilderness.
-
-
-
 ## Option Config  
 On server startup, GD will generate a file named `options.conf` which will have various settings to manage options.  
 
