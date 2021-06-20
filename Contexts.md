@@ -24,6 +24,8 @@ Context                                          |     Value     | Description |
 ```mainhand_enchant_data```   |   `<data_id>`   | Applies flag to specific enchantment data on item in main hand. <br />Example: `lvl:1`
 ```offhand_enchant_data```   |   `<data_id>`   | Applies flag to specific enchantment data on item in off-hand. <br />Example: `lvl:2`
 ```potion_effect```   |   `<potion_effect_id>`   | Applies flag to specific potion effect. <br />Example: `minecraft:speed`
+```run_as```   |   ```console```<br>```player```   | Run command as console or player. <br />Note: This context only applies to `griefdefender.player-command-enter` and `griefdefender.player-command-exit` options
+```run_for```   |   ```member```<br>```owner```<br>```public```   | Run command for only trusted members of claim, only for owner of claim, or only for everyone except the claim owner. More than one can be used at the same time for desired effected users. <br />Note: This context only applies to `griefdefender.player-command-enter` and `griefdefender.player-command-exit` options
 ```server```   |   `<server_name>`  | Applies flag to a specific server.<br />Note: This uses the server name specified in permissions plugin. If no server context is specified or server name is not set, it defaults to `global`.
 ```world```   |   `<world_name>`  | Applies flag to a specific world.
 
