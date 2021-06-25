@@ -302,3 +302,7 @@ See https://github.com/bloodmc/GriefDefender/wiki/Debugging for more info.
 **10. How do I allow my admins to bypass protection ?**  
 
 Grant them access to use the `/ignoreclaims` command in order to toggle GriefDefender god-mode. 
+
+**11. How do I allow essentials `/sethome` in only claims users are trusted in?**
+
+Run the command `/cf command-execute essentials:sethome false context[default=user]`
