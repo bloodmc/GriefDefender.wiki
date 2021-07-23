@@ -129,7 +129,7 @@ You can give other players access to your basic claim using the [trust commands]
 ```
 player-enter {
     contexts=[
-        "gd_claim_default=global"
+        "gd_claim_default=user"
     ]
     default-value=false
     description="Controls whether a player can enter this claim."
