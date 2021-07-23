@@ -44,7 +44,7 @@ Used to store a list of global banned blocks, entities, and items. Use the `/cla
 | flag-id-blacklist | A list of id's ignored by flags. | [ ] |
 | global-source | A global list of source id's that are ignored by events. <br />Note: This only affects events where the id specified is the source. | [ ] |
 | global-target | A global list of target id's that are ignored by events. <br />Note: This only affects events where the id specified is the target. | [ ] |
-| entity-damage-source-blacklist | A global list of entity damage sources that are ignored in events by default. | [ ] |
+| entity-damage-source-blacklist | A global list of entity damage sources that are ignored in events by default. | [contact,cramming,drowning,"falling_block",flyintowall,"fire_tick","hot_floor",poison,starvation,suffocation,suicide,void] |
 
 The blacklist controls events from interacting with items, blocks, or entities on either a per-flag or global basis.
 
@@ -64,13 +64,15 @@ An example of how to block items from being checked by GD is as shown
 | auto-nature-restore | Whether survival claims will be automatically restored to nature when auto-deleted. | FALSE |
 | auto-schematic-restore | Whether survival claims will be automatically restored to its claim creation schematic on abandon/expiration. <br />Note: Enabling this feature will cause ALL newly created claims to automatically create a special schematic that will be used to restore claim on abandon/expiration.<br />Note: Enabling this feature will disable ability to resize claims.<br />Note: It is HIGHLY recommended to disable building in the wilderness before using this feature to avoid players exploiting.<br />Note: It is also recommended to ONLY use this feature in newly created worlds where there is no existing player data.<br />Note: This does NOT affect deletions. If admins want to restore back to original schematic, they can select '__restore__' by using /claimschematic command.| FALSE |
 | border-block-radius | Set claim border of specified radius (in blocks), centered on claim. If set to 1, adds an additional 1 block protected radius around claim. <br />Note: It is not recommended to set this value too high as performance can degrade due to deeper claim searches. | 0 |
+| claim-block-task | Whether claim block task should run to accrue blocks for players. <br />Note: If in economy-mode, use setting 'use-claim-block-task' under economy category. <br />Note: To configure amount accrued, see 'blocks-accrued-per-hour' option at https://github.com/bloodmc/GriefDefender/wiki/Options-(Meta)#global-options | FALSE |
+| claim-block-task-move-threshold | The minimum threshold of movement (in blocks) required to receive accrued claim blocks. <br />Note: The claim block task runs every 5 minutes which is the time each player will get to move the required amount of blocks. | 0 |
+| claim-create-radius-limit | The radius limit for the /claimcreate command. | 256 |
 | claims-enabled | Whether claiming is enabled or not. (0 = Disabled, 1 = Enabled). | 1 |
-| claim-list-max | Controls the max displayed claims when using the '/claimlist' command. | 200 |
 | expiration-cleanup-interval | The interval in minutes for cleaning up expired claims. Set to 0 to disable. | 63 |
 | explosion-block-surface-blacklist | A list of source id's that cannot cause explosion damage to blocks above sea level. | [ ] |
 | explosion-entity-surface-blacklist | A list of id's that cannot cause explosion damage to entities above sea level. | [ ] |
 | explosion-surface-block-level | The 'Y' block level that is considered the surface for explosions. | 0 |
-| investigation-tool | The item used to investigate claims with a right-click. <br />Note: Set to empty quotes if you want to assign no item and use '/claim' mode exclusively. | "minecraft:stick" |
+| inspection-tool | The item used to inspect claims with a right-click. <br />Note: Set to empty quotes if you want to assign no item and use '/claim' mode exclusively. | "minecraft:stick" |
 | modification-tool | The item used to create/resize claims with a right click.<br />Note: Set to empty quotes if you want to assign no item and use '/claim' mode exclusively. | "minecraft:golden_shovel" |
 | piston-protection-in-claims | Whether piston protection should be enabled within claims. Note: This does not affect pistons crossing into another claim, that is always protected. This only determines whether or not GD should process pistons if it doesn't cross into another claim. | false |
 | player-trapped-cooldown | The cooldown time, in seconds, when using the '/trapped' command. | 300 |
@@ -105,12 +107,23 @@ An example of how to block items from being checked by GD is as shown
 | tax-system | Whether to enable the tax system for claims. Set to true to enable. | FALSE |
 | tax-transaction-log-limit | The amount of transactions to keep for history. | 60 |
 
+
+# GUI
+| Variable | Description | Default Value |
+| --------- | ----------- | ----------- |
+| chat-capture-idle-timeout | The idle timeout in seconds when a command GUI will stop capturing chat. | 15 |
+| command-input-idle-timeout | The idle timeout in seconds when a command GUI will stop waiting for player input. | 15 |
+
 # Message
 | Variable | Description | Default Value |
 | --------- | ----------- | ----------- |
+| deny-message-action-bar | Controls whether to send claim deny messages to action bar. <br />Note: Setting to false will send messages to chat. | TRUE |
+| enable-exit-chat-messages | Controls whether exit chat messages are displayed when both enter and exit messages are being sent to a player at the same time.For example, if both an enter and exit title message is configured in a claim then the exit title would be sent to chat if this setting is true. | FALSE |
+| enter-claim-player-messages | Controls whether to display playername and claim display name as enter message if not set. <br /> Set to '1' to send messages to chat. <br /> Set to '2' to send messages to actionbar. <br />  Set to '3' to send messages to title. <br /> Set to 0 to disable. | 2 |
+| enter-exit-chat-show-gd-prefix | Whether GD prefix should be shown in enter/exit chat messages. | TRUE |
+| greeting-farewell-action-bar | Controls whether to send greeting/farewell messages to action bar by default. <br />Note: Setting to true will send messages to actionbar. <br />Note: This will only be set if there is no actionbar already set in claim. If so, it will use chat instead. | FALSE |
 | locale | Set the locale to use for GP messages. Available languages: de_DE, en_US, es_ES, fr_FR, pl_PL, ru_RU, zh_HK. The data is stored under assets in jar. <br />Note: The language code must be lowercase and the country code must be uppercase. | "en_US" |
-| enter-exit-show-gd-prefix | Whether GD prefix should be shown in enter/exit claim messages. | true |
-| enter-exit-chat-type | The default chat type to use when sending enter/claim messages to a player. (0 = Chat, 1 = ActionBar, 2 = Title) | 0 |
+| locale-unicode-fix | Attempts to adjust unicode fonts to represent minecraft default fonts better. <br />Note: If you are using 'pl_PL' or 'ru_RU', this setting should be set to false. <br />Note: Any other languages that experience misalignment in chat menus should disable this setting. | TRUE |
 
 # Migrators
 ## Bukkit
@@ -139,11 +152,6 @@ An example of how to block items from being checked by GD is as shown
 | combat-logout | Whether players should be killed if they logout while in pvp combat. | false |
 | combat-timeout | How long combat is considered to continue after the most recent damage. | 15 |
 | enabled | Whether pvp protection is enabled for players. <br />Note: Turnings this off disables all PvP functionality in GriefDefender. | true |
-
-# Thread
-| Variable | Description | Default Value |
-| --------- | ----------- | ----------- |
-| executor-threads | The number of threads to use for GP's executor. | -1 |
 
 # Town
 | Variable | Description | Default Value |
