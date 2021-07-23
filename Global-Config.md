@@ -44,7 +44,7 @@ Used to store a list of global banned blocks, entities, and items. Use the `/cla
 | flag-id-blacklist | A list of id's ignored by flags. | [ ] |
 | global-source | A global list of source id's that are ignored by events. <br />Note: This only affects events where the id specified is the source. | [ ] |
 | global-target | A global list of target id's that are ignored by events. <br />Note: This only affects events where the id specified is the target. | [ ] |
-| entity-damage-source-blacklist | A global list of entity damage sources that are ignored in events by default. | [contact,cramming,drowning,"falling_block",flyintowall,"fire_tick","hot_floor",poison,starvation,suffocation,suicide,void] |
+| entity-damage-source-blacklist | A global list of entity damage sources that are ignored in events by default. | [contact,cramming,drowning,<br />"falling_block",flyintowall,"fire_tick",<br />"hot_floor",poison,starvation,suffocation,<br />suicide,void] |
 
 The blacklist controls events from interacting with items, blocks, or entities on either a per-flag or global basis.
 
