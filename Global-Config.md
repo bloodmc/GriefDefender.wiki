@@ -130,6 +130,10 @@ An example of how to block items from being checked by GD is as shown
 | Variable | Description | Default Value |
 | --------- | ----------- | ----------- |
 | classic | Set to true to enable the classic migrator. <br />Note: Migrates GP bukkit classic claim data and GPFlags data, if available, to current format.<br />Note: It is recommended to backup data before using. | FALSE | 
+| classic-database | Migrates GP bukkit classic database. | FALSE |
+| classic-playerdata-threshold | Controls the last active player day threshold in order to avoid migrating inactive GP playerdata. To disable, set value to 0. <br />Note: For example, with the default value of '180' the the migrator will only migrate playerdata for players that played within the past 180 days. <br />Note: This only handles a player's playerdata where accrued/bonus block information is stored. This setting has no effect on claim migration. <br />Note: This avoids storing inactive user data in LuckPerms which helps keep '/lp editor' view clean. | 180 |
+| griefdefender-file-to-database | Set to true to migrate from file format to database. <br />Note: The storage method must be set to hocon in order for this to work properly. <br />Note: After migration is complete, switch storage to database. <br />Note: This will NOT remove existing files in case you want to go back. | FALSE |
+| red-protect | Set to true to enable RedProtect data migrator. | FALSE |
 | worldguard | Set to true to enable WorldGuard data migrator. <br />Note: Only cuboid regions are supported. <br />Note: It is recommended to backup data before using. | FALSE |
 
 ## Sponge
@@ -140,11 +144,32 @@ An example of how to block items from being checked by GD is as shown
 | red-protect | Set to true to enable RedProtect data migrator. <br />Note: All RedProtect data will be converted into basic claim data. | FALSE |
 | worldguard | Set to true to enable WorldGuard data migrator. <br />Note: Only cuboid regions are supported. <br />Note: It is recommended to backup data before using. | FALSE |
 
+# Optimization
+| Variable | Description | Default Value |
+| --------- | ----------- | ----------- |
+| dispenser-item-spawns | Controls whether dispener item spawns are ignored. | TRUE |
+| entity-damage-living-passive | Controls whether entity damage events that contain both a source/target living passive entity, such as two animals fighting, are ignored. | TRUE |
+| entity-damage-monster | Controls whether entity damage events that contain both a source/target monster are ignored. | TRUE |
+| entity-item-pickup-non-players | Controls whether entity item pickups made by non-players are ignored. | TRUE |
+| fall-non-player | Controls whether non-player falls are ignored. | TRUE |
+| monster-player-damage | Controls whether monster attacks against a player are ignored. <br />Note: This does not include explosion damage. <br />Note: If you need to prevent damage from monsters in claims then this should remain false. | FALSE |
+| player-monster-damage | Controls whether player attacks against a monster are ignored. <br />Note: This does not include explosion damage. | TRUE |
+
+# Permission
+| Variable | Description | Default Value |
+| --------- | ----------- | ----------- |
+| griefdefender-claim-group-priority | The claimgroup permission group priority. | -60 |
+| griefdefender-claim-priority | The claim permission group priority. | -60 |
+| griefdefender-default-priority | The default permission group priority. | -80 |
+| griefdefender-option-priority | The option permission group priority. | 0 |
+| griefdefender-override-priority | The override permission group priority. | -40 |
 
 # Player Data
 | Variable | Description | Default Value |
 | --------- | ----------- | ----------- |
 | claim-block-system | Determines which claim block system to use for claims. <br />Note: If set to VOLUME, claim blocks will use the chunk count system to balance 3d claiming. <br />Note: If set to AREA, the standard 2d block count system will be used. | AREA |
+| context-storage-type | The context type used when storing playerdata within a permissions database. <br /> Available types are : global, server, world. (Default: global) <br /> Global will store data globally shared by all servers. <br /> Server will store data per server. Note: This requires servername to be properly set in permissions config. <br /> World will store data per world. | GLOBAL |
+
 
 # PvP
 | Variable | Description | Default Value |
@@ -164,7 +189,13 @@ An example of how to block items from being checked by GD is as shown
 # Visual
 | Variable | Description | Default Value |
 | --------- | ----------- | ----------- |
+| active-claim-visual-time | The active time, in seconds, to keep a claim's visuals shown to a player. <br />Note: If value is <= 0, GD will use the default value. | 60 |
+| active-create-block-visual-time | The active time, in seconds, to keep a claim's create block visual shown to a player. <br />Note: This only applies during claim creation. <br />Note: If value is <= 0, GD will use the default value. | 180 |
+| client-visuals-per-tick | The amount of block visuals a client can receive per tick when showing/hiding claims. | 12 |
+| cuboid-level-visuals-2d | Whether to use cuboid visuals, in 2D claims, during inspection with owner min/max claim levels between 0 and 255 or 0 and 319 for MC 1.17+. <br />Note: WECUI visuals are not associated to this option. <br />Note: If enabled, this will send many block updates to players causing more client strain depending on size of claim. Use with caution. | FALSE |
+| fill-spacing | The space between each filler visual block. | 10 |
 | hide-borders-when-using-wecui | Whether to hide the glowstone/gold block borders when using WECUI. | FALSE |
+| hide-fillers-when-using-wecui | Whether to hide the block fillers when using WECUI. | TRUE |
 | hide-wecui-drag-visuals-2d | Whether drag visuals should be shown while creating a claim in 2D mode. | TRUE |
 | claim-create-block | The visual block used during claim creation. | minecraft:diamond_block |
 | admin-accent-block | The visual accent block used for admin claims. | minecraft:pumpkin |
