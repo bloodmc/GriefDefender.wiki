@@ -1,1 +1,1 @@
-TODO
+See the official GD addon https://github.com/bloodmc/GDHooks to learn how to create a plugin for use with GD's API.
