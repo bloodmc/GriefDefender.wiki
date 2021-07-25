@@ -278,4 +278,4 @@ Grant them access to use the `/ignoreclaims` command in order to toggle GriefDef
 
 **11. How do I allow essentials `/sethome` in only claims users are trusted in?**
 
-Run the command `/cf command-execute essentials:sethome false context[default=user]`
+Run the command `/cf command-execute essentials:sethome false default=user`
