@@ -122,26 +122,11 @@ There are also commands to change the claim name, greeting, and farewell.
 
 You can give other players access to your basic claim using the [trust commands](https://github.com/bloodmc/GriefDefender/wiki/Commands#trust), e.g. to give your friend "Applehead" building permissions to your claim just run `/trust Applehead`.
 
-### Require trust for players to enter claims
+### Require trust for players to enter claim
 
-* Edit the `flags.conf` file within the plugin folder.
-* Modify the `player-enter` definition to the following
-```
-player-enter {
-    contexts=[
-        "gd_claim_default=user"
-    ]
-    default-value=false
-    description="Controls whether a player can enter this claim."
-    enabled=true
-    permissions=[
-        "flag=enter-claim, source=minecraft:player"
-    ]
-}
-```
-* Restart server or use `/gdreload` to refresh flag definitions.
+Toggle the user flag definition `player-enter` to `false`
 
-Once the above is done, no player will be able to enter other player claims unless they are trusted.
+Once the above is done, non-trusted players will not be able to enter your claim.
 
 To allow entry for all users
 `/at public`
@@ -154,18 +139,6 @@ To remove entry for all users
 
 To remove entry for a specific user
 `/untrust <playername>`
-
-### Allow players to enter claims by default but give them the ability to control
-
-Admin must do the following
-
-1. Edit `flags.conf` and move `player-enter` definition to `user` section.
-
-Player could then do the following
-
-1. Run command `/cf`
-2. Click `USER` tab
-3. Toggle `player-enter` flag  
 
 
 ## How to disable claiming/GD functionality
