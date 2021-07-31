@@ -19,14 +19,14 @@ Arguments Key: \<required\> [optional]
 * [/gd claim inherit](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-inherit)
 * [/gd claim investigate](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-investigate)
 * [/gd claim list [\<player\> [world]]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-list)
-* [/gd claim name [name]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-name)
+* [/gd claim displayname [name]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-displayname)
 * [/gd claim rent create [\<rate\> [max_days]]|info|list|cancel](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-rent)
 * [/gd claim setspawn](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-setspawn)
 * [/gd claim spawn](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-spawn)
 * [/gd claim transfer [player]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-transfer)
 * [/gd claim we](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-we)
 * [/gd cuboid](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-cuboid)
-* [/gd giveblocks](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-giveblocks)
+* [/gd transferblocks](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-transferblocks)
 * [/gd mode basic](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-mode-basic)
 * [/gd mode subdivide](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-mode-subdivide)
 * [/gd mode town](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-mode-town)
@@ -180,9 +180,9 @@ ___
 List information about a player's claims.
 
 ___
-#### `/gd claim name`
+#### `/gd claim displayname`
 **Arguments**: `<name>`  
-Sets the name of your claim
+Sets the display name of your claim
 
 ___
 #### `/gd claim rent`
@@ -221,8 +221,8 @@ ___
 Toggles 3D cuboid claims mode.
 
 ___
-#### `/gd giveblocks`
-**Aliases**: `giveblocks`  
+#### `/gd transferblocks`
+**Aliases**: `transferblocks`  
 **Arguments**: `<player> <amount>`
 
 Gives claim blocks to another player
