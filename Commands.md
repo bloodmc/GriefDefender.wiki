@@ -26,7 +26,6 @@ Arguments Key: \<required\> [optional]
 * [/gd claim transfer [player]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-transfer)
 * [/gd claim we](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-we)
 * [/gd cuboid](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-cuboid)
-* [/gd transferblocks](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-transferblocks)
 * [/gd mode basic](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-mode-basic)
 * [/gd mode subdivide](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-mode-subdivide)
 * [/gd mode town](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-mode-town)
@@ -35,6 +34,7 @@ Arguments Key: \<required\> [optional]
 * [/gd player unlockdrops](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-player-unlockdrops)
 * [/gd sell blocks [numberOfBlocks]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-sell-blocks)
 * [/gd sell claim \<price\>](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-sell-claim-price)
+* [/gd transferblocks](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-transferblocks)
 
 ### Flags
 
