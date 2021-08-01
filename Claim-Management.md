@@ -189,6 +189,57 @@ You will find the following config settings
 Note: You can configure these settings per world by copying the setting to your respective `world.conf` file.
 
 
+## How to override default min/max world height
+
+To override a world named `valhalla` with environment type `overworld`, the following config changes need to be made
+
+#### Bukkit
+* Locate world.conf in `./plugins/GriefDefender/worlds/normal/valhalla/world.conf`
+* Copy claim create settings from `global.conf` to new world.conf
+* Open `./plugins/GriefDefender/options.conf`
+* Under `default-user-options` set `min-level` to match override setting
+* Under `default-user-options` set `max-level` to match override setting
+
+#### Sponge
+* Locate world.conf in `./config/GriefDefender/worlds/overworld/valhalla/world.conf`
+* Copy claim create settings from `global.conf` to new world.conf
+* Open `./config/GriefDefender/options.conf`
+* Under `default-user-options` set `min-level` to match override setting
+* Under `default-user-options` set `max-level` to match override setting
+
+If done right, it should look similar to
+
+```
+GriefDefender {
+    claim {
+        creation-settings {
+            # Whether claims can expire by default. (Default: True)
+            expirable=true
+            # Whether claims should inherit their parent on creation. (Default: True)
+            # Note: This setting does not affect a claim whose parent is a town.
+            inherit-parent=true
+            # The maximum world height override used during claim creation.
+            # Note: Requires 'override-world-height' to be enabled.
+            max-world-height-override=319
+            # The minimum world height override used during claim creation.
+            # Note: Requires 'override-world-height' to be enabled.
+            min-world-height-override=-64
+            # Whether claim heights are taken from config instead of world. (Default: False)
+            # Note: Enable this setting if using custom datapack that alters the default world height.
+            override-world-height=true
+            # Whether claims requires claim blocks on creation. (Default: True)
+            requires-claim-blocks=true
+            # Whether claims can be resized on creation. (Default: True)
+            resizable=true
+            # Whether claims can show deny messages to players by default. (Default: True)
+            show-deny-messages=true
+        }
+    }
+}
+```
+
+Note: These settings will only work for newly created claims. If the world has already been created, make sure to adjust the wilderness claim data with appropriate height.
+
 ## FAQ
 
 **1. How do allow all users to create claims for free?**
