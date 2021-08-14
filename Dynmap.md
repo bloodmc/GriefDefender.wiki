@@ -1,4 +1,5 @@
-In order to use GriefDefender's Dynmap provider, you must have Dynmap installed.
+In order to use GriefDefender's Dynmap provider, you must have GDHooks installed.  
+See https://github.com/bloodmc/GriefDefender/wiki/GDHooks  
 
 
 **Bukkit** 
