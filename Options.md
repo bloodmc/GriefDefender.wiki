@@ -4,9 +4,9 @@ Options, also known as Meta, are a way to configure plugins using player/group c
 
 Options support the same format as flags  
 
-Claim - `/claimoption <option> <value> [context[key=value]]`  
-Player - `/cop <player> <option> <value> [context[key=value]]`  
-Group - `/cog <group> <option> <value> [context[key=value]]`  
+Claim - `/claimoption <option> <value> [contexts]`  
+Player - `/cop <player> <option> <value> [contexts]`  
+Group - `/cog <group> <option> <value> [contexts]`  
 
 ### Contexts
 
@@ -62,6 +62,7 @@ Option                                           | Default Value | Description |
 ```griefdefender.expiration```    |   14          | Number of days of inactivity before a claim will be deleted.<br />Note: If set to 0, it will disable claim expiration for user/group.
 ```griefdefender.initial-blocks```       |   120         | The number of bonus starter claim blocks a player has initially. <br />Note: This number is not counted as part of accrued blocks. <br />Note: If using 'wilderness-cuboids', this value is 25600 by default.
 ```griefdefender.max-accrued-blocks```   |   80000       | The limit on accrued blocks (over time). doesn't limit purchased or admin-gifted blocks. Note: If using 'wilderness-cuboids', this value is 20480000 by default.
+```griefdefender.max-bonus-blocks```   |   -1      | The maximum amount of bonus blocks a player can obtain. Note: Set to -1 or less to make unlimited.
 ```griefdefender.radius-inspect``` | 100 | The radius in blocks used to search for nearby claims while inspecting.
 
 ## Claim Options
