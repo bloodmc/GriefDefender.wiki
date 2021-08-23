@@ -14,9 +14,9 @@ To disable PvP on server, open `server.properties` and set `pvp` to false (On Sp
 
 3. Toggle the `pvp` definition to true in claims where pvp is wanted
 
-4. Optional: Move the `pvp` flag definition from USER to ADMIN in `minecraft.conf` 
+4. Optional: Move the `pvp` flag definition from USER to ADMIN in `minecraft.conf`
 
-5: `/gdreload`
+5: `/gdreload` 
 
 ### Disable PvP for a specific player
 
