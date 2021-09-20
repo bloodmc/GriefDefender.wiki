@@ -1,5 +1,7 @@
 Options, also known as Meta, are a way to configure plugins using player/group contexts through your permission system, this gives you the benefit of being able to set different settings for different players, groups, worlds etc.  
 
+Default values can be changed in `options.conf`, for finer control continue reading below.
+
 ## Built-in Commands
 
 Options support the same format as flags  
