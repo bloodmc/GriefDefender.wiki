@@ -1,5 +1,6 @@
 If you want to have a quickstart, apply ```griefdefender.user.*``` to your players and both ```griefdefender.user.*``` and ```griefdefender.admin.*``` to your staff/admins.
-Obviously these permissions are rather rough and if you want a more fine control read all permissions below and assign accordingly.
+
+It is recommended to use the base permission nodes above, and if you want a more fine control read all permissions below and deny accordingly.
 
 ### IMPORTANT
 :warning:  
