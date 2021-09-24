@@ -108,8 +108,11 @@ _*See [Flag Definitions GUI](https://github.com/bloodmc/GriefDefender/wiki/Flag-
 | griefdefender.user.claim.command.option.group | Allows to set group options in claims |
 | griefdefender.user.claim.command.option.player | Allows to set player options in claims |
 | griefdefender.user.claim.option | Allows to set options in claims |
-| griefdefender.user.option.perk.owner-fly.basic | Allows to fly in own basic claim |
-| griefdefender.user.option.perk.owner-fly.town | Allows to fly in own town claim |
+| griefdefender.admin.option.perk.fly.owner | Allows owners to fly in their own claim |
+| griefdefender.admin.option.perk.fly.accessor | Allows users to fly in claims where they have accessor trust |
+| griefdefender.admin.option.perk.fly.builder | Allows users to fly in claims where they have builder trust |
+| griefdefender.admin.option.perk.fly.container | Allows users to fly in claims where they have container trust |
+| griefdefender.admin.option.perk.fly.manager | Allows users to fly in claims where they have manager trust |
 
 ## Trust
 | Permission Node | Description |
