@@ -330,3 +330,24 @@ Grant them access to use the `/ignoreclaims` command in order to toggle GriefDef
 **11. How do I allow essentials `/sethome` in only claims users are trusted in?**
 
 Run the command `/cf command-execute essentials:sethome false default=user`
+
+**12. How do I allow players to fly in their own claims?**
+
+1. Deny flight globally in all claims by running command `/claimoption player-deny-flight true default=global`
+2. Give players permission to use the `fly` command.
+3. Assign the permission `griefdefender.admin.option.perk.fly.owner` to player or group.
+
+**13. How do I give claim owners the ability to allow other players to fly in their claims?**
+
+1. Admins need to assign all players the following perk permissions
+```
+griefdefender.admin.option.perk.fly.accessor
+griefdefender.admin.option.perk.fly.builder
+griefdefender.admin.option.perk.fly.container
+griefdefender.admin.option.perk.fly.manager
+```
+Note: Don't forget to run `/gdreload` after changing permissions
+
+These permissions allow the trusted player to fly in claims they are trusted to.
+
+2. Have the claim owners trust players they wish to fly in their claims.
