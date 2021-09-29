@@ -7,12 +7,6 @@ GriefDefender's default config offers extended customization for your server. Be
 ## Plugin Dependency
 Do note, cost variables (such as Towns' `creation-cost`) **require** an Economy plugin. Similarly, MCClans is only needed if you plan on using it's integration across plugins. It is **not**, however, required to use GriefDefender's Town claims.
 
-## Default Claim Flags
-All default flags can be customized per claim type. Currently, GriefDefender supports default flags for Admin, Basic, Town and Wilderness. Please check your `global.conf` for a list of each default claim-flag setup.
-
-## User Claim Flags
-The `global.conf` is also the place where you can list the flags users with `griefdefender.user.claim.flag` will be able to edit. Note, the permission will be checked under the form of `griefdefender.user.flag.[flag]`. If you wish to add a new flag to the list, simply follow the format and add it in a new line, and then restart your server (or `/gdreload`).
-
 For example, adding block-break to the list will translate into `griefdefender.user.flag.block-break` being checked as true, therefore allowing the player to edit his claim's block-break flag with `/cf`, `/cfg`, and `/cfp`. 
 
 ## Modular Configuration
