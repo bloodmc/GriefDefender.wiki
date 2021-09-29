@@ -10,6 +10,9 @@ Use overrides if you want to force flags on all users in a claim type.
 
 Note: Flag commands are just wrappers around LuckPerm's API. Everything set via GD flags, can be set directly using LP. See [Usage with LuckPerms](https://github.com/bloodmc/GriefDefender/wiki/Flags#usage-with-luckperms)
 
+## Default Claim Flags
+All default flags can be customized per claim type. Currently, GriefDefender supports default flags for Admin, Basic, Town and Wilderness. You can modify the defaults in `flags.conf` and `presets/minecraft.conf`.
+
 ## Index
 
 * [Commands](https://github.com/bloodmc/GriefDefender/wiki/Flags#commands)
