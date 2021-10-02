@@ -22,6 +22,7 @@
 * [**GDHooks**](https://github.com/bloodmc/GriefDefender/wiki/GDHooks)
 * [**Dynmap**](https://github.com/bloodmc/GriefDefender/wiki/Dynmap)
 * [**PlaceholderAPI**](https://github.com/bloodmc/GriefDefender/wiki/PlaceholderAPI)
+* [**RealEstate**](https://github.com/bloodmc/GriefDefender/wiki/RealEstate)
 * [**WECUI**](https://github.com/bloodmc/GriefDefender/wiki/WECUI-(Improved-Visuals))
 
 ### Mods
