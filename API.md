@@ -6,7 +6,8 @@
 Note: If you make use of any API methods that accepts a kyori component as parameter then you will need to relocate adventure too. However the above relocations are the least invasive.  
 
 Note: Latest API snapshots can be found on maven repo https://repo.glaremasters.me/#browse/browse:bloodshot:com%2Fgriefdefender%2Fapi%2F2.0.0-SNAPSHOT  
-Note: Maven repo for plugins is `https://repo.glaremasters.me/repository/bloodshot`
+Note: Maven repo for plugins is `https://repo.glaremasters.me/repository/bloodshot`  
+See https://github.com/bloodmc/RealEstate/blob/master/pom.xml#L134-L139 for example
 
 ## Plugin Examples using GD's API  
 
