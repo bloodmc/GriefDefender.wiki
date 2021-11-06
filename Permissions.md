@@ -136,7 +136,7 @@ _*See [Flag Definitions GUI](https://github.com/bloodmc/GriefDefender/wiki/Flag-
 
 | Permission Node | Description |
 | --------- | ----------- |
-| griefdefender.admin.advanced-flags | Allows usage of advanced mode in flag GUI |
+| griefdefender.advanced.admin.flags | Allows usage of advanced mode in flag GUI |
 | griefdefender.admin.bypass.ban | Allows bypass of bans |
 | griefdefender.admin.bypass.border-check | Allows bypass of claim border checks |
 | griefdefender.admin.bypass.option | Allows bypass of options |
