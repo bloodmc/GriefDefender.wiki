@@ -59,6 +59,13 @@ GDHooks is an official GriefDefender addon designed to extend its support for ot
 * [Regionerator]: [ [Github](https://github.com/Jikoo/Regionerator) ] (Delete Claim when its region was eratored by Regionerator)
 * [[Parties](https://alessiodp.com/parties)]: [ [Spigot](https://bit.ly/parties-spigot) | [Bukkit](https://bit.ly/parties-bukkit) | [Github](https://github.com/AlessioDP/Parties) ] (Giving claims' permission to Parties Member)
 
+
+#### Ports available on Discord
+
+* [AdvancedRegionMarket]: [ [Spigot](https://www.spigotmc.org/resources/advancedregionmarket.58732/) ]
+* [RealEstate]: [ [Github](https://github.com/bloodmc/RealEstate) | [Spigot](https://www.spigotmc.org/resources/realestate.66966/) ]
+
+
 ##### WIP
   
 * [Cartographer2](https://github.com/BananaPuncher714/Cartographer2/issues/17)
