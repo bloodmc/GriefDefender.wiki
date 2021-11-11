@@ -10,8 +10,6 @@
 # GriefDefender Wiki
 *For Bukkit/Sponge servers.*
 
-* [Discord Server](https://discord.gg/jy4FQDz) - for support, questions, or general GriefDefender related talk.
-
 A universal solution for protecting your servers against grief.  
 It works out of the box and fully integrates with [LuckPerms](https://ci.lucko.me/job/LuckPerms/).
 
