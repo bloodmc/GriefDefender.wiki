@@ -351,3 +351,19 @@ Note: Don't forget to run `/gdreload` after changing permissions
 These permissions allow the trusted player to fly in claims they are trusted to.
 
 2. Have the claim owners trust players they wish to fly in their claims.
+
+**14. Is it possible to copy flags from and admin claim to other admin claim?**
+
+1. From the `/gd` menu navigate to `CLAIM` then `CLAIMGROUP`.
+2. Click `ADMIN` tab.
+3. Click `+` button.
+4. Enter claimgroup name.
+5. Go to an admin claim that you want joined to group and navigate back to `CLAIMGROUP` in gd menu.
+6. Click `ADMIN` tab.
+7. Click `JOIN`
+
+Repeat steps 5-7 for each claim you wanted joined to claimgroup.
+
+Once this is complete, setup your flags in any claim joined to claimgroup. All claims in claimgroup will share flags.
+
+Note: Unjoining a claim from a claimgroup will revert the claim back to its local flags.
