@@ -57,9 +57,9 @@ If using an identifier for another player, the format is `<playername>:<identifi
 * [/gd flag reset](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-flag-reset)
 
 ### Options
-* [/gd option [\<option\> \<value\>]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-option-claim)
-* [/gd option group \<group\> [\<option\> \<value\>]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-option-group)
-* [/gd option player \<player\> [\<option\> \<value\>]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-option-player)
+* [/gd option claim [\<option\> \<value\> [\<contexts\>]]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-option-claim)
+* [/gd option group \<group\> [\<option\> \<value\> [\<contexts\>]]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-option-group)
+* [/gd option player \<player\> [\<option\> \<value\> [\<contexts\>]]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-option-player)
 
 ### Trust  
 
@@ -352,21 +352,21 @@ Resets a claim to flag defaults.
 ___
 #### `/gd option claim `
 **Aliases**: `co`  
-**Arguments**: `[<option> <value>]`  
+**Arguments**: `[<option> <value> [<contexts>]]`  
 
 Gets/Sets options in the claim you are standing in.
 
 ___
 #### `/gd option group`
 **Aliases**: `cog`  
-**Arguments**: `<group> [<option> <value>]`  
+**Arguments**: `<group> [<option> <value> [<contexts>]]`  
 
 Gets/Sets options for a group in claim you are standing in.
 
 ___
 #### `/gd option player`
 **Aliases**: `cop`  
-**Arguments**: `<player> [<option> <value>]`  
+**Arguments**: `<player> [<option> <value> [<contexts>]]`  
 
 Gets/Sets options for a player in claim you are standing in.
 
