@@ -1,6 +1,6 @@
 ### Basics
-* [**Getting Started**](https://github.com/bloodmc/GriefDefender/wiki/FAQ)
-* [**FAQ**](https://github.com/bloodmc/GriefDefender/wiki/Getting-Started)
+* [**Getting Started**](https://github.com/bloodmc/GriefDefender/wiki/Getting-Started)
+* [**FAQ**](https://github.com/bloodmc/GriefDefender/wiki/FAQ)
 * [**Claim Management**](https://github.com/bloodmc/GriefDefender/wiki/Claim-Management)
 * [**Claim Types**](https://github.com/bloodmc/GriefDefender/wiki/Claim-Types)
 * [**Commands**](https://github.com/bloodmc/GriefDefender/wiki/Commands)
