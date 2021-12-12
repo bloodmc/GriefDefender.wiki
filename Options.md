@@ -107,6 +107,7 @@ Option                                           | Default Value | Description |
 ```griefdefender.player-deny-hunger``` | false | Used to if a player's hunger is denied in a claim.
 ```griefdefender.player-gamemode``` | undefined | Used to determine the gamemode of a player in a claim. Accepts the following values : ADVENTURE, CREATIVE, SURVIVAL, SPECTATOR, UNDEFINED.
 ```griefdefender.player-health-regen``` | 0.0 | Used to set the health regen amount for a player in a claim.  Note: If the player is at max health, this will have no effect.
+```griefdefender.player-item-drop-lock``` | false | Used to determine if a player's dropped items should be locked from pickup by others on death.
 ```griefdefender.player-keep-inventory``` | undefined | Used to determine if a player can keep inventory after death in a claim.
 ```griefdefender.player-keep-level``` | undefined | Used to determine if a player can keep their level after death in a claim.
 ```griefdefender.player-teleport-delay``` | undefined | Used to determine the delay before teleporting a player to a new location.
