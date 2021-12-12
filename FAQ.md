@@ -33,9 +33,10 @@ Make sure you use the investigation tool (minecraft:stick by default) or are in 
 ## 5. How do I allow everyone to access my spawn?** 
 
 Give them accessor trust by using `/at public` where public represents all players.  
-
 See https://github.com/bloodmc/GriefDefender/wiki/Trust-System.  
-If you need more detailed protection then use the flag system. See https://github.com/bloodmc/GriefDefender/wiki/Flag-Definitions-GUI
+
+If you need more detailed protection then use the flag system.  
+See https://github.com/bloodmc/GriefDefender/wiki/Flag-Definitions-GUI
 
 ## 6. How do I select a specific claim to work in? (change settings, etc..)**
 
