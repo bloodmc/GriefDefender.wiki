@@ -41,11 +41,11 @@ If using an identifier for another player, the format is `<playername>:<identifi
 * [/gd mode subdivide](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-mode-subdivide)
 * [/gd mode town](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-mode-town)
 * [/gd player info \<player\> \<world\>|\<player\>|[\<world\>]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-player-info)
+* [/gd player transferblocks](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-player-transferblocks)
 * [/gd player trapped](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-player-trapped)
 * [/gd player unlockdrops](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-player-unlockdrops)
 * [/gd sell blocks [numberOfBlocks]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-sell-blocks)
 * [/gd sell claim \<price\>](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-sell-claim-price)
-* [/gd transferblocks](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-transferblocks)
 
 ### Flags
 
@@ -255,12 +255,6 @@ ___
 Toggles 3D cuboid claims mode.
 
 ___
-#### `/gd transferblocks`
-**Aliases**: `transferblocks`  
-**Arguments**: `<player> <amount>`
-
-Gives claim blocks to another player
-___
 #### `/gd mode basic`
 **Aliases**: `modebasic`
 
@@ -277,6 +271,13 @@ ___
 **Arguments**: `<player> <world>|<player>|[<world>]`  
 
 Gets information about a player and their claimblocks
+
+___
+#### `/gd player transferblocks`
+**Aliases**: `transferblocks`  
+**Arguments**: `<player> <amount>`
+
+Gives claim blocks to another player
 
 ___
 #### `/gd player trapped`  
