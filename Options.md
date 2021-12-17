@@ -23,9 +23,11 @@ See https://github.com/bloodmc/GriefDefender/wiki/Contexts on what contexts you 
 `/cog vip create-limit 100 default=basic`  
 * Set player JoeSmith's `expiration` to 30 days default for basic claims.  
 `/cop JoeSmith expiration 30 default=basic`  
+* Deny player hunger in claim player is in.  
+`/claimoption player-deny-hunger false`  
 
-
-Using `/claimoption` with no arguments opens up the GUI and displays all claim options for claim you are standing in including default options that affect all claims.  
+Note: If you get a message stating the option is not enabled, enable it under `option-control` in `options.conf`. See [Option Control](https://github.com/bloodmc/GriefDefender/wiki/Options/_edit#option-control)    
+Note: Using `/claimoption` with no arguments opens up the GUI and displays all claim options for claim you are standing in including default options that affect all claims.  
 
 ## LuckPerms
 
