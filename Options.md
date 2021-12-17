@@ -52,8 +52,10 @@ See https://luckperms.net/wiki/Prefixes,-Suffixes-&-Meta and https://luckperms.n
 Global Options can be set globally, or on a server, world, group or player.  
 They cannot be set on individual claims or claim types.  
 
-Permissions for **_using_** Global Options in GD are `griefdefender.admin.claim.option.global.<optionname>`  
-Meta key for Luckperms is `griefdefender.<optionname>`  
+Global option usage in GD commands and GUI can be managed with permission `griefdefender.admin.claim.option.global.<optionname>`.  
+Note: Leave out `griefdefender.` from `<optionname>`.
+
+To use GD options in LP commands, use the meta key format `griefdefender.<optionname>`  
 
 Option                                           | Default Value | Description | 
 -------------------------------------------------|---------------|--------------|
@@ -74,7 +76,10 @@ Option                                           | Default Value | Description |
 
 Claim Options can be set on individual claims, claim types, server, world, group or player.  
 
-Permissions for using Claim Options are `griefdefender.user.claim.option.<optionname>`
+Global option usage in GD commands and GUI can be managed with permission `griefdefender.admin.claim.option.<optionname>`.  
+Note: Leave out `griefdefender.` from `<optionname>`.
+
+To use GD options in LP commands, use the meta key format `griefdefender.<optionname>`  
 
 Option                                           | Default Value | Description | 
 -------------------------------------------------|---------------|--------------|
@@ -102,7 +107,10 @@ Option                                           | Default Value | Description |
 
 Admin Options can be set on individual claims, claim types, server, world, group or player.  
 
-Permissions for using Admin Options are `griefdefender.admin.claim.option.admin.<optionname>`
+Global option usage in GD commands and GUI can be managed with permission `griefdefender.admin.claim.option.admin.<optionname>`.   
+Note: Leave out `griefdefender.` from `<optionname>`.
+
+To use GD options in LP commands, use the meta key format `griefdefender.<optionname>`  
 
 Option                                           | Default Value | Description | 
 -------------------------------------------------|---------------|--------------|
