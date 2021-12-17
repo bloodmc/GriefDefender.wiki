@@ -104,10 +104,10 @@ _*See [Flag Definitions GUI](https://github.com/bloodmc/GriefDefender/wiki/Flag-
 ## Options
 | Permission Node | Description |
 | --------- | ----------- |
-| griefdefender.user.claim.command.option.base | Allows to use the claimoption command |
-| griefdefender.user.claim.command.option.group | Allows to set group options in claims |
-| griefdefender.user.claim.command.option.player | Allows to set player options in claims |
-| griefdefender.user.claim.option | Allows to set options in claims |
+| griefdefender.admin.claim.command.option.base | Allows to use the claimoption command |
+| griefdefender.admin.claim.command.option.group | Allows to set group options in claims |
+| griefdefender.admin.claim.command.option.player | Allows to set player options in claims |
+| griefdefender.admin.claim.option | Allows to set options in claims |
 | griefdefender.admin.option.perk.fly.owner | Allows owners to fly in their own claim |
 | griefdefender.admin.option.perk.fly.accessor | Allows users to fly in claims where they have accessor trust |
 | griefdefender.admin.option.perk.fly.builder | Allows users to fly in claims where they have builder trust |
