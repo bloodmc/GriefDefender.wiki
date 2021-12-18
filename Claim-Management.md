@@ -110,7 +110,50 @@ Basic tool, you can use it to indicate the position of claims, and identify who 
 
 * Right clicking shows existing claim locations
 * Shift right clicking searches for all claims in a 100 block radius and shows their location
-* Left clicking hides the markers
+* Left clicking hides the markers  
+
+
+## Claim Identifiers
+
+Claim identifiers allow players to create unique id's for their claims.  
+All claim identifiers are created by using command `/claimid <identifier>`  
+The main purpose of using claim identifiers is to gain the ability to use at the end of most commands.  
+Previously, all players were required to stand in a claim to manage it. With claim identifiers, the player can now simply pass claim identifiers at the end of commands to manage them.  
+For example, if a player wanted to check claim info for a specific claim, they could use `/claiminfo <identifier>`
+
+### Types
+
+There are 4 types of claim identifiers
+
+#### Admin
+
+Admin claim identifiers are unique across all admin claims.  
+These identifiers can be accessed via commands with format `admin:<identifier>`  
+
+#### User
+
+User claim identifiers are unique across all of the user's personal claims.  
+These identifiers can be accessed via commands with format `<identifier>`  
+
+#### Wilderness
+
+Wilderness claim identifiers are unique across all wilderness claims.  
+These identifiers can be accessed via commands with format `wilderness:<identifier>`
+
+#### Other User
+
+Admins can access any player's personal claim identifiers by using the format `<player_name>:<identifier>` in a command.  
+
+### Storage
+
+All claim identifiers are stored in `./GriefDefender/claimnames.conf`  
+
+
+## Claim Display Names
+
+Claim display names are not unique and used for display purposes only.  
+They allow a player to name their claims anything for commands such as `/claimlist`.  
+To set a claim display name, use the command `/claimdisplayname <name>`  
 
 ## Claim Snapshots
 
@@ -173,7 +216,8 @@ The following tabs are available
 4. Apply snapshot from step 2 to current claim  
 `/claimsnapshot apply spawn type=admin group=vanha`
 5. Apply snapshot from step 2 to current claim with custom apply settings  
-`/claimsnapshot apply spawn type=admin group=vanha option:false trust:false`
+`/claimsnapshot apply spawn type=admin group=vanha option:false trust:false`  
+
 
 
 ## Claim Groups
@@ -228,7 +272,7 @@ Note: Unjoining a claim from a group will cause the claim to use its local permi
 4. To unjoin a claim a player is in from claim group `tech`  
 `/claimgroup unjoin`  
 4. To create an admin claim group called `event`  
-`/claimgroupadmin create event`
+`/claimgroupadmin create event`  
 
 
 ## Claim Settings
