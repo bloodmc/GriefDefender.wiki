@@ -112,6 +112,125 @@ Basic tool, you can use it to indicate the position of claims, and identify who 
 * Shift right clicking searches for all claims in a 100 block radius and shows their location
 * Left clicking hides the markers
 
+## Claim Snapshots
+
+Claim snapshots allow a user to backup all associated claim data of the claim including permissions.  
+
+### Types
+
+#### Public
+
+Public claim snapshots are accessible by all users.  
+Data is stored in `./GriefDefender/snapshots/public/<group>/<snapshotname>.conf`
+
+#### Admin
+
+Admin claim snapshots are accessible by only admins.  
+Data is stored in `./GriefDefender/snapshots/admin/<group>/<snapshotname>.conf`
+
+
+#### User
+
+User claim snapshots are only accessible by the creator.  
+Data is stored in `./GriefDefender/snapshots/user/<player_uuid>/<snapshotname>.conf`
+
+
+#### Claim
+
+Claim local snapshots are only accessible in the claim the snapshot was created in.  
+Data is stored in `./GriefDefender/worlds/<dimension_type>/<world_name>/snapshots/<claim_uuid>/<snapshotname>.conf`
+
+### GUI
+
+Run `/claimsnapshot` with no args to launch GUI  
+The following tabs are available 
+
+#### Claim 
+* Shows snapshots of claim you are standing in  
+* Snapshots will be listed in alphabetical order  
+
+#### User
+* Shows player snapshots you or trusted have created.  
+* Snapshots will be listed in alphabetical order  
+
+#### Public
+* Shows public snapshots created by admins  
+* Snapshots will be listed by group then clicking group will show normal list  
+
+#### Admin
+* Shows admin snapshots created by admins  
+* Snapshots will be listed by group then clicking group will show normal list  
+
+### Command examples
+
+
+1. Create a player snapshot called 'store' not tied to a claim and only copy claim data and permission data  
+`/claimsnapshot create store type=user option=false`
+2. Create an admin snapshot called 'spawn' and store it in group 'vanha'  
+`/claimsnapshot create spawn type=admin group=vanha`
+3. Create a public snapshot called 'home' and store it in group 'build'  
+`/claimsnapshot create home type=public group=build`
+4. Apply snapshot from step 2 to current claim  
+`/claimsnapshot apply spawn type=admin group=vanha`
+5. Apply snapshot from step 2 to current claim with custom apply settings  
+`/claimsnapshot apply spawn type=admin group=vanha option:false trust:false`
+
+
+## Claim Groups
+
+Claim groups allow 2 or more claims to use the same permissions.  
+This is useful in situations where you have a group of claims where permissions need to be synced.  
+
+### Types
+
+There are 2 types of claim groups  
+
+#### Admin
+
+Admin claim groups are only accessible by admins.  
+Data is stored in `./GriefDefender/claimgroups/admin/<claimgroup_name>.conf`
+
+#### User
+
+User claim groups are only accessible by user who created the group.   
+Data is stored in `./GriefDefender/claimgroups/user/<player_uuid>/<claimgroup_name>.conf`
+
+### GUI
+
+Run `/claimgroup` with no args to launch GUI  
+The following tabs are available 
+
+#### User
+* Shows player claim groups you have created.  
+* Clicking the claim group will show all claims joined to the group.  
+* Claim groups will be listed in alphabetical order  
+
+#### Admin
+* Shows admin claim groups created by admins  
+* Clicking the claim group will show all claims joined to the group.  
+* Claim groups will be listed in alphabetical order  
+
+
+To create a claim group, click the `+` sign and enter a name for claim group.  
+To remove a claim group, click the `-` sign and enter a name for claim group.  
+To join a claim group, stand in the claim you want to join then click the `JOIN` button next to the claim group.  
+To unjoin a claim group, stand in the claim you want to unjoin then click the `UNJOIN` button next to the claim group.   
+Note: Unjoining a claim from a group will cause the claim to use its local permissions.  
+
+### Command Examples
+
+1. To create a user claim group called `tech`  
+`/claimgroup create tech`  
+2. To join the claim a player is in to claim group `tech`  
+`/claimgroup join tech`  
+3. To join a claim with identifier `stronghold1` to claim group `tech`  
+`/claimgroup join tech stronghold1`  
+4. To unjoin a claim a player is in from claim group `tech`  
+`/claimgroup unjoin`  
+4. To create an admin claim group called `event`  
+`/claimgroupadmin create event`
+
+
 ## Claim Settings
 
 To get general information about claims use `/claiminfo` while standing in them. Hover over things to find various details you can change directly without entering any commands.
