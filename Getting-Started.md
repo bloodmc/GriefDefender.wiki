@@ -64,10 +64,27 @@ Claim data can be found inside the folder of the dimension the claim is in, e.g.
 `config/GriefDefender/worlds/minecraft/overworld/world/ClaimData` for Sponge  
 `plugins/GriefDefender/worlds/minecraft/overworld/world/ClaimData` for Bukkit  
 
+
+### Storage
+
+GD uses hocon file storage by default. This does not affect performance as all file data is loaded into memory at startup.  
+If you want to switch to database storage, you can choose an available database option in `storage.conf` found within the plugins config folder.  
+
+### Economy Mode
+:warning: Before enabling economy mode, make sure to test on a TEST server to make sure all settings are working properly. :warning:
+
+GD allows players to accrue claim blocks by default which is used to create claims.  If you want all claim creations to use economy directly instead of claim blocks then set `economy-mode` to `true` in `global.conf`.  
+
+After this setting is turned on, open up `options.conf` and configure the following options to a value greater than `0`
+* `economy-block-cost`  
+* `economy-sell-return` 
+
+Note: If you want to use the `/buyclaimblocks` or  `/sellclaimblocks` commands then you MUST configure the above as well.  
  
 ### Permissions
 
 :warning: It is VERY IMPORTANT you follow https://github.com/bloodmc/GriefDefender/wiki/Permissions#important before proceeding. :warning:  
+:warning: If you want to remove user permissions that do not apply to your server, it is HIGHLY recommended to keep `griefdefender.user.*` applied to them and simply deny the permissions you do not. If you remove `griefdefender.user.*` and attempt to apply all GD permissions manually, you will run into many issues.  
 
 After install GriefDefender correctly, you need to give your players permission to claim land, they aren't given by default. The only permission needed for basic GD setup is `griefdefender.user.*`. For basic admin setup, give admins the permission `griefdefender.admin.*` and `griefdefender.user.*`. 
 
@@ -81,9 +98,15 @@ To apply the above permissions to a group in LuckPerms, run the following comman
 /lp group <group> permission set griefdefender.user.*
 ```
 
-For ´group´ use your default group, use "default" if you don't have one.
+For `<group>` use your default group, use `default` if you don't have one.
 
 Once GD is installed and running, see https://github.com/bloodmc/GriefDefender/wiki/Claim-Management to learn how to create a protection claim and manage it.
+
+### Options
+:warning: It is VERY IMPORTANT you follow https://github.com/bloodmc/GriefDefender/wiki/Options before proceeding. :warning:  
+:warning: All persisted options(meta) set in LuckPerms will take priority over defaults in `options.conf` :warning:
+
+If you want to configure settings such as how many initial blocks a player can start with, claim creation limits, etc.. then you should start out by adjusting GD's default options found in `options.conf`.  All default option settings are applied at server startup.  
 
 [Paper]: https://papermc.io/downloads
 [Spigot]: https://www.spigotmc.org/wiki/buildtools/
