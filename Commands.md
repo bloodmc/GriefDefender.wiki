@@ -13,20 +13,20 @@ If using an identifier for another player, the format is `<playername>:<identifi
 
 ### Claims
 
-* [/gd abandon claim](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-abandon-claim)
+* [/gd abandon claim [identifier]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-abandon-claim)
 * [/gd abandon all](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-abandon-all)
-* [/gd abandon top](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-abandon-top)
+* [/gd abandon top [identifier]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-abandon-top)
 * [/gd buy blocks [numberOfBlocks]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-buy-blocks)
 * [/gd buy claim](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-buy-claim)
-* [/gd claim contract \<amount\> [direction]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-contract)
-* [/gd claim create \<radius\> [type]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-create)
-* [/gd claim expand \<amount\> [direction]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-expand)
-* [/gd claim farewell \<message\>](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-farewell)
-* [/gd claim greeting \<message\>](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-greeting)
+* [/gd claim contract \<amount\> [direction] [identifier]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-contract)
+* [/gd claim create \<radius\>|\<chunk\> [type]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-create)
+* [/gd claim expand \<amount\> [direction] [identifier]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-expand)
+* [/gd claim farewell \<message\> [identifer]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-farewell)
+* [/gd claim greeting \<message\> [identifer]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-greeting)
 * [/gd claim id <identifier>](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-id)
-* [/gd claim info [id]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-info)
+* [/gd claim info [identifier]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-info)
 * [/gd claim inherit](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-inherit)
-* [/gd claim investigate](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-investigate)
+* [/gd claim inspect [\<area\>|\<hide\>|\<hideall\>](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-inspect)
 * [/gd claim list [\<player\> [world]]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-list)
 * [/gd claim displayname [name]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-displayname)
 * [/gd claim rent create [\<rate\> [max_days]]|info|list|cancel](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-rent)
@@ -40,7 +40,7 @@ If using an identifier for another player, the format is `<playername>:<identifi
 * [/gd mode basic](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-mode-basic)
 * [/gd mode subdivide](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-mode-subdivide)
 * [/gd mode town](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-mode-town)
-* [/gd player info \<player\> \<world\>|\<player\>|[\<world\>]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-player-info)
+* [/gd player info \<player\> \<world\>|\<player\>|[world]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-player-info)
 * [/gd player transferblocks](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-player-transferblocks)
 * [/gd player trapped](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-player-trapped)
 * [/gd player unlockdrops](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-player-unlockdrops)
@@ -50,16 +50,16 @@ If using an identifier for another player, the format is `<playername>:<identifi
 ### Flags
 
 * [/gd flag debug](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-flag-debug)
-* [/gd flag claim [\<flag\> \<target\> \<value\> [\<contexts\>]]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-flag-claim)
-* [/gd flag definition \<preset:definition\> \<value\> [identifier]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-flag-definition)
-* [/gd flag group \<group\> [\<flag\> \<target\> \<value\> [<\contexts>]]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-flag-group)
-* [/gd flag player \<player\> [\<flag\> \<target\> \<value\> [<\contexts>]]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-flag-player)
+* [/gd flag claim [\<flag\> \<target\> \<value\> [contexts]]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-flag-claim)
+* [/gd flag definition \<preset:group\> \<definition\> \<value\> [identifier]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-flag-definition)
+* [/gd flag group \<group\> [\<flag\> \<target\> \<value\> [contexts]]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-flag-group)
+* [/gd flag player \<player\> [\<flag\> \<target\> \<value\> [contexts]]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-flag-player)
 * [/gd flag reset](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-flag-reset)
 
 ### Options
-* [/gd option claim [\<option\> \<value\> [\<contexts\>]]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-option-claim)
-* [/gd option group \<group\> [\<option\> \<value\> [\<contexts\>]]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-option-group)
-* [/gd option player \<player\> [\<option\> \<value\> [\<contexts\>]]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-option-player)
+* [/gd option claim [\<option\> \<value\> [contexts]]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-option-claim)
+* [/gd option group \<group\> [\<option\> \<value\> [contexts]]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-option-group)
+* [/gd option player \<player\> [\<option\> \<value\> [contexts]]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-option-player)
 
 ### Trust  
 
@@ -78,12 +78,12 @@ Note: Use `public` if you want to trust all users.
 ### Admin
 
 * [/gd abandon world [world]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-abandon-world)
-* [/gd ban [hand | \<type\> \<target\> [\<message\>]]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-ban)
-* [/gd claim clear \<target\> [\<claim\> [\<world\>]]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-clear)
+* [/gd ban [hand | \<type\> \<target\> [message]]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-ban)
+* [/gd claim clear \<target\> [identifier]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-clear)
 * [/gd claim ignore](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-ignore)
 * [/gd claim restore](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-restore)
 * [/gd claim schematic \<create|delete\> <name>](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-schematic)
-* [/gd delete claim](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-delete-claim)
+* [/gd delete claim [identifier]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-delete-claim)
 * [/gd delete all <player> [world]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-delete-all)
 * [/gd delete alladmin [world]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-delete-alladmin)
 * [/gd mode admin](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-mode-admin)
@@ -91,8 +91,9 @@ Note: Use `public` if you want to trust all users.
 * [/gd permission group \<group\> [\<permission\> \<value\>]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-permission-group)
 * [/gd permission player \<player\> [\<permission\> \<value\>]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-permission-player)
 * [/gd player adjustbonusblocks \<player\> \<amount\> [world]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-player-adjustbonusblocks)
-* [/gd player setaccruedblocks \<player\> \<amount\> [\<world\>]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-player-setaccruedblocks)
-* [/gd debug \<on\>\<off\>\<record\>\<paste\> [\<player\>]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-debug)
+* [/gd player adjustbonusblocksall \<amount\>](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-player-adjustbonusblocksall)
+* [/gd player setaccruedblocks \<player\> \<amount\> [world]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-player-setaccruedblocks)
+* [/gd debug \<on\>\<off\>\<record\>\<paste\> [player]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-debug)
 * [/gd reload](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-reload)
 * [/gd unban [hand | \<type\> \<target\>]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-unban)
 
@@ -186,11 +187,11 @@ ___
 Toggles parent claim inherit mode
 
 ___
-#### `/gd claim investigate`
-**Aliases**: `claiminvestigate`  
+#### `/gd claim inspect`
+**Aliases**: `claiminspect`  
 **Arguments**: `[area|hide|hideall]`  
 
-Investigates the target block player is looking at or nearby claims.
+Inspects the target block player is looking at or nearby claims.
 
 ___
 #### `/gd claim list`
@@ -324,7 +325,7 @@ Gets/Sets claim flags in the claim you are standing in.
 ___
 #### `/gd flag definition`
 **Aliases**: `cf`  
-**Arguments**: `<preset:definition> <value> [identifier]`  
+**Arguments**: `<preset:group> <definition> <value> [identifier]`  
 
 Sets claim flag definitions in the claim you are standing in or claim identifier.
 
@@ -471,6 +472,13 @@ ___
 **Arguments**: `<player> <amount> [world]`  
 
 Adds or subtracts bonus claim blocks for a player
+
+___
+#### `/gd player adjustbonusblocksall`
+**Aliases**: `adjustbonusblocksall`  
+**Arguments**: `<amount>`  
+
+Adjusts bonus claim block total for all online players by amount specified.
 
 ___
 #### `/gd player setaccruedblocks`
