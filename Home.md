@@ -1,7 +1,8 @@
-[Chinese(Simplified)](https://translate.google.com/translate?hl=&sl=auto&tl=zh-CN&u=https%3A%2F%2Fgithub.com%2Fbloodmc%2FGriefDefender%2Fwiki&sandbox=1) -
-[Chinese(Traditional)](https://translate.google.com/translate?hl=&sl=auto&tl=zh-TW&u=https%3A%2F%2Fgithub.com%2Fbloodmc%2FGriefDefender%2Fwiki) -
+[Chinese(Simplified)](https://translate.google.com/translate?sl=auto&tl=zh-CN&u=https://github.com/bloodmc/GriefDefender/wiki) -
+[Chinese(Traditional)](https://translate.google.com/translate?sl=auto&tl=zh-TW&u=https://github.com/bloodmc/GriefDefender/wiki) -
 [French](https://translate.google.com/translate?sl=auto&tl=fr&u=https://github.com/bloodmc/GriefDefender/wiki) -
 [German](https://translate.google.com/translate?sl=auto&tl=de&u=https://github.com/bloodmc/GriefDefender/wiki) -
+[Italian](https://translate.google.com/translate?sl=auto&tl=it&u=https://github.com/bloodmc/GriefDefender/wiki) -
 [Polish](https://translate.google.com/translate?sl=auto&tl=pl&u=https://github.com/bloodmc/GriefDefender/wiki) -
 [Russian](https://translate.google.com/translate?sl=auto&tl=ru&u=https://github.com/bloodmc/GriefDefender/wiki) -
 [Spanish](https://translate.google.com/translate?sl=auto&tl=es&u=https://github.com/bloodmc/GriefDefender/wiki)
