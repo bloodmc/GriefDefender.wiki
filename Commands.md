@@ -26,7 +26,7 @@ If using an identifier for another player, the format is `<playername>:<identifi
 * [/gd claim id <identifier>](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-id)
 * [/gd claim info [identifier]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-info)
 * [/gd claim inherit](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-inherit)
-* [/gd claim inspect [\<area\>|\<hide\>|\<hideall\>](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-inspect)
+* [/gd claim inspect [\<area\>|\<hide\>|\<hideall\>]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-inspect)
 * [/gd claim list [\<player\> [world]]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-list)
 * [/gd claim displayname [name]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-displayname)
 * [/gd claim rent create [\<rate\> [max_days]]|info|list|cancel](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-rent)
