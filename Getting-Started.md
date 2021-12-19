@@ -73,13 +73,16 @@ If you want to switch to database storage, you can choose an available database 
 ### Economy Mode
 :warning: Before enabling economy mode, make sure to test on a TEST server to make sure all settings are working properly. :warning:
 
-GD allows players to accrue claim blocks by default which is used to create claims.  If you want all claim creations to use economy directly instead of claim blocks then set `economy-mode` to `true` in `global.conf`.  
+By default, GD allows players to accrue claim blocks to be used for claim creation.  
+However, If you want all claims created to use economy directly instead of claim blocks then set `economy-mode` to `true` in `global.conf`.  
+With `economy-mode` turned on, all claim creations will prompt players with a confirmation of claim cost. Once confirmed, the funds will be taken from the player account.  
+If you want to bypass these confirmations, set the permission `griefdefender.user.claim.economy.create-confirm` to `false`.
 
 After this setting is turned on, open up `options.conf` and configure the following options to a value greater than `0`
 * `economy-block-cost`  
 * `economy-sell-return` 
 
-Note: If you want to use the `/buyclaimblocks` or  `/sellclaimblocks` commands then you MUST configure the above as well.  
+Note: If you want to use the `/buyclaimblocks` or  `/sellclaimblocks` commands then you MUST configure the above 2 options as well. These commands do not require `economy-mode` to be turned on.  
  
 ### Permissions
 
