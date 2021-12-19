@@ -133,3 +133,7 @@ Repeat steps 5-7 for each claim you wanted joined to claimgroup.
 Once this is complete, setup your flags in any claim joined to claimgroup. All claims in claimgroup will share flags.
 
 Note: Unjoining a claim from a claimgroup will revert the claim back to its local flags.
+
+## 15. How do Geyser players confirm commands?  
+
+They can use the command `/gdconfirm`
