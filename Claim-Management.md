@@ -1,4 +1,4 @@
-GriefDefender is a plugin that provides self-service region protection functionality, giving you additional options to fine tune aspects such as door, chest, and build permissions for users or groups of users! Below some basic instructions for claim management for more fine tuned control over your claims check out the [Flags page](https://github.com/bloodmc/GriefDefender/wiki/Flags).
+GriefDefender is a plugin that provides self-service region protection functionality, giving you additional options to fine tune aspects such as door, chest, and build permissions for users or groups of users! Below some basic instructions for claim management for more fine tuned control over your claims check out the [Flag Definition page](https://github.com/bloodmc/GriefDefender/wiki/Flag-Definitions-GUI).
 
 All the examples are with the defaults at the time of writing this in mind.
 
