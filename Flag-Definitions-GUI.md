@@ -1100,6 +1100,7 @@ Flag Definition                                  | Default Value | Description |
 ```lighter``` | false | Controls whether a player can use flint and steel.
 ```mushroom-growth``` | true | Controls whether mushrooms can grow.
 ```mycelium-spread``` | true | Controls whether mycelium can spread.
+```painting-damage``` | false | Controls whether players can break paintings.
 ```pvp``` | true | Controls whether PvP combat is allowed.
 ```ride``` | false | Controls whether vehicles(including animals), not owned by the player, can be mounted.
 ```sign-use``` | true | Controls whether players can use signs.
