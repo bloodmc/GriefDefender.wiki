@@ -26,7 +26,6 @@ See https://luckperms.net/wiki/Default-Groups
 | griefdefender.user.claim.command.abandon.town | Allows to abandon town claims |
 | griefdefender.user.claim.command.abandon-all | Allows to abandon all claims |
 | griefdefender.user.claim.command.abandon-top-level  | Allows to abandon a claim and all its subdivisions |
-| griefdefender.user.claim.command.ban-item | Allows to ban items in claims |
 | griefdefender.user.claim.command.basic-mode  | Allows to use basic claim shovel mode |
 | griefdefender.user.claim.command.bank | Allows to use claim bank |
 | griefdefender.user.claim.command.buy | Allows to buy a claim (Requires economy plugin) |
@@ -56,7 +55,6 @@ See https://luckperms.net/wiki/Default-Groups
 | griefdefender.user.claim.command.town-mode | Allows to use town shovel mode |
 | griefdefender.user.claim.command.transfer  | Allows to transfer own claims |
 | griefdefender.user.claim.command.trapped | Teleports the player to a safe location if stuck and unable to build |
-| griefdefender.user.claim.command.unban-item | Allows to unban items in claims |
 | griefdefender.user.claim.command.unlock-drops | Allows other players to pickup any items dropped from death |
 | griefdefender.user.claim.command.worldedit-claim | Allows to use a worldedit selection to create a claim. |
 | griefdefender.user.claim.create.base  | Allows to create a basic claim |
@@ -144,7 +142,7 @@ _*See [Flag Definitions GUI](https://github.com/bloodmc/GriefDefender/wiki/Flag-
 | griefdefender.admin.bypass.override.limit | Allows bypass of claim creation limit restrictions |
 | griefdefender.admin.claim.command.adjust-claim-blocks | Allows to edit amount of bonus claim blocks |
 | griefdefender.admin.claim.command.admin-mode | Allows to use admin claim shovel mode |
-| griefdefender.admin.claim.command.ban | Allows to ban target id from all usage |
+| griefdefender.admin.claim.command.ban | Allows to ban or unban an item, block, or entity id from all usage |
 | griefdefender.admin.claim.command.clear | Allows to clear entities within one or more claims |
 | griefdefender.admin.claim.command.schematic | Allows to manage claim schematics |
 | griefdefender.admin.claim.command.debug | Allows to use GDdebug |
