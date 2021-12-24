@@ -5,6 +5,9 @@ GriefDefender now supports WECUI!
 In order to use WECUI, the following is required to be installed  
 
 **Client** 
+
+***1.18+***  
+Pending PR https://github.com/EngineHub/WorldEditCUI/pull/53
  
 ***1.14+***  
 * WECUI (Fabric Version) - [Download](https://github.com/mikroskeem/WorldEditCUI#installation) 
