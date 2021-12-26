@@ -76,12 +76,6 @@ GriefDefender uses a configuration format known as [HOCON](https://github.com/li
 4. At the top, click Import.
 5. Find the file and open it.  
 
-#### Syntax validator  
-
-It is very important that you validate any changes you make to GD's configuration files as breaking it will prevent GD from booting properly.  
-To validate any configuration changes, use https://hocon-playground.herokuapp.com/  
-To use, simply copy your entire config file text to the left-side and the right-side will show any corrections it made.  
-
 <details>
   <summary>Hocon NPP lang</summary>
 
@@ -152,6 +146,13 @@ To use, simply copy your entire config file text to the left-side and the right-
 </NotepadPlus>
 ```
 </details>
+
+
+#### Syntax validator  
+
+It is very important that you validate any changes you make to GD's configuration files as breaking it will prevent GD from booting properly.  
+To validate any configuration changes, use https://hocon-playground.herokuapp.com/  
+To use, simply copy your entire config file text to the left-side and the right-side will show any corrections it made.  
 
 
 ### Language
