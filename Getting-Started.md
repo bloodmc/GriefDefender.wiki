@@ -148,13 +148,6 @@ GriefDefender uses a configuration format known as [HOCON](https://github.com/li
 </details>
 
 
-#### Syntax validator  
-
-It is very important that you validate any changes you make to GD's configuration files as breaking it will prevent GD from booting properly.  
-To validate any configuration changes, use https://hocon-playground.herokuapp.com/  
-To use, simply copy your entire config file text to the left-side and the right-side will show any corrections it made.  
-
-
 ### Language
 
 GD supports the following languages : `de_DE, en_US, es_ES, fr_FR, it_IT, pl_PL, ru_RU, tr_TR, zh_CN, zh_HK`
