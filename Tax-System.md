@@ -14,8 +14,8 @@ By default, claim owners are charged a flat rate of `0.1` in currency per block 
 For ex. A claim that is 10x10 would be charged `0.1 * 100` which would be a total of `10`.  
 You can configure this rate for all users by adjusting `tax-rate` in `options.conf` under `default-user-options`.  
 
-Note: 2D claims are only charged length x width. Height is not included.  
-Note: 3D claims are charged length x width x height.  
+Note: 2D claims are only charged `length * width`. Height is not included.  
+Note: 3D claims are charged `length * width * height`.  
 
 ### Tax past due  
 If a claim owners fails to pay his/her taxes then the GD will freeze the claim.  
@@ -27,6 +27,14 @@ This setting can be adjusted by changing `tax-expiration` in `options.conf` unde
 If a claim owner fails to pay their taxes after configured setting `tax-expiration` then GD will start a countdown to delete the claim.  
 By default, this occurs 7 days after a claim is past due and frozen.  
 This setting can be adjusted by changing `tax-expiration-days-keep` which is the amount, in days, to prevent a claim from being deleted after frozen.   
+
+### Tax command  
+
+#### `/gd claim tax`
+**Arguments**: `balance|force|pay <amount>]`  
+Used to manage taxes of a claim.  
+Note: The argument `force` allows an admin to pay a claim's tax balance for another player.  
+Note: Requires economy plugin.
 
 
 ### Adjusting options for specific users 
