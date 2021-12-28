@@ -32,6 +32,7 @@ If using an identifier for another player, the format is `<playername>:<identifi
 * [/gd claim rent create [\<rate\> [max_days]]|info|list|cancel](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-rent)
 * [/gd claim setspawn](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-setspawn)
 * [/gd claim spawn](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-spawn)
+* [/gd claim tax [balance|force|pay \<amount>]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-tax)
 * [/gd claim transfer [player]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-transfer)
 * [/gd claim we](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-we)
 * [/gd claimgroup admin [\<join\>|\<unjoin\>|\<create\>|\<delete\>]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claimgroup-admin)
@@ -222,6 +223,14 @@ ___
 **Aliases**: `claimspawn`  
 
 Teleports you to claim spawn, if available.
+
+___
+#### `/gd claim tax`
+**Arguments**: `balance|force|pay <amount>]`  
+Used to manage taxes of a claim.  
+Note: The argument `force` allows an admin to pay a claim's tax balance for another player.  
+Note: Requires economy plugin.
+
 
 ___
 #### `/gd claim transfer`
