@@ -122,7 +122,7 @@ Option                                           | Default Value | Description |
 ```griefdefender.player-keep-inventory``` | undefined | Used to determine if a player can keep inventory after death in a claim.
 ```griefdefender.player-keep-level``` | undefined | Used to determine if a player can keep their level after death in a claim.
 ```griefdefender.player-teleport-cost``` | undefined | Used to determine the cost to teleport a player to a new location.
-```griefdefender.player-teleport-delay``` | 0.0 | Used to determine the delay before teleporting a player to a new location.
+```griefdefender.player-teleport-delay``` | 0.0 | Used to determine the delay, in seconds, before teleporting a player to a new location.
 ```griefdefender.player-walk-speed``` | -1.0 | Used to set a player's walk speed in a claim.  Note: (-1 = undefined)
 ```griefdefender.spawn-limit``` | 0 | The limit of entity spawns a claim can have.
 
