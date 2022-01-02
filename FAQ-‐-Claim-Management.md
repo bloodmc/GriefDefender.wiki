@@ -1,9 +1,6 @@
 ## 1. How do allow all users to create claims for free?**
 
-Set meta `griefdefender.initial-blocks` to a high value such as `999999999`.  
-
-See https://github.com/bloodmc/GriefDefender/wiki/Options-(Meta)#luckperms.  
-You should also disable `claim-block-task` under claim category in `global.conf` so players do not accrue claim blocks.  
+Set `requires-claim-blocks` to `false` in `global.conf` within claim `creation-settings` section.  
 
 ## 2. How do I transfer a claim to another player for free?**
 
