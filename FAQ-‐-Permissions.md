@@ -1,4 +1,4 @@
-## 1. How do I grant a specific group builder trust to ALL claims globally?
+## 1. How do I grant a specific group trust to ALL claims globally?
 
 Simply apply one of the following trust permissions to luckperms group
 
