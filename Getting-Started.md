@@ -157,6 +157,8 @@ To change the lang, open `global.conf` and under `message` category change `loca
 
 ### Storage
 
+:warning: If specifying port in `address` surround with quotes or GD will not load. :warning:  
+
 GD uses hocon file storage by default. This does not affect performance as all file data is loaded into memory at startup.  
 If you want to switch to database storage, you can choose an available database option in `storage.conf` found within the plugins config folder.  
 
