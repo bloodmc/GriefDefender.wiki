@@ -277,6 +277,11 @@ ___
 Switches the shovel tool to subdivision mode, used to subdivide your claims
 
 ___
+#### `/gd mode town`
+**Aliases**: `modetown`
+
+Switches the shovel tool back to town claims mode.
+___
 #### `/gd player info`
 **Arguments**: `<player> <world>|<player>|[<world>]`  
 
