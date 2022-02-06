@@ -1,10 +1,9 @@
-If you want to have a quickstart, apply ```griefdefender.user.*``` to your players and both ```griefdefender.user.*``` and ```griefdefender.admin.*``` to your staff/admins.
-
-It is recommended to use the base permission nodes above, and if you want a more fine control read all permissions below and deny accordingly.
+Grant ```griefdefender.user.*``` to your players and both ```griefdefender.user.*``` and ```griefdefender.admin.*``` to your staff/admins then deny permissions you do NOT want.  
 
 ### IMPORTANT
 :warning:  
 
+If you do NOT grant the permission nodes above and instead grant singular permission nodes, you will not be supported as this goes against our recommendation.  
 If you alter any admin permissions while in-game, make sure you run `/gdreload` as GD caches various permissions for performance gains.  
 Wildcard permission ```*``` is currently not supported. Use ```griefdefender.user.*``` and ```griefdefender.admin.*``` for admins instead. 
  
