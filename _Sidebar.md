@@ -19,6 +19,7 @@
 * [**Debugging**](https://github.com/bloodmc/GriefDefender/wiki/Debugging)
 * [**Flags**](https://github.com/bloodmc/GriefDefender/wiki/Flags)
 * [**Global Config**](https://github.com/bloodmc/GriefDefender/wiki/Global-Config)
+* [**Optimizations**](https://github.com/bloodmc/GriefDefender/wiki/Optimizations)
 
 ### Plugin hooks
 * [**GDHooks**](https://github.com/bloodmc/GriefDefender/wiki/GDHooks)
