@@ -5,7 +5,7 @@ There four different types of trust: Accessors, Builders, Containers, and Manage
 | --------- | ----------- |
 | `<player>`| The player to trust. |
 | `<group>` | The group to trust. Note: If you want to trust everyone, use `public`. |
-| `<type>`  | The type of trust [none, accessor, resident, builder, container, manager]. Note: If you want to remove trust, use `none`. <br>*None*: `Revokes a player/group's access to your claim`<br>*Accessor*: `Grants a player/group access to interact with all blocks except inventory`<br>*Resident*: `Grants a player/group ability to create claims, includes accessor trust.`<br>*Container*: `Grants a player/group access to interact with all blocks including inventory, includes accessor trust.`<br>*Builder*: `Grants a player/group edit access to everything above, except Resident, including ability to place and break blocks`<br>*Manager*: `Grants a player/group access to all of the above including ability to modify claim`  |
+| `<type>`  | The type of trust [none, accessor, resident, builder, container, manager]. Note: If you want to remove trust, use `none`. <br>*None*: `Revokes a player/group's access to your claim`<br>*Accessor*: `Grants a player/group access to interact with all blocks except inventory`<br>*Resident*: `Grants a player/group ability to create claims, includes accessor trust.`<br>*Container*: `Grants a player/group access to interact with all blocks including inventory, includes accessor trust.`<br>*Builder*: `Grants a player/group access to everything above, except Resident, including ability to place and break blocks`<br>*Manager*: `Grants a player/group access to all of the above including ability to modify claim`  |
 
 ### Trust Player
 **Command**: `/gd trust player <player> <type>`  
