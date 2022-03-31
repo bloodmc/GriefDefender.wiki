@@ -191,3 +191,4 @@ _*See [Flag Definitions GUI](https://github.com/bloodmc/GriefDefender/wiki/Flag-
 | --------- | ----------- |
 | griefdefender.user.command.help | Allows to you the view the help |
 | griefdefender.user.chat.capture | Allows to record chat in command GUI's |
+| griefdefender.login.inventory-gui | Sets user or group to use the Inventory GUI on login |
