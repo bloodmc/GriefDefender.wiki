@@ -1825,12 +1825,12 @@ With GD 2.0, all flag definitions can be applied to two types of players : PUBLI
 
 ### Permissions  
 
-The following permission controls the user's ability to see flag definitions in GUI  
+The following permission controls the user's ability to toggle flag definitions in GUI  
 `griefdefender.user.custom.flag.<preset>.<group>.<flagname>`
 
-As an example, lets assume you want to deny user access to see the `damage-animals` flag in GUI.  
+As an example, lets assume you want to deny user access to toggle the `damage-animals` flag in GUI.  
 You would enter the following in LuckPerms  
-`/lp group <groupname> permission set griefdefender.user.custom.flag.user.damage-animals false`
+`/lp group <groupname> permission set griefdefender.user.custom.flag.minecraft.user.damage-animals false`
 
 ### Flag Values
 
