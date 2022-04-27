@@ -6,6 +6,7 @@
 * [**Claim Types**](https://github.com/bloodmc/GriefDefender/wiki/Claim-Types)
 * [**Commands**](https://github.com/bloodmc/GriefDefender/wiki/Commands)
 * [**Custom Alias**](https://github.com/bloodmc/GriefDefender/wiki/Custom-Alias-Creation)
+* [**GUI**](https://github.com/bloodmc/GriefDefender/wiki/GUI)
 * [**Flags Definitions/GUI**](https://github.com/bloodmc/GriefDefender/wiki/Flag-Definitions-GUI)
 * [**Options**](https://github.com/bloodmc/GriefDefender/wiki/Options)
 * [**Permissions**](https://github.com/bloodmc/GriefDefender/wiki/Permissions)
