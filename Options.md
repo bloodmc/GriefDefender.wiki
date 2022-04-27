@@ -45,6 +45,20 @@ Reset all users accrued claimblocks
 Reset all users bonus claimblocks  
 `/lp bulkupdate users delete "permission ~~ meta.griefdefender\\.bonus-blocks.%"`  
 
+### Useful LP DB queries  
+Note: Change table prefix if not using default `luckperms`
+
+List all user accrued blocks
+```sql
+SELECT B.username, REGEXP_REPLACE(A.permission, '[^0-9]+', '') FROM luckperms_user_permissions A LEFT JOIN luckperms_players B ON A.uuid=B.uuid WHERE permission LIKE '%accrued-blocks%'
+```
+
+List all user bonus blocks
+```sql
+SELECT B.username, REGEXP_REPLACE(A.permission, '[^0-9]+', '') FROM luckperms_user_permissions A LEFT JOIN luckperms_players B ON A.uuid=B.uuid WHERE permission LIKE '%bonus-blocks%'
+```
+
+
 See https://luckperms.net/wiki/Prefixes,-Suffixes-&-Meta and https://luckperms.net/wiki/Meta-Commands for more information on how to use it directly in LuckPerms
 
 ## Global Options
