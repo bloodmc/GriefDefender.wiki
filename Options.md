@@ -2,6 +2,9 @@ Options, also known as Meta, are a way to configure plugins using player/group c
 
 Default values can be changed in `options.conf`, for finer control continue reading below.
 
+## Configuration  
+See [Option Config](https://github.com/bloodmc/GriefDefender/wiki/Configuration#options)  
+
 ## Built-in Commands
 
 Options support the same format as flags  
@@ -157,55 +160,3 @@ Option                                           | Default Value | Description |
 ```griefdefender.player-teleport-delay``` | 0.0 | Used to determine the delay, in seconds, before teleporting a player to a new location.
 ```griefdefender.player-walk-speed``` | -1.0 | Used to set a player's walk speed in a claim.  Note: (-1 = undefined)
 ```griefdefender.spawn-limit``` | 0 | The limit of entity spawns a claim can have.
-
-## Option Config  
-On server startup, GD will generate a file named `options.conf` which will have various settings to manage options.  
-
-### Default Options  
-The default options section `default-options` controls the default transient meta values that GD will set in LP at server startup.  
-There are 4 subsections within this section.  
-
-| Variable | Description | Default Value |
-| --------- | ----------- | ----------- |
-| default-user-options | The default user options for all players. <br />Note: Setting default claim type options will override this. | [ ] |
-| default-user-basic-options | The default options applied to users for basic claims. <br />Note: These options override default global options. | [ ] |
-| default-user-subdivision-options | The default options applied to users for subdivisions. <br />Note: These options override default global options. | [ ] |
-| default-user-town-options | The default options applied to users for towns. <br />Note: These options override default global options. | [ ] |
-
-### Option Control  
-The option control section lets you enable/disable option functionality. By default, all player/pvp and spawn options are disabled. To enable this functionality, you will need to set the corresponding option to true.  
-
-Here are the delivered options that can be controlled  
-```
-option-control {
-    player-command-enter=false
-    player-command-exit=false
-    player-deny-flight=false
-    player-deny-godmode=false
-    player-deny-hunger=false
-    player-fly-speed=false
-    player-gamemode=false
-    player-health-regen=false
-    player-keep-inventory=false
-    player-keep-level=false
-    player-teleport-delay=false
-    player-walk-speed=false
-    player-weather=false
-    pvp=false
-    pvp-combat-command=false
-    pvp-combat-teleport=false
-    pvp-combat-timeout=false
-    spawn-limit=false
-}
-```
-
-### Vanilla fallback values  
-This section is currently only used for player fly and walk default speeds. If your server uses a different default value, you can adjust it here.  
-
-The delivered defaults are  
-```
-vanilla-fallback-values {
-    player-fly-speed="0.1"
-    player-walk-speed="0.2"
-}
-```
