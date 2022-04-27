@@ -1,8 +1,9 @@
 ## GUI
 
-GriefDefender provides a Chat and Inventory GUI for players.  
+GriefDefender provides a [Chat](#Chat) and [Inventory](#Inventory) GUI for players.  
 Both GUI's can be accessed by executing the command `/gd`.  
 Use `/claimgui` to toggle between GUI's.  
+To default players to inventory GUI on login, grant the permission `griefdefender.login.inventory-gui` to them.  
 
 
 ## Chat  
@@ -120,4 +121,26 @@ If trusting a group, you will be required to enter a group name in the format `g
 
 
 ## Inventory  
+
+The inventory GUI was designed for bedrock and controller players who are unable to click chat.  
+To access the inventory GUI, make sure you are in the right GUI mode by using `/claimgui`.  
+Note: Players that default to inventory GUI on login can ignore usage of `/claimgui` unless they want to switch to Chat GUI temporarily.  
+
+
+![Inventory Main Menu](https://i.imgur.com/dgO8OON.png)  
+
+This screen presents the player with 5 icons  : Claim, Command, Flag, Player, Wiki.  
+
+Clicking the `golden shovel` icon will load the claim menu  
+
+![Claim](https://i.imgur.com/JFxoyqJ.png)  
+
+The available icons work as follows  
+
+`ABANDON` - Abandon claim player is in.  
+`CREATE` - Creates a claim in chunk player is in.  
+`INFO` - Loads the claiminfo inventory menu.  
+`LIST` - Loads the claimlist inventory menu.  
+`DEBUG` - Debugs the current claim user is in.  
+Note: The debug icon is for admins only.  
 
