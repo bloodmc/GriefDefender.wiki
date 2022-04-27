@@ -179,6 +179,77 @@ The following icon flags are available to use with an icon
 `HIDE_DYE` - Controls whether to show dyes.  
 
 
+### Options  
+
+The `options.conf` file controls all default claim and player settings.  
+
+
+#### Default Options   
+
+`default-user-basic-options` - Controls min/max claim size limits for basic claims.  
+The default min basic limit is `5x5x5`.  
+Note: Y is not used unless claim is a 3D claim.  
+Note: A value of `0` means no limit.  
+
+
+`default-user-subdivision-options` - Controls min/max claim size limits for subdivision claims.  
+The default min subdivision limit is `5x5x5`.  
+The default max subdivision limit is `1000x0x1000` where `0` represents no limit in height.  
+Note: Y is not used unless claim is a 3D claim.  
+Note: A value of `0` means no limit.  
+
+
+`default-user-town-options` - Controls min/max claim size limits for basic claims.  
+The default town limit is `32x32x32`.  
+Note: Y is not used unless claim is a 3D claim.  
+Note: A value of `0` means no limit.  
+
+
+`default-user-options` - Controls default player options such as `player-deny-flight` in claims.  
+Note: Applying an option to a specific claim type section as shown above will override the option in this section.  
+
+#### Option Control  
+The option control section lets you enable/disable option functionality. By default, all player/pvp and spawn options are disabled. To enable this functionality, you will need to set the corresponding option to true.  
+
+Here are the delivered options that can be controlled  
+```
+option-control {
+    player-command-enter=false
+    player-command-exit=false
+    player-deny-flight=false
+    player-deny-godmode=false
+    player-deny-hunger=false
+    player-fly-speed=false
+    player-gamemode=false
+    player-health-regen=false
+    player-keep-inventory=false
+    player-keep-level=false
+    player-teleport-cost=false
+    player-teleport-delay=false
+    player-walk-speed=false
+    player-weather=false
+    pvp=false
+    pvp-combat-command=false
+    pvp-combat-teleport=false
+    pvp-combat-timeout=false
+    pvp-item-drop-lock=false
+    raid=false
+    spawn-limit=false
+}
+```
+
+#### Vanilla fallback values  
+This section is currently only used for player fly and walk default speeds. If your server uses a different default value, you can adjust it here.  
+
+The delivered defaults are  
+```
+vanilla-fallback-values {
+    player-fly-speed="0.1"
+    player-walk-speed="0.2"
+}
+```
+
+
 ### Storage  
 
 The `storage.conf` file controls GriefDefender storage settings.  
