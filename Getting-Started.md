@@ -151,7 +151,7 @@ To change the lang, open `global.conf` and under `message` category change `loca
 
 ### Storage
 
-:warning: All player block data is stored in LuckPerms as meta. Use `/lp editor` to view current data. :warning:   
+:warning: All player accrued/bonus block data is stored in LuckPerms as meta. Use `/lp editor` to view current data. :warning:   
 
 #### File  
 
