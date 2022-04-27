@@ -155,8 +155,8 @@ An example of how to block items from being checked by GD is as shown
 # PvP
 | Variable | Description | Default Value |
 | --------- | ----------- | ----------- |
+| allow-fly | Whether flying is allowed during PvP. | false |
 | combat-logout | Whether players should be killed if they logout while in pvp combat. | false |
-| combat-timeout | How long combat is considered to continue after the most recent damage. | 15 |
 | enabled | Whether pvp protection is enabled for players. <br />Note: Turnings this off disables all PvP functionality in GriefDefender. | true |
 
 # Town
