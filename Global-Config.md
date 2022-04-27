@@ -23,14 +23,6 @@ GriefDefender allows for modular enabling. As per default configuration files ho
 * Portals: portal-use
 * Projectiles: projectile-impact-block, projectile-impact-entity
 
-# Ban
-| Variable | Description | Default Value |
-| --------- | ----------- | ----------- |
-| blocks | A map of banned block id's and messages | [ ] |
-| entities | A map of banned entity id's and messages | [ ] |
-| items | A map of banned item id's and messages | [ ] |
-
-Used to store a list of global banned blocks, entities, and items. Use the `/claimban` command to set.
 
 # Blacklist
 | Variable | Description | Default Value |
@@ -51,7 +43,7 @@ An example of how to block items from being checked by GD is as shown
 
 `block-break=["modID:itemID"]`
 
-# Claims
+# Claim
 | Variable | Description | Default Value |
 | --------- | ----------- | ----------- |
 | auto-chest-claim-block-radius | Radius used (in blocks) for auto-created claim when a chest is placed. Set to -1 to disable chest claim creation. | 4 |
@@ -101,12 +93,6 @@ An example of how to block items from being checked by GD is as shown
 | tax-system | Whether to enable the tax system for claims. Set to true to enable. | FALSE |
 | tax-transaction-log-limit | The amount of transactions to keep for history. | 60 |
 
-
-# GUI
-| Variable | Description | Default Value |
-| --------- | ----------- | ----------- |
-| chat-capture-idle-timeout | The idle timeout in seconds when a command GUI will stop capturing chat. | 15 |
-| command-input-idle-timeout | The idle timeout in seconds when a command GUI will stop waiting for player input. | 15 |
 
 # Message
 | Variable | Description | Default Value |
