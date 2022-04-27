@@ -144,12 +144,14 @@ GriefDefender uses a configuration format known as [HOCON](https://github.com/li
 
 ### Language
 
-GD supports the following languages : `de_DE, en_US, es_ES, fr_FR, it_IT, pl_PL, ru_RU, tr_TR, zh_CN, zh_HK`
+GD supports the following languages : `de_DE, en_US, es_ES, fr_FR, it_IT, pl_PL, pt_BR, ru_RU, tr_TR, zh_CN, zh_HK`
 
 The default language is `en_US`.  
 To change the lang, open `global.conf` and under `message` category change `locale="en_US"` to the language you want.  
 
 ### Storage
+
+:warning: All player block data is stored in LuckPerms as meta. Use `/lp editor` to view current data. :warning:   
 
 #### File  
 
@@ -196,6 +198,7 @@ For example, if you want to use mysql, you would set this value to `mysql`.
 5. Set `username` to DB username.  
 6. Set `password` to DB password.  
 7. Adjust any other settings as needed.  
+
 
 
 ### Economy Mode
