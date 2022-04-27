@@ -280,6 +280,44 @@ Note: Unjoining a claim from a group will cause the claim to use its local permi
 To get general information about claims use `/claiminfo` while standing in them. Hover over things to find various details you can change directly without entering any commands.
 There are also commands to change the claim name, greeting, and farewell.  
 
+![Claiminfo Details](https://i.imgur.com/6erpZLa.png)
+
+Field                              | Description |
+-----------------------------------|-------------|
+```Type```| The type of claim. <br />Note: 2D claim types protect bedrock to sky by default. <br />Note: 3D claim types include height (Y axis) and only protect the area selected at time of claim creation.
+```ID```| The unique friendly claim identifier. See [Claim identifiers](#claim-identifiers)
+```Display Name```| The display name of claim. See [Claim Display Names](#claim-display-names). <br />Note: Display names support formatting, are not unique, and can be set to anything.
+```Owner```| The claim owner.
+```Claim Group```| The claim group this claim is part of. See [Claim Groups](#claim-groups)
+```Spawn```| The claim spawn users will teleport to when using claim teleport in GUI. 
+```Inherit```| Whether the claim inherits flag permissions from parent. <br />Note: Use `/claiminherit` to toggle value.
+```Expired```| Whether the claim has expired due to inactivity.
+```For Sale```| Whether the claim is currently up for sale.
+```Raid```| Whether the claim supports village raids.
+```Deny Messages```| Whether the claim shows protection denial messages.
+```Greeting```| The claim entry message of claim. <br />Note: Use `/claimgreeting <message>|clear|none`.
+```Farewell```| The claim exit message of claim. <br />Note: Use `/claimfarewell <message>|clear|none`.
+```Enter Title```| The claim enter title of claim. <br />Note: Use `/claimtitle enter main <title>|clear|none`.
+```Enter Subtitle```| The claim enter title of claim. <br />Note: Use `/claimtitle enter sub <title>|clear|none`.
+```Exit Title```| The claim exit title of claim. <br />Note: Use `/claimtitle exit main <title>|clear|none`.
+```Exit Subtitle```| The claim exit title of claim. <br />Note: Use `/claimtitle exit sub <title>|clear|none`.
+
+
+![Claiminfo Details](https://i.imgur.com/65dcUwY.png)
+
+Field                              | Description |
+-----------------------------------|-------------|
+```World```| The world name.
+```Area``` | The size of claim. <br />Note: 2D claims include x and z axis. <br />Note: 3D claims include x, y, and z axis.
+```Blocks```| The total amount of 2D or 3D blocks used by claim.
+```Created```| The date claim was created.
+```Last Active```| The last active date the claim owner was seen. <br />Note: This is used by claim cleanup task to determine if its time to delete claim based on inactivity.
+```UUID```| The claim unique identifier.
+```Lesser Boundary Corner```| The lesser boundary corner of claim.
+```Greater Boundary Corner```| The greater boundary corner of claim.
+```North Corners```| The north block corner positions of claim. <br />Note: If player has teleport access, clicking `NW`, or `NE` will teleport to north position. <br />Note: Teleporting to corners is useful if players want to resize claim using modification tool.
+```South Corners```| The south block corner positions of claim. <br />Note: If player has teleport access, clicking `SW`, or `SE` will teleport to south position. <br />Note: Teleporting to corners is useful if players want to resize claim using modification tool.
+
 
 ## Claim Entry Control
 
