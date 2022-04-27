@@ -48,14 +48,32 @@ Reset all users bonus claimblocks
 ### Useful LP DB queries  
 Note: Change table prefix if not using default `luckperms`
 
+
 List all user accrued blocks
 ```sql
 SELECT B.username, REGEXP_REPLACE(A.permission, '[^0-9]+', '') FROM luckperms_user_permissions A LEFT JOIN luckperms_players B ON A.uuid=B.uuid WHERE permission LIKE '%accrued-blocks%'
 ```
 
+
 List all user bonus blocks
 ```sql
 SELECT B.username, REGEXP_REPLACE(A.permission, '[^0-9]+', '') FROM luckperms_user_permissions A LEFT JOIN luckperms_players B ON A.uuid=B.uuid WHERE permission LIKE '%bonus-blocks%'
+```
+
+
+Reset ALL user accrued blocks  
+:warning:  This will wipe ALL user accrued block data. Use with caution.
+
+```sql
+DELETE FROM luckperms_user_permissions WHERE permission LIKE '%griefdefender\\\\.accrued-blocks%';
+```
+
+
+Reset ALL user bonus blocks  
+:warning:  This will wipe ALL user bonus block data. Use with caution.
+
+```sql
+DELETE FROM luckperms_user_permissions WHERE permission LIKE '%griefdefender\\\\.bonus-blocks%';
 ```
 
 
