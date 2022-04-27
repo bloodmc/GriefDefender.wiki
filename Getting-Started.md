@@ -33,20 +33,14 @@ All configuration files can be found in a folder called `GriefDefender` in your 
 ```
 config/
 └── GriefDefender/
-    ├── logs/
-    ├── worlds/
-    │   ├── minecraft/
-    │   │   ├── normal/
-    │   │   │   ├── world/
-    │   │   │   │   ├── ClaimData/
-    │   │   │   │   ├── SchematicData/
-    │   │   │   │   └── world.conf
-    │   │   │   └── dimension.conf
-    │   │   └── other...
-    │   └── 
+    ├── ...
+    ├── bans.conf
+    ├── claimnames.conf
     ├── flags.conf
     ├── global.conf
-    └── options.conf
+    ├── gui.conf
+    ├── options.conf
+    └── storage.conf
 ```
 
 You can change a number of settings in the [config file](https://github.com/bloodmc/GriefDefender/wiki/Global-Config). The file has detailed annotations that should make it clear what each option does. There are three types of configs:
@@ -157,10 +151,52 @@ To change the lang, open `global.conf` and under `message` category change `loca
 
 ### Storage
 
-:warning: If specifying port in `address` surround with quotes or GD will not load. :warning:  
+#### File  
 
 GD uses hocon file storage by default. This does not affect performance as all file data is loaded into memory at startup.  
-If you want to switch to database storage, you can choose an available database option in `storage.conf` found within the plugins config folder.  
+
+All file data will be stored in a folder called `GriefDefender` in your servers config or plugins directory.  
+
+```
+config/
+└── GriefDefender/
+    ├── claimgroups/
+    ├── lang/
+    ├── presets/
+    ├── snapshots/
+    ├── worlds/
+    │   ├── minecraft/
+    │   │   ├── normal/
+    │   │   │   ├── world/
+    │   │   │   │   ├── ClaimData/
+    │   │   │   │   ├── SchematicData/
+    │   │   │   │   └── world.conf
+    │   │   │   └── dimension.conf
+    │   │   └── other...
+    │   └── 
+    ├── bans.conf
+    ├── claimnames.conf
+    ├── flags.conf
+    ├── global.conf
+    ├── gui.conf
+    ├── options.conf
+    └── storage.conf
+```
+
+#### Database  
+
+:warning: If specifying port in `address` surround with quotes or GD will not load. :warning:  
+
+If you want to switch to database storage, do the following
+1. Open `storage.conf` file.  
+2. Change `storage-method` value to a supported database format.  
+For example, if you want to use mysql, you would set this value to `mysql`.
+3. Set `address` to DB address and port. Make sure to use quotes if specifying a port. Ex. `"localhost:1000"`  
+4. Set `database-name`. If this value is not changed, GD will create a database with name `griefdefender` if one does not exist.  
+5. Set `username` to DB username.  
+6. Set `password` to DB password.  
+7. Adjust any other settings as needed.  
+
 
 ### Economy Mode
 :warning: Before enabling economy mode, make sure to test on a TEST server to make sure all settings are working properly. :warning:
