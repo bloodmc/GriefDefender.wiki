@@ -133,4 +133,16 @@ Note: Unjoining a claim from a claimgroup will revert the claim back to its loca
 
 ## 15. How do Geyser players confirm commands?  
 
-They can use the command `/gdconfirm`
+They can use the command `/gdconfirm`  
+
+
+## 16. How do I prevent players from earning blocks while AFK?  
+
+1. Open `global.conf`.  
+2. Search for the following section  
+```
+# The minimum threshold of movement (in blocks) required to receive accrued claim blocks. (Default: 0)
+# Note: The claim block task runs every 5 minutes which is the time each player will get to move the required amount of blocks.
+claim-block-task-move-threshold=0
+```
+3. Set `claim-block-task-move-threshold` to the amount of blocks you want to require players to move every 5 minutes to not be considered AFK.  
