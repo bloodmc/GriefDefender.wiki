@@ -1,3 +1,21 @@
-Unlike GP where you had to set multiple flag commands for pixelmon manually, it is now highly recommended to make use of the new Flag Definition system. A flag definition combines 1 or more flag permissions into a single group which allows you to toggle all at once via GUI. Any flag definition entered in your `pixelmon.conf` will be accessible via the Flag GUI config by using `/cf` command in game. The main thing to keep in mind is all flags toggled in game will apply to claim only. However, the flags you set in config that use `gd_claim_default` or `gd_claim_override` contexts will be applied on server startup with the `default-value` you specify.  
+## Pixelmon
 
-See https://github.com/bloodmc/GriefDefenderDefinitions for latest pixelmon.conf file
+:warning:  GD Sponge requires Luckperms 5.3.98, and recent builds of Luckperms for Sponge only support Sponge API 8. Luckperms 5.3.98 can be found on Ore https://ore.spongepowered.org/Luck/LuckPerms/versions/5.3.98
+
+### Setup
+
+Install Pixelmon Flag Definition
+
+* https://raw.githubusercontent.com/bloodmc/GriefDefenderDefinitions/master/1.12.2/presets/pixelmon.conf
+
+  Right click on the page and select "Save as", save as pixelmon.conf in config/griefdefender/presets
+
+* https://raw.githubusercontent.com/bloodmc/GriefDefenderDefinitions/master/1.12.2/lang/presets/pixelmon/en_US.conf
+
+  Right click on the page and select "Save as", save as en_US.conf in config/griefdefender/lang/presets/pixelmon
+
+* After doing both, /gdreload
+
+* Execute command `/cf` and you should see a new preset named `pixelmon`. Click that to load and configure per claim as needed.  
+
+See https://github.com/bloodmc/GriefDefender/wiki/Flag-Definitions-GUI for more info on how to work with presets and default settings for flags.  
