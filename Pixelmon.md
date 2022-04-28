@@ -18,4 +18,6 @@ Install Pixelmon Flag Definition
 
 * Execute command `/cf` and you should see a new preset named `pixelmon`. Click that to load and configure per claim as needed.  
 
+Note: If you do not see the preset in GUI, make sure the files above end in `.conf`.  
+
 See https://github.com/bloodmc/GriefDefender/wiki/Flag-Definitions-GUI for more info on how to work with presets and default settings for flags.  
