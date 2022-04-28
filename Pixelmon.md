@@ -8,11 +8,11 @@ Install Pixelmon Flag Definition
 
 * https://raw.githubusercontent.com/bloodmc/GriefDefenderDefinitions/master/1.12.2/presets/pixelmon.conf
 
-  Right click on the page and select "Save as", save as pixelmon.conf in config/griefdefender/presets
+  Right click on the page and select "Save as", save as `pixelmon.conf` in config/griefdefender/presets
 
 * https://raw.githubusercontent.com/bloodmc/GriefDefenderDefinitions/master/1.12.2/lang/presets/pixelmon/en_US.conf
 
-  Right click on the page and select "Save as", save as en_US.conf in config/griefdefender/lang/presets/pixelmon
+  Right click on the page and select "Save as", save as `en_US.conf` in config/griefdefender/lang/presets/pixelmon
 
 * After doing both, /gdreload
 
