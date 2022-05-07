@@ -14,7 +14,18 @@ As GD makes heavy use of LP's `default` group, the following MUST be setup prope
 - The `default` group is NOT disabled. LP strongly recommends to never disable this group.  
 See https://luckperms.net/wiki/Default-Groups  
 
-:warning:  
+## LuckPerms
+
+### Useful MySQL DB queries
+
+#### Select all admin claim permissions
+:warning: Replace `minecraft` with LuckPerms DB name and `griefdefender` with GD DB name
+
+```sql
+SELECT * FROM minecraft.luckperms_group_permissions A, griefdefender.gd_claim_data B WHERE A.contexts LIKE CONCAT('%', BIN_TO_UUID(B.claim_uuid), '%') AND B.claim_type = 'admin'
+```
+
+
 
 # User Permissions
 
