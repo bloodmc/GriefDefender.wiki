@@ -2,6 +2,7 @@
 * [**Getting Started**](https://github.com/bloodmc/GriefDefender/wiki/Getting-Started)
 * [**Configuration**](https://github.com/bloodmc/GriefDefender/wiki/Configuration)
 * [**FAQ**](https://github.com/bloodmc/GriefDefender/wiki/FAQ)
+* [**Bedrock**](https://github.com/bloodmc/GriefDefender/wiki/Bedrock)
 * [**Claim Management**](https://github.com/bloodmc/GriefDefender/wiki/Claim-Management)
 * [**Claim Types**](https://github.com/bloodmc/GriefDefender/wiki/Claim-Types)
 * [**Commands**](https://github.com/bloodmc/GriefDefender/wiki/Commands)
