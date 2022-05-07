@@ -22,7 +22,9 @@ See https://luckperms.net/wiki/Default-Groups
 :warning: Replace `minecraft` with LuckPerms DB name and `griefdefender` with GD DB name
 
 ```sql
-SELECT * FROM minecraft.luckperms_group_permissions A, griefdefender.gd_claim_data B WHERE A.contexts LIKE CONCAT('%', BIN_TO_UUID(B.claim_uuid), '%') AND B.claim_type = 'admin'
+SELECT A.id, A.name, A.permission, A.value, A.server, A.world, A.expiry, A.contexts FROM minecraft.luckperms_group_permissions A, griefdefender.gd_claim_data B WHERE A.contexts LIKE CONCAT('%', BIN_TO_UUID(B.claim_uuid), '%') AND B.claim_type = 'admin'
+UNION
+SELECT * FROM minecraft.luckperms_group_permissions WHERE contexts LIKE CONCAT('%gd_claim_default":"admin"%')
 ```
 
 
