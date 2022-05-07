@@ -18,8 +18,9 @@ See https://luckperms.net/wiki/Default-Groups
 
 ### Useful MySQL DB queries
 
-#### Select all admin claim permissions
 :warning: Replace `minecraft` with LuckPerms DB name and `griefdefender` with GD DB name
+
+#### Select all admin claim permissions
 
 ```sql
 SELECT A.* FROM minecraft.luckperms_group_permissions A, griefdefender.gd_claim_data B WHERE A.contexts LIKE CONCAT('%', BIN_TO_UUID(B.claim_uuid), '%') AND B.claim_type = 'admin'
