@@ -41,7 +41,7 @@ This command supports the following arguments `hand | <type> <target> [worldname
 `[message]` - A ban message can be added to end of command which will be shown to player if interacting with a banned block, entity, or item.  
 
 
-# Blacklist
+### Blacklist
 | Variable | Description | Default Value |
 | --------- | ----------- | ----------- |
 | flag-id-blacklist | A list of id's ignored by flags. | [ ] |
