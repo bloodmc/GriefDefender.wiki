@@ -4,6 +4,7 @@ GriefDefender includes various configuration files for admins. The current avail
 
 ```
 bans.conf
+blacklist.conf
 claimnames.conf
 flags.conf
 global.conf
