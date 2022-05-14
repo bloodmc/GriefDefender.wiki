@@ -177,6 +177,7 @@ config/
     │   │   └── other...
     │   └── 
     ├── bans.conf
+    ├── blacklist.conf
     ├── claimnames.conf
     ├── flags.conf
     ├── global.conf
@@ -184,6 +185,13 @@ config/
     ├── options.conf
     └── storage.conf
 ```
+
+#### Blacklist  
+
+GriefDefender now delivers default blacklist settings for various noisy actions in the minecraft world in order to provide better performance out-of-the-box. When an item, block, or entity id is blacklisted, GriefDefender will ignore it when processed in an event. If you find an action not appearing in GD's debugger then it either is blacklisted or not properly firing an event. Make sure to review your `blacklist.conf` and remove any id's you do not want to blacklist for your server.  
+
+See https://github.com/bloodmc/GriefDefender/wiki/Configuration#blacklist for more info on how to configure.  
+
 
 #### Database  
 
