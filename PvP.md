@@ -11,16 +11,16 @@ To disable PvP on server, open `server.properties` and set `pvp` to false (On Sp
 1. Open `presets/minecraft.conf` in the GD config directory.
 2. Change `default-value=true` to `default-value=false` under the `pvp` definition
 3. Toggle the `pvp` definition to true in claims where pvp is wanted
-4. Optional: Move the `pvp` flag definition from USER to ADMIN in `minecraft.conf`
+4. Optional: Move the `pvp` flag definition from USER group to ADMIN group in `minecraft.conf`
 5. `/gdreload`
 
 ### Disable PvP for a specific player
 
-1. Run command `/cfp <player> entity-damage player false context[source=player, override=global]` 
+1. Run command `/cfp <player> entity-damage player false source=player`
 
 ### Disable PvP for a specific group of users
 
-1. Run command `/cfg <group> entity-damage player false context[source=player, override=global]` 
+1. Run command `/cfg <group> entity-damage player false source=player` 
 
 ### Allow PvP globally except specific claims
 
