@@ -1,9 +1,42 @@
-* Build the latest master GD API at https://github.com/bloodmc/GriefDefenderAPI
-* Add jar as a `compileOnly` dependency.  (Do not include GD's API in your jar or any of its dependencies as it is provided by GriefDefender)
+## How to add GD API as dependency
 
-Note: Latest API snapshots can be found on maven repo https://repo.glaremasters.me/#browse/browse:bloodshot:com%2Fgriefdefender%2Fapi%2F2.0.0-SNAPSHOT  
-Note: Maven repo for plugins is `https://repo.glaremasters.me/repository/bloodshot`  
-See https://github.com/bloodmc/RealEstate/blob/master/pom.xml#L134-L139 for example
+Note: Add jar as a `compileOnly` dependency.  (Do not include GD's API in your jar or any of its dependencies as it is provided by GriefDefender)
+
+
+### Groovy
+```
+compileOnly group: 'com.griefdefender', name: 'api', version: '2.1.0-SNAPSHOT'
+```
+
+#### Repository
+```
+maven 
+{
+    name = 'griefdefender'
+    url = 'https://repo.glaremasters.me/repository/bloodshot'
+}
+```
+
+
+### Maven
+```
+<dependency>
+    <groupId>com.griefdefender</groupId>
+    <artifactId>api</artifactId>
+    <version>2.1.0-SNAPSHOT</version>
+</dependency>
+```
+
+#### Repository
+```
+<repository>
+    <id>griefdefender</id>
+    <url>https://repo.glaremasters.me/repository/bloodshot</url>
+</repository>
+```
+
+Note: Latest API snapshots can be found on maven repo https://repo.glaremasters.me/#browse/browse:bloodshot:com%2Fgriefdefender%2Fapi%2F2.1.0-SNAPSHOT  
+
 
 ## Plugin Examples using GD's API  
 
