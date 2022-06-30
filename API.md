@@ -24,6 +24,7 @@ maven
     <groupId>com.griefdefender</groupId>
     <artifactId>api</artifactId>
     <version>2.1.0-SNAPSHOT</version>
+    <scope>provided</scope>
 </dependency>
 ```
 
