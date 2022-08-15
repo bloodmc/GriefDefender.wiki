@@ -144,3 +144,5 @@ The available icons work as follows
 `DEBUG` - Debugs the current claim user is in.  
 Note: The debug icon is for admins only.  
 
+All inventory GUI configuration can be found in the `gui.conf` file within `./plugins/GriefDefender/` folder.  
+See https://github.com/bloodmc/GriefDefender/wiki/Configuration#inventory-section for more information.  
