@@ -111,8 +111,6 @@ It is used to apply a flag or option to a single claim, one or more claim types,
 
 Let's break each combination down  
 
-`gd_claim_override=<claim_uuid>` - A permission containing this context will only affect the claim that contains the uuid.  
-Note: When using this context with commands, you can replace `<claim_uuid>` with `claim` and GD will automatically fill in the uuid.  
 `gd_claim_override=admin` - A permission containing this context will only affect admin claims.  
 `gd_claim_override=basic` - A permission containing this context will only affect basic claims.  
 `gd_claim_override=subdivision` - A permission containing this context will only affect subdivision claims.  
@@ -143,7 +141,7 @@ The order of context priority in permissions is as follows starting with the low
 * `gd_claim_default` - Lowest priority. Always used with the `griefdefender_definition` and `griefdefender_default` groups to apply as a default to all players.  
 * `gd_claim` - Higher than default. If using commands or ADVANCED GUI, these permissions will always end up in `griefdefender_claim` group. If using the flag definition GUI w/ PRESET, permissions will always end up in `griefdefender_definition`.  
 Note: When using commands `/cfp`, `/cfg`, `/cop`, `/cog` which will apply a flag or permission to user or group, the `gd_claim` context will always be used.  
-* `gd_claim_override` - The highest priority context GD uses. GD will always do a permission lookup for any permission with this context. If found, this will be the end result. This context supports overrides to a single claim or multiple. For single claim, the claim uuid is used as the value. For multiple, the same values as `gd_claim_default` can be used.  
+* `gd_claim_override` - The highest priority context GD uses. GD will always do a permission lookup for any permission with this context. If found, this will be the end result. For multiple, the same values as `gd_claim_default` can be used.  
 
 
 ## FAQ
