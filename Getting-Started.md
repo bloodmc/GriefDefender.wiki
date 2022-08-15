@@ -208,7 +208,7 @@ For example, if you want to use mysql, you would set this value to `mysql`.
 3. Set `address` to DB address and port. Make sure to use quotes if specifying a port. Ex. `"localhost:1000"`  
 4. Set `database-name`. If this value is not changed, GD will create a database with name `griefdefender` if one does not exist.  
 5. Set `username` to DB username.  
-6. Set `password` to DB password.  
+6. Set `password` to DB password surrounded by quotes.  
 7. Adjust any other settings as needed.  
 
 
