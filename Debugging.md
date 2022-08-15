@@ -1,8 +1,8 @@
 GriefDefender is powered by permissions. Every action done in a world is checked against a specific flag permission. If you are trying to figure out what is causing an action to be blocked or not to be blocked then /gddebug is what you will need to use.
 
 Syntax
-`/gddebug record [filter]`
-Note: The filter can be any word you want.
+`/gddebug record [filter]`  
+Note: The only built-in filter is `claim` which will isolate all debugging in the claim you are standing in. Other than that, the filter can be any word you want.  
 
 To record all flag permission checks, enter
 
