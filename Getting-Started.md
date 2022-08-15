@@ -31,7 +31,7 @@ Now start your server once to generate all configuration files, to check if Grie
 All configuration files can be found in a folder called `GriefDefender` in your servers config or plugins directory.  
 
 ```
-config/
+plugins/
 └── GriefDefender/
     ├── ...
     ├── bans.conf
@@ -58,9 +58,13 @@ Claim data can be found inside the folder of the dimension the claim is in, e.g.
 `config/GriefDefender/worlds/minecraft/overworld/world/ClaimData` for Sponge  
 `plugins/GriefDefender/worlds/minecraft/overworld/world/ClaimData` for Bukkit  
 
+See the [Configuration](https://github.com/bloodmc/GriefDefender/wiki/Configuration) page for more details on how each config works.  
+
 #### HOCON  
 
 GriefDefender uses a configuration format known as [HOCON](https://github.com/lightbend/config/blob/main/HOCON.md).  This format improves on various aspects of YAML such as ability to easily use comments per setting.  
+
+Note: All configuration sections are automatically sorted alphabetically. This cannot be changed as HOCON functions this way.  
 
 #### Notepad++ Syntax highlighting  
 
