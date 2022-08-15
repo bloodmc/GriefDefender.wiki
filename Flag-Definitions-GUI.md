@@ -1813,14 +1813,29 @@ minecraft {
 
 ## GUI  
 
-The flag GUI is designed to allow both users and admins to easily administer their claim flags.
+GD provides a flag definition GUI which is designed to allow both users and admins to easily administer their claim flags.  
 
-The command to access the flags GUI is `/cf` or `/gd flag claim`
+In order to display the flag definition GUI, a user command must execute the following command `/cf` or `/gd flag claim`  
 
-With GD 2.0, all flag definitions can be applied to two types of players : PUBLIC and OWNER.  
+The GUI will then be displayed on screen in either CHAT or as an inventory GUI.  
+This depends on what permission the user has set and the toggle status of `/claimgui`.  See the [Main GUI](https://github.com/bloodmc/GriefDefender/wiki/GUI#gui) page for more details.  
 
-`PUBLIC` - When toggling a flag definition within `PUBLIC` in GUI, all non-trusted players will be affected.  
-`OWNER` - When toggling a flag definition within `OWNER` in GUI, all trusted players including owner will be affected.  
+Once the flag definition GUI has been displayed, the user will see 2 subsections labeled `PUBLIC` and `OWNER`.  
+These subsections work as follows  
+
+### PUBLIC  
+
+* All flag definitions will always support the `PUBLIC` type and thus will always be listed under it. 
+* When toggling a flag definition within `PUBLIC` in GUI, all non-trusted players will be affected.  
+* All permissions will be set on LP group `griefdefender_definition`  
+
+### OWNER  
+
+* A flag definition will only be displayed under `OWNER` if the flag definition has `owner-mode` set to `true`.  
+* When toggling a flag definition within `OWNER` in GUI, all trusted players including owner will be affected.  
+* All claim flag permissions will be set on LP user that owns the claim.   
+Note: For wilderness claims, all claim flag permissions are set on the LP wilderness user `_GDWorld_` with UUID `00000000-0000-0000-0000-000000000000`  
+Note: For admin claims, all claim flag permissions are set on the LP admin user `_GDAdmin_` with UUID `11111111-1111-1111-1111-111111111111`  
 
 
 ### Permissions  
