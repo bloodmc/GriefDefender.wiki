@@ -17,6 +17,16 @@
 * [**Trust System**](https://github.com/bloodmc/GriefDefender/wiki/Trust-System)
 * [**Rent System**](https://github.com/bloodmc/GriefDefender/wiki/Claim-Rent-System)
 
+### Configuration
+* [**Bans**](https://github.com/bloodmc/GriefDefender/wiki/Configuration#bans)
+* [**Blacklist**](https://github.com/bloodmc/GriefDefender/wiki/Configuration#blacklist)
+* [**Claimnames**](https://github.com/bloodmc/GriefDefender/wiki/Configuration#claimnames)
+* [**Flags**](https://github.com/bloodmc/GriefDefender/wiki/Configuration#flags)
+* [**Global**](https://github.com/bloodmc/GriefDefender/wiki/Global-Config)
+* [**Gui**](https://github.com/bloodmc/GriefDefender/wiki/Configuration#gui)
+* [**Options**](https://github.com/bloodmc/GriefDefender/wiki/Configuration#options)
+* [**Storage**](https://github.com/bloodmc/GriefDefender/wiki/Configuration#storage)
+
 ### Advanced Usage
 * [**Contexts**](https://github.com/bloodmc/GriefDefender/wiki/Contexts)
 * [**Debugging**](https://github.com/bloodmc/GriefDefender/wiki/Debugging)
