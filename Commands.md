@@ -241,10 +241,13 @@ Transfer the claim you're standing in to a player.
 
 ___
 #### `/gd claim we`
-**Arguments**: `[identifier]`  
-Claims a selection made in WorldEdit.  
-Note: This command will not work unless the server has WorldEdit.
+**Arguments**: `claim|clear|select [identifier]`  
+`claim` - creates GD claim from WE selection.  
+`clear` - clears worldedit selection.  
+`select` - creates new WE selection from GD claim.
 
+Used to manage GD claims with worldedit.  
+Note: This command will not work unless the server has WorldEdit.
 
 ___
 #### `/gd claimgroup admin`
