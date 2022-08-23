@@ -4,6 +4,7 @@
 [German](https://translate.google.com/translate?sl=auto&tl=de&u=https://github.com/bloodmc/GriefDefender/wiki) -
 [Italian](https://translate.google.com/translate?sl=auto&tl=it&u=https://github.com/bloodmc/GriefDefender/wiki) -
 [Polish](https://translate.google.com/translate?sl=auto&tl=pl&u=https://github.com/bloodmc/GriefDefender/wiki) -
+[Portuguese](https://github-com.translate.goog/bloodmc/GriefDefender/wiki?_x_tr_sl=auto&_x_tr_tl=pt&_x_tr_hl=pt-BR) -
 [Russian](https://translate.google.com/translate?sl=auto&tl=ru&u=https://github.com/bloodmc/GriefDefender/wiki) -
 [Spanish](https://translate.google.com/translate?sl=auto&tl=es&u=https://github.com/bloodmc/GriefDefender/wiki)
 
