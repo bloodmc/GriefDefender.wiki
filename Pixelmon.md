@@ -4,7 +4,11 @@
 
 ### Setup
 
-#### Force allow pokeballs to impact blocks
+##### Allow occupied pokeballs to spawn pixelmon animals by default  
+* Execute the command `/cf entity-spawn #pixelmon:animal true source=pixelmon:occupied_pokeball default=global`  
+Note: This command must be executed by an admin with permission `griefdefender.advanced.*`  
+
+##### Force allow pokeballs to impact blocks  
 * Execute the command `/cf projectile-impact-block any true source=pixelmon:occupied_pokeball override=global`  
 Note: This command must be executed by an admin with permission `griefdefender.advanced.*`  
 
