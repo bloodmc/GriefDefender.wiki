@@ -4,7 +4,11 @@
 
 ### Setup
 
-Install Pixelmon Flag Definition
+#### Force allow pokeballs to impact blocks
+* Execute the command `/cf projectile-impact-block any true source=pixelmon:occupied_pokeball override=global`  
+Note: This command must be executed by an admin with permission `griefdefender.advanced.*`  
+
+#### Install Pixelmon Flag Definition
 
 * https://raw.githubusercontent.com/bloodmc/GriefDefenderDefinitions/master/1.12.2/presets/pixelmon.conf
 
