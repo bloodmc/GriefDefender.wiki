@@ -1,7 +1,7 @@
 ## Overview
 
-The flag definition system provides both users and admins the ability to manage their claim flags with ease.
-GriefDefender delivers a bundle of flag definitions by default to provide the best compatibility across servers.
+The flag definition system provides both users and admins the ability to manage their claim flags in a [chat](https://github.com/bloodmc/GriefDefender/wiki/GUI#chat) or [inventory](https://github.com/bloodmc/GriefDefender/wiki/GUI#inventory) GUI.  
+GriefDefender delivers a bundle of flag definitions by default to provide the best compatibility across servers.  
 The delivered vanilla flag definition data can be found in the following location
 ### Sponge
 `./config/GriefDefender/presets/minecraft.conf`
@@ -10,7 +10,7 @@ The delivered vanilla flag definition data can be found in the following locatio
 
 
 
-Admins are given full control to add/remove/customize flag definitions.
+Admins are given full control to add/remove/customize flag definitions.  
 
 To add a flag definition to an existing delivered minecraft preset, open the `./presets/minecraft.conf` file.
 Within this section, you will see 2 delivered groups `admin` and `user`.  
