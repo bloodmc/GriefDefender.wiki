@@ -179,7 +179,7 @@ The inventory section controls what icons and titles will be used when loading t
 `title` - The icon title to display on hover.  
 `lore` - The icon lore.  
 `quantity` - The item quantity amount.  
-`meta` - The item meta associated with icon. <br />Note: This is mainly available for mod items that do not have associated names for all types.  
+`meta` - The item identifier associated with icon. <br />Note: Meta is used instead of a material identifier when needed to be compatible across MC versions or for modded items that do not have an associated name identifier.  
 
 `icon-flags`  
 Icon flags are a special attribute of an icon and are stored as such  
