@@ -1841,7 +1841,7 @@ Note: For admin claims, all claim flag permissions are set on the LP admin user 
 ### Permissions  
 
 The following permission controls the user's ability to toggle flag definitions in GUI  
-`griefdefender.user.definition.flag.<preset>.<group>.<flagname>`
+`griefdefender.user.definition.flag.<preset>.<group>.<definition_name>`
 
 As an example, lets assume you want to deny user access to toggle the `damage-animals` flag in GUI.  
 You would enter the following in LuckPerms  
