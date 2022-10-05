@@ -1,6 +1,6 @@
 ### IMPORTANT
 :warning:  
-Trust is NOT inherited by claims that have inheritance turned on. If a claim owner wants to trust a player across all claims including subclaims, the `/trustall` command should be used.  
+Trust is NOT inherited by subclaims that have inheritance turned on. If a claim owner wants to trust a player across all claims including subclaims, the `/trustall` command should be used.  
 
 There four different types of trust: Accessors, Builders, Containers, and Managers.
 
