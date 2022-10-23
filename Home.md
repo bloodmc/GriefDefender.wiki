@@ -1,3 +1,9 @@
+### IMPORTANT
+:warning:  
+GriefDefender's wiki has moved to https://docs.griefdefender.com/wiki/  
+:warning:
+
+
 [Chinese(Simplified)](https://translate.google.com/translate?sl=auto&tl=zh-CN&u=https://github.com/bloodmc/GriefDefender/wiki) -
 [Chinese(Traditional)](https://translate.google.com/translate?sl=auto&tl=zh-TW&u=https://github.com/bloodmc/GriefDefender/wiki) -
 [French](https://translate.google.com/translate?sl=auto&tl=fr&u=https://github.com/bloodmc/GriefDefender/wiki) -
